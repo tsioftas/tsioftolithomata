@@ -187,16 +187,17 @@ $$
 Οι υπόλοιπες οικογένειες αποκλειστήκαν η καθεμιά για τον λόον της ([FishBase](https://www.fishbase.se/)):
 
 - [Σκομβρίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Scombridae) (τα σκουμπριά) τζ̌αι [Γεμπυλίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Gempylidae): έχουν μιτσ̌ά πτερυγιούθκια πίσω που το ραχιαίον τζ̌αι το εδρικόν. Το CY_7 εν έσ̌ει.
-- [Σπαρίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Sparidae): το ραχιαίον έσ̌ει συνήθως 10-13 αγκάθκια. Το CY_7 έσ̌ει 3-4.
-- [Πωματομίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Pomatomidae): το πρώτον ραχιαίον έσ̌ει 7-8 αγκάθκια.
-- [Νομεΐδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Nomeidae): το πρώτον ραχιαίον έσ̌ει 9-12 λεγνά αγκάθκια, ενώ του CY_7 εν λλία τζ̌αι χοντρά.
 - [Κορυφαινίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Coryphaenidae) τζ̌αι [Μηνίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Menidae): εν έχουν καθόλου αγκάθκια, μήτε στο ραχιαίον μήτε στο εδρικόν.
 - [Καπροΐδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Caproidae): το νούρον τους εν στρογγυλόν, όχι διχαλωτόν.
 - [Ζεΐδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Zeidae): οι μ̌ιάλοι έχουν μακριά νήματα στα αγκάθκια του ραχιαίου, τζ̌αι μιτσ̌ές πλάκες στην βάσην του ραχιαίου τζ̌αι του εδρικού. Στο CY_7 εν φαίνεται τίποτε που τούτα.
-- [Πολυμυξιίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Polymixiidae): σώμαν μακρουλλόν τζ̌αι κοντόν εδρικόν, με 13-17 ακτίνες.
-- [Τετραγωνουρίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Tetragonuridae): σώμαν μακρουλλόν, ενώ το CY_7 εν ψηλόν.
+- [Πολυμυξιίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Polymixiidae) τζ̌αι [Τετραγωνουρίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Tetragonuridae): σώμαν μακρουλλόν, ενώ το CY_7 εν ψηλόν.
 
-Πώς εμπήκαν οι τρεις στην σειράν, εν το επόμενον κεφάλαιον. Τζ̌αμαί εν τζ̌αι τα λάθη.
+Τρεις οικογένειες αποκλείουνται μόνον αν η ράσ̌η εν πάνω. Τζ̌αι οι τρεις έχουν πολλά αγκάθκια στο ραχιαίον, αλλά λλία στο εδρικόν, οπότε αν το CY_7 εν ανάποδα, ο αριθμός ταιρκάζζει. Γι' αυτόν ελέγχουνται τζ̌αι τούτες στες ακτινογραφίες:
+
+- [Σπαρίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Sparidae): 10-13 αγκάθκια στο ραχιαίον, 3 στο εδρικόν.
+- [Πωματομίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Pomatomidae): 7-8 αγκάθκια στο πρώτον ραχιαίον, 2-3 στο εδρικόν.
+- [Νομεΐδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Nomeidae): 9-12 λεγνά αγκάθκια στο πρώτον ραχιαίον, 1-3 στο εδρικόν.
+
 
 ## Οι θκυο παγίδες
 
