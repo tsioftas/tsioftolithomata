@@ -218,7 +218,7 @@
                 "filename": "U7_1",
                 "caption": {
                     "el": "Άγνωστο ψάρι - προ καθαρισμού",
-                    "en": "Unknown fish - before cleaning",
+                    "en": "Carangidae (?) - before cleaning",
                     "grc": "Ἄγνωστος ἰχθύς - προ καθάρσεως"
                 }
             },
@@ -226,7 +226,7 @@
                 "filename": "U7_2",
                 "caption": {
                     "el": "Άγνωστο ψάρι",
-                    "en": "Unknown fish",
+                    "en": "Carangidae (?)",
                     "grc": "Ἄγνωστος ἰχθύς"
                 }
             },
@@ -234,7 +234,7 @@
                 "filename": "U7_3",
                 "caption": {
                     "el": "Άγνωστο ψάρι - λεπτομέρεια σώματος",
-                    "en": "Unknown fish - body detail",
+                    "en": "Carangidae (?) - body detail",
                     "grc": "Ἄγνωστος ἰχθύς - λεπτομέρεια σώματος"
                 }
             },
@@ -242,14 +242,31 @@
                 "filename": "U7_4",
                 "caption": {
                     "el": "Άγνωστο ψάρι - λεπτομέρεια ουράς",
-                    "en": "Unknown fish - tail detail",
+                    "en": "Carangidae (?) - tail detail",
                     "grc": "Ἄγνωστος ἰχθύς - λεπτομέρεια οὐρᾶς"
                 }
             }
         ],
         "locality": "alassa",
-        "lowest_taxa": "actinopterygii",
+        "lowest_taxa": "carangidae",
         "identifications": [
+            {
+                "taxon": "carangidae",
+                "identifiedBy": {
+                    "en": "Evripidis Papaevripidis",
+                    "el": "Ευριπίδης Παπαευριπίδης",
+                    "grc": "Εὐριπίδης Παπαευριπίδης",
+                    "cyp": "Ευριπίδης Παπαευριπίδης"
+                },
+                "identificationVerificationStatus": 2,
+                "dateIdentified": "2026-11-29",
+                "identificationRemarks": {
+                    "en": "cf. Carangidae. Head missing. Deep, compressed body; long dorsal and anal fins reaching the slender tail stalk; deeply forked tail. A separate group of 3–4 smooth spines before the long fin, as in Carangidae ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Carangidae#:~:text=Anterior%20dorsal%20fin%20with%203-9%20spines)), and shield-like plates on the tail stalk, both seen in photos. The tail stalk is about 2.3 times as deep as one vertebra is long. In museum X-rays measured for comparison, this ratio fell within the Carangidae range and was lower than in Bramidae and Stromateidae.",
+                    "el": "",
+                    "grc": "",
+                    "cyp": ""
+                }
+            },
             {
                 "taxon": "actinopterygii",
                 "identifiedBy": {
