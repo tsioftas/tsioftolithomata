@@ -23,6 +23,7 @@ from .journal_views import load_views
 
 import frontmatter
 from markdown_it import MarkdownIt
+from mdit_py_plugins.footnote import footnote_plugin
 from mdit_py_plugins.front_matter import front_matter_plugin
 from mdit_py_plugins.tasklists import tasklists_plugin
 
@@ -30,6 +31,7 @@ _md = (
     MarkdownIt("commonmark", {"html": True, "linkify": True})
     .use(front_matter_plugin)
     .use(tasklists_plugin)
+    .use(footnote_plugin)
 )
 
 # Enable strikethrough
