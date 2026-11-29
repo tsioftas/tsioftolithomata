@@ -255,23 +255,6 @@
         "lowest_taxa": "carangidae",
         "identifications": [
             {
-                "taxon": "carangidae",
-                "identifiedBy": {
-                    "en": "Evripidis Papaevripidis",
-                    "el": "Ευριπίδης Παπαευριπίδης",
-                    "grc": "Εὐριπίδης Παπαευριπίδης",
-                    "cyp": "Ευριπίδης Παπαευριπίδης"
-                },
-                "identificationVerificationStatus": 2,
-                "dateIdentified": "2026-11-29",
-                "identificationRemarks": {
-                    "en": "cf. Carangidae. Head missing. Deep body; long dorsal and anal fins reaching the slender tail stalk; deeply forked tail. A separate group of 3–4 smooth spines before the long fin, as in Carangidae ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Carangidae#:~:text=Anterior%20dorsal%20fin%20with%203-9%20spines)), and shield-like plates on the tail stalk. The tail stalk is about 2.3 times as high as one vertebra is long. In museum X-rays measured for comparison, this ratio matched Carangidae better than other similar families.",
-                    "el": "Πιθανώς Καραγγίδες. Λείπει το κεφάλι. Ψηλό σώμα· μακρύ ραχιαίο και εδρικό πτερύγιο που φτάνουν ως τον λεπτό μίσχο της ουράς· βαθιά διχαλωτό ουραίο πτερύγιο. Μπροστά από το μακρύ πτερύγιο υπάρχει χωριστή ομάδα από 3-4 λεία αγκάθια, όπως στους Καραγγίδες ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Carangidae#:~:text=Anterior%20dorsal%20fin%20with%203-9%20spines)), και στον μίσχο της ουράς πλάκες σαν ασπίδες. Το ύψος του μίσχου της ουράς είναι περίπου 2,3 φορές το μήκος ενός σπονδύλου. Σε ακτινογραφίες μουσείων που μετρήθηκαν για σύγκριση, ο λόγος αυτός ταίριαξε στους Καραγγίδες καλύτερα από άλλες παρόμοιες οικογένειες.",
-                    "grc": "Καραγγίδης ἂν εἴη. Ἡ μὲν κεφαλὴ ἀπόλωλε, τὸ δὲ σῶμα ὑψηλόν ἐστι· τὸ δὲ νωτιαῖον καὶ τὸ ἑδρικὸν πτερύγιον μακρὰ ὄντα μέχρι τοῦ λεπτοῦ τῆς οὐρᾶς μίσχου διήκει, τὸ δὲ οὐραῖον βαθέως ἔσχισται. Πρὸ δὲ τοῦ μακροῦ πτερυγίου ἄκανθαι λεῖαι τρεῖς ἢ τέτταρες χωρὶς ἑστᾶσιν, ὥσπερ ἐν τοῖς Καραγγίδαις ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Carangidae#:~:text=Anterior%20dorsal%20fin%20with%203-9%20spines)), ἐπὶ δὲ τοῦ τῆς οὐρᾶς μίσχου πλάκες ἀσπιδοειδεῖς. Τὸ δὲ τοῦ μίσχου ὕψος πλέον ἢ διπλάσιόν ἐστι τοῦ ἑνὸς σπονδύλου μήκους. Ἐν δὲ ἀκτινογραφίαις ὠνομασμένων ἰχθύων πρὸς σύγκρισιν μεμετρημέναις ἡ ἀναλογία αὕτη τοῖς Καραγγίδαις μᾶλλον ἢ ταῖς ἄλλαις ὁμοίαις οἰκογενείαις συμφωνεῖ.",
-                    "cyp": "Μπορεί να 'ν Καραντζ̌ίδης. Λείπει η κκελλέ. Ψηλόν σώμαν· μακρύν ραχιαίον τζ̌αι εδρικόν πτερύγιον που φτάννουν ως τον λεγνόν μίσχον του νούρου· πτερύγιον του νούρου με μ̌ιάλην διχάλαν. Ομπρός που το μακρύν πτερύγιον έσ̌ει μιαν ξεχωριστήν ομάδαν με 3-4 λεία αγκάθκια, σγιαν τους Καραντζ̌ίδες ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Carangidae#:~:text=Anterior%20dorsal%20fin%20with%203-9%20spines)), τζ̌αι στον μίσχον του νούρου πλάκες σγιαν ασπίδες. Ο μίσχος του νούρου εν ψηλός περίπου 2,3 φορές όσον εν μακρύς ένας σπόνδυλος. Αξαμωθήκασιν με ακτινογραφίες μουσείων, τζ̌αι οι αναλογίες τους τσ̌ιαττίζζουν με τους Καραντζ̌ίδες καλλύττερα που τες άλλες παρόμοιες οικογένειες."
-                }
-            },
-            {
                 "taxon": "actinopterygii",
                 "identifiedBy": {
                     "en": "Evripidis Papaevripidis",
@@ -286,6 +269,23 @@
                     "el": "Ξεκάθαρη δομή σώματος και του άνω ακτινωτού πτερυγίου.",
                     "grc": "Εὐκρινής ἡ τοῦ σώματος δομή τε και το ἄνω ακτινωτόν πτερύγιον.",
                     "cyp": "Ξεκάθαρη δομή του σώματος τζ̌αι το ακτινωτόν πτερύγιον της ράσ̌ης."
+                }
+            },
+            {
+                "taxon": "carangidae",
+                "identifiedBy": {
+                    "en": "Evripidis Papaevripidis",
+                    "el": "Ευριπίδης Παπαευριπίδης",
+                    "grc": "Εὐριπίδης Παπαευριπίδης",
+                    "cyp": "Ευριπίδης Παπαευριπίδης"
+                },
+                "identificationVerificationStatus": 2,
+                "dateIdentified": "2026-11-29",
+                "identificationRemarks": {
+                    "en": "cf. Carangidae. Head missing. Deep body; long dorsal and anal fins reaching the slender tail stalk; deeply forked tail. A separate group of 3–4 smooth spines before the long fin, as in Carangidae ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Carangidae#:~:text=Anterior%20dorsal%20fin%20with%203-9%20spines)), and shield-like plates on the tail stalk. The tail stalk is about 2.3 times as high as one vertebra is long. In museum X-rays measured for comparison, this ratio matched Carangidae better than other similar families.",
+                    "el": "Πιθανώς Καραγγίδες. Λείπει το κεφάλι. Ψηλό σώμα· μακρύ ραχιαίο και εδρικό πτερύγιο που φτάνουν ως τον λεπτό μίσχο της ουράς· βαθιά διχαλωτό ουραίο πτερύγιο. Μπροστά από το μακρύ πτερύγιο υπάρχει χωριστή ομάδα από 3-4 λεία αγκάθια, όπως στους Καραγγίδες ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Carangidae#:~:text=Anterior%20dorsal%20fin%20with%203-9%20spines)), και στον μίσχο της ουράς πλάκες σαν ασπίδες. Το ύψος του μίσχου της ουράς είναι περίπου 2,3 φορές το μήκος ενός σπονδύλου. Σε ακτινογραφίες μουσείων που μετρήθηκαν για σύγκριση, ο λόγος αυτός ταίριαξε στους Καραγγίδες καλύτερα από άλλες παρόμοιες οικογένειες.",
+                    "grc": "Καραγγίδης ἂν εἴη. Ἡ μὲν κεφαλὴ ἀπόλωλε, τὸ δὲ σῶμα ὑψηλόν ἐστι· τὸ δὲ νωτιαῖον καὶ τὸ ἑδρικὸν πτερύγιον μακρὰ ὄντα μέχρι τοῦ λεπτοῦ τῆς οὐρᾶς μίσχου διήκει, τὸ δὲ οὐραῖον βαθέως ἔσχισται. Πρὸ δὲ τοῦ μακροῦ πτερυγίου ἄκανθαι λεῖαι τρεῖς ἢ τέτταρες χωρὶς ἑστᾶσιν, ὥσπερ ἐν τοῖς Καραγγίδαις ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Carangidae#:~:text=Anterior%20dorsal%20fin%20with%203-9%20spines)), ἐπὶ δὲ τοῦ τῆς οὐρᾶς μίσχου πλάκες ἀσπιδοειδεῖς. Τὸ δὲ τοῦ μίσχου ὕψος πλέον ἢ διπλάσιόν ἐστι τοῦ ἑνὸς σπονδύλου μήκους. Ἐν δὲ ἀκτινογραφίαις ὠνομασμένων ἰχθύων πρὸς σύγκρισιν μεμετρημέναις ἡ ἀναλογία αὕτη τοῖς Καραγγίδαις μᾶλλον ἢ ταῖς ἄλλαις ὁμοίαις οἰκογενείαις συμφωνεῖ.",
+                    "cyp": "Μπορεί να 'ν Καραντζ̌ίδης. Λείπει η κκελλέ. Ψηλόν σώμαν· μακρύν ραχιαίον τζ̌αι εδρικόν πτερύγιον που φτάννουν ως τον λεγνόν μίσχον του νούρου· πτερύγιον του νούρου με μ̌ιάλην διχάλαν. Ομπρός που το μακρύν πτερύγιον έσ̌ει μιαν ξεχωριστήν ομάδαν με 3-4 λεία αγκάθκια, σγιαν τους Καραντζ̌ίδες ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Carangidae#:~:text=Anterior%20dorsal%20fin%20with%203-9%20spines)), τζ̌αι στον μίσχον του νούρου πλάκες σγιαν ασπίδες. Ο μίσχος του νούρου εν ψηλός περίπου 2,3 φορές όσον εν μακρύς ένας σπόνδυλος. Αξαμωθήκασιν με ακτινογραφίες μουσείων, τζ̌αι οι αναλογίες τους τσ̌ιαττίζζουν με τους Καραντζ̌ίδες καλλύττερα που τες άλλες παρόμοιες οικογένειες."
                 }
             }
         ]
