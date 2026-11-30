@@ -49,7 +49,7 @@ slug: cy7-identification-cyp
 
 Τον Νιόβρην του 2026 άρκεψα να κάμνω έλεγχον σε ούλλες τες ταυτοποιήσεις της συλλογής, με την βοήθειαν τεχνητής νοημοσύνης για συλλογήν δεδομένων τζ̌αι ψυχολογικήν υποστήριξην (λολ). Φτάννοντας στο CY_7, αποφάσισα να αξιοποιήσω στο έπακρον την ποιότητα που εδιατηρήθην το απολίθωμαν. Αλλά εφόσον εν είμαι ειδικός, εκατέφυγα στον Κλαύδιον να κάμει έρευναν τζ̌αι να εύρει τες οικογένειες που μπορεί το δείγμαν να ανήκει. Το ξεκαθάρισμαν εγίνην σε τρία βήματα:
 
-**1. Τι φαίνεται στες φωτογραφίες.** Τα γνωρίσματα που γράφω πιο πάνω, χωρισμένα σε σίουρα τζ̌αι πιθανά. Οι 3-4 ακτίνες ομπρός που το ραχιαίον πτερύγιον μοιάζουν με αγκάθκια, αλλά εν ήτουν σίουρον. Γι' αυτόν εν απέκλεισαν καμιάν οικογένειαν.
+**1. Τι φαίνεται στες φωτογραφίες.** Τα γνωρίσματα που γράφω πιο πάνω. Σίουρα: ψηλόν σώμαν, διχαλωτός νούρος, τζ̌αι αγκάθκια **χωριστά** που το μακρύν πτερύγιον, τουλάχιστον 3. Εν ξέρουμεν πόσα ήταν ούλλα, τζ̌αι αν εν στην ράσ̌ην ή στην τζ̌οιλ̌ιάν.
 
 **2. Είντα ψάρκα έσ̌ει στην Αλάσσαν.** Τα πιο συνηθισμένα ψάρκα της Αλάσσας εν πιθκιαύλια (Συγγναθίδες), τζ̌αι πιο σπάνια οι σαρτέλλες (Κλουπεΐδες) τζ̌αι τα σπαθόψαρκα (Τριχιουρίδες) ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf), σ. 1036). Κανέναν που τούτα εν ταιρκάζζει με το CY_7 ([FishBase](https://www.fishbase.se/)):
 
@@ -57,28 +57,21 @@ slug: cy7-identification-cyp
 - τα σπαθόψαρκα έχουν σώμαν μακρουλλόν σαν κορδέλλαν τζ̌αι μιτσίν νούρον, αν έχουν καν·
 - τα πιθκιαύλια έχουν κοκκαλένια λέπια σε δαχτύλιους γυρόν-γυρόν που το σώμαν.
 
-**3. Ποιες οικογένειες ταιρκάζζουν, τζ̌αι έχουν απολιθώματα στην Μεσόγειον.** Ο Πράκτορας (Κλαύδιος/Claude) εσύγκρινεν καμπόσες οικογένειες με τες περιγραφές του FishBase. Εμείναν τρεις:
+**3. Ποιες οικογένειες αποκλείουνται.** Κάθε οικογένεια εν υποψήφια, ώσπου να αποδειχτεί πως εν ταιρκάζζει. Ο Πράκτορας (Κλαύδιος/Claude) εσύγκρινεν καμπόσες με τες περιγραφές του FishBase. Αποκλείουνται μόνον όσες έχουν γνώρισμαν που συγκρούεται με κάτι σίουρον στο CY_7:
 
-- οι [Καραντζ̌ίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Carangidae), όπως τα μινέρκα τζ̌αι οι λίτσες: οι μ̌ιάλοι έχουν θκυο ραχιαία πτερύγια, το πρώτον με 3-9 αγκάθκια, νούρον με μ̌ιάλην διχάλαν τζ̌αι λεγνόν μίσχον. Έχουν σκελετούς που το Μεσσήνιον σε πολλά μέρη της Μεσογείου ([Gaudant 2002](https://sciencepress.mnhn.fr/sites/default/files/articles/pdf/g2002n3a9.pdf)).
-- οι [Βραμίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Bramidae) (στην Ελλάδαν θαλασσομπράμα, [FishBase](https://www.fishbase.se/comnames/391)): σε κάποια είδη το ραχιαίον πιάννει ούλλον το μάκρος του σώματος.
-- οι [Στρωματεΐδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Stromateidae) (στην Ελλάδαν ψευτολίτσα, [FishBase](https://www.fishbase.se/comnames/1198)): πολλά ψηλόν σώμαν τζ̌αι συνεχές ραχιαίον.
-
-Οι υπόλοιπες οικογένειες αποκλειστήκαν η καθεμιά για τον λόον της ([FishBase](https://www.fishbase.se/)):
-
-- [Σκομβρίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Scombridae) (τα σκουμπριά) τζ̌αι [Γεμπυλίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Gempylidae): έχουν μιτσ̌ά πτερυγιούθκια πίσω που το ραχιαίον τζ̌αι το εδρικόν. Το CY_7 εν έσ̌ει.
+- [Σκομβρίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Scombridae) (τα σκουμπριά), [Γεμπυλίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Gempylidae) τζ̌αι [Τετραγωνουρίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Tetragonuridae): σώμαν μακρουλλόν, ενώ το CY_7 εν ψηλόν.
 - [Κορυφαινίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Coryphaenidae) τζ̌αι [Μηνίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Menidae): εν έχουν καθόλου αγκάθκια, μήτε στο ραχιαίον μήτε στο εδρικόν.
 - [Καπροΐδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Caproidae): ο νούρος τους εν στροντζ̌υλός, όι διχαλωτός.
-- [Ζεΐδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Zeidae): οι μ̌ιάλοι έχουν μακριά νήματα στα αγκάθκια του ραχιαίου, τζ̌αι μιτσ̌ές πλάκες στην βάσην του ραχιαίου τζ̌αι του εδρικού. Στο CY_7 εν φαίνεται τίποτε που τούτα.
-- [Τετραγωνουρίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Tetragonuridae): σώμαν μακρουλλόν, ενώ το CY_7 εν ψηλόν.
 
-Έξι οικογένειες εν μπορούν να αποκλειστούν με όσα ξέρουμεν. Ο αριθμός των αγκαθκιών του CY_7 εν βοηθά, γιατί εν μόνον το κατώτερον όριον. Γι' αυτόν ελέγχουνται τζ̌αι τούτες στες ακτινογραφίες:
+Ούλλες οι άλλες που εκοιτάξαμεν μεινίσκουν υποψήφιες. Τι λαλεί το FishBase για **χωριστά** αγκάθκια, όπως του CY_7:
 
-- [Σπαρίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Sparidae): 10-13 αγκάθκια στο ραχιαίον, 3 στο εδρικόν.
-- [Πωματομίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Pomatomidae): 7-8 αγκάθκια στο πρώτον ραχιαίον, 2-3 στο εδρικόν.
-- [Νομεΐδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Nomeidae): 9-12 λεγνά αγκάθκια στο πρώτον ραχιαίον, 1-3 στο εδρικόν.
-- [Πολυμυξιίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Polymixiidae): συνεχές ραχιαίον με 4-6 αγκάθκια, 4 κοντά αγκάθκια στο εδρικόν, σώμαν μετρίως μακρουλλόν.
-- [Κεντρολοφίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Centrolophidae): συνεχές ραχιαίον με 0-9 αγκάθκια, συνήθως 3 αγκάθκια στο εδρικόν.
-- [Λαμπρίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Lampridae): μακρύν ραχιαίον με 50-55 ακτίνες τζ̌αι μακρύν εδρικόν με 34-41.
+- Χωριστόν πρώτον ραχιαίον: [Καραντζ̌ίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Carangidae), όπως τα μινέρκα τζ̌αι οι λίτσες (3-9 αγκάθκια, στους μ̌ιάλους)· [Πωματομίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Pomatomidae) (7-8)· [Νομεΐδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Nomeidae) (9-12, λεγνά)· [Ζεΐδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Zeidae) (7-10). Οι Καραντζ̌ίδες έχουν τζ̌αι σκελετούς που το Μεσσήνιον σε πολλά μέρη της Μεσογείου ([Gaudant 2002](https://sciencepress.mnhn.fr/sites/default/files/articles/pdf/g2002n3a9.pdf)).
+- Συνεχές ραχιαίον: [Στρωματεΐδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Stromateidae) (στην Ελλάδαν ψευτολίτσα, [FishBase](https://www.fishbase.se/comnames/1198))· [Πολυμυξιίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Polymixiidae)· [Κεντρολοφίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Centrolophidae), που κάποιες όμως έχουν 5-9 χοντρά αγκάθκια, πολλά πιο κοντά που τες ακτίνες.
+- Εν λαλεί: [Βραμίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Bramidae) (στην Ελλάδαν θαλασσομπράμα, [FishBase](https://www.fishbase.se/comnames/391))· [Σπαρίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Sparidae)· [Λαμπρίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Lampridae).
+
+Τούτα ισχύουν αν η ράσ̌η εν πάνω. Αν εν κάτω, τα αγκάθκια εν του εδρικού: χωριστά γράφει μόνον για τους Καραντζ̌ίδες, συνήθως τα πρώτα 2, ενώ το CY_7 έσ̌ει τουλάχιστον 3. Ο αριθμός τους εν αποκλείει κανέναν, γιατί μπορεί να 'σ̌εν τζ̌αι άλλα. Μήτε η σιωπή μιας περιγραφής αποκλείει.
+
+Υποψήφιες εν τζ̌αι όσες οικογένειες εν εκοιτάξαμεν. Οι πρώτες ακτινογραφίες, που εννά δούμεν πιο κάτω, εν που τες τρεις που εκράτησεν ο Πράκτορας στην αρχήν: Καραντζ̌ίδες, Βραμίδες τζ̌αι Στρωματεΐδες. Οι άλλες ψάχνουνται ακόμα.
 
 # Μεθοδολογία
 
@@ -99,7 +92,7 @@ slug: cy7-identification-cyp
 Πού μετρά τούτον;
 
 - Στες μετρήσεις που ακολουθούν, πούποτε: το ύψος του μίσχου τζ̌αι οι αποστάσεις των σπονδύλων εν ίδια όπως τζ̌αι να γυρίσεις το ψάριν.
-- Στα αγκάθκια, ναι: αν η ράσ̌η εν πάνω, τα αγκάθκια εν του ραχιαίου· αν εν κάτω, εν του εδρικού. Πιο κάτω εννά δούμεν πως τούτον εν αλλάσσει το συμπέρασμαν.
+- Στα αγκάθκια, ναι: αν η ράσ̌η εν πάνω, τα αγκάθκια εν του ραχιαίου· αν εν κάτω, εν του εδρικού. Όπως είδαμεν στο ξεκαθάρισμαν, το FishBase περιγράφει χωριστά αγκάθκια αλλιώς στο έναν τζ̌αι αλλιώς στο άλλον.
 
 ## Μετρήσεις
 
