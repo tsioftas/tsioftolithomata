@@ -57,11 +57,12 @@ slug: cy7-identification-cyp
 - τα σπαθόψαρκα έχουν σώμαν μακρουλλόν σαν κορδέλλαν τζ̌αι μιτσίν νούρον, αν έχουν καν·
 - τα πιθκιαύλια έχουν κοκκαλένια λέπια σε δαχτύλιους γυρόν-γυρόν που το σώμαν.
 
-**3. Ποιες οικογένειες αποκλείουνται.** Ο Πράκτορας (Κλαύδιος/Claude) εσύγκρινεν το CY_7 με τες περιγραφές του FishBase. Εφύαν τέσσερις:
+**3. Ποιες οικογένειες αποκλείουνται.** Ο Πράκτορας (Κλαύδιος/Claude) εσύγκρινεν το CY_7 με τες περιγραφές του FishBase τζ̌αι του FAO. Εφύαν έντεκα:
 
-- [Κορυφαινίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Coryphaenidae) τζ̌αι [Μηνίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Menidae): εν έχουν αγκάθκια.
-- [Καπροΐδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Caproidae): ο νούρος τους εν στροντζ̌υλός.
-- [Τετραγωνουρίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Tetragonuridae): έχουν ως 17 μαλαχτές ακτίνες.
+- Εν έχουν αγκάθκια: [Κορυφαινίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Coryphaenidae), [Μηνίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Menidae).
+- Εν έχουν διχάλαν στον νούρον: [Καπροΐδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Caproidae), [Ζεΐδες](https://www.fao.org/docrep/pdf/009/y4161e/y4161e41.pdf).
+- Έχουν λλίες μαλαχτές ακτίνες (ως 17): [Τετραγωνουρίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Tetragonuridae), [Σπαρίδες](https://www.fao.org/docrep/pdf/009/e9163e/e9163e4h.pdf).
+- Έχουν έναν μόνον ραχιαίον, δίχα χωριστά αγκάθκια: [Βραμίδες](https://www.fao.org/4/y0770e/y0770e05.pdf) (στην Ελλάδαν [θαλασσομπράμα](https://www.fishbase.se/comnames/391)), [Στρωματεΐδες](https://www.fao.org/4/y4162e/y4162e56.pdf) (στην Ελλάδαν [ψευτολίτσα](https://www.fishbase.se/comnames/1198)), [Κεντρολοφίδες](https://www.fao.org/docrep/pdf/009/y4162e/y4162e55.pdf), [Πολυμυξιίδες τζ̌αι Λαμπρίδες](https://www.fao.org/4/y4161e/y4161e24.pdf).
 
 <figure>
   <picture>
@@ -71,13 +72,13 @@ slug: cy7-identification-cyp
   <figcaption>Τα αγκάθκια του CY_7 - κότσ̌ινα τα χωριστά αγκάθκια, μπλε η αρκή του μακρού πτερυγίου.</figcaption>
 </figure>
 
-Εμείναν δώδεκα:
+Εμείναν πέντε, που έχουν ούλλες θκυο ραχιαία:
 
-- Με χωριστά αγκάθκια στην ράσ̌ην: [Καραντζ̌ίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Carangidae) (μινέρκα, λίτσες), [Πωματομίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Pomatomidae), [Νομεΐδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Nomeidae), [Ζεΐδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Zeidae), [Σκομβρίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Scombridae) (σκουμπριά).
-- Με συνεχές ραχιαίον: [Στρωματεΐδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Stromateidae) (στην Ελλάδαν [ψευτολίτσα](https://www.fishbase.se/comnames/1198)), [Πολυμυξιίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Polymixiidae), [Κεντρολοφίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Centrolophidae).
-- Εν το γράφει: [Βραμίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Bramidae) (στην Ελλάδαν [θαλασσομπράμα](https://www.fishbase.se/comnames/391)), [Σπαρίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Sparidae), [Λαμπρίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Lampridae), [Γεμπυλίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Gempylidae).
-
-Αν η ράσ̌η εν κάτω, φεύκουν τζ̌αι οι Πολυμυξιίδες τζ̌αι οι Σπαρίδες, που έχουν λλίες ακτίνες στο εδρικόν.
+- [Καραντζ̌ίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Carangidae) (μινέρκα, λίτσες)
+- [Πωματομίδες](https://www.fao.org/docrep/pdf/009/e9163e/e9163e3k.pdf)
+- [Νομεΐδες](https://www.fao.org/docrep/pdf/009/y4162e/y4162e55.pdf)
+- [Σκομβρίδες](https://www.fao.org/4/y4162e/y4162e52.pdf) (σκουμπριά)
+- [Γεμπυλίδες](https://www.fao.org/4/y4162e/y4162e50.pdf)
 
 # Μεθοδολογία
 
