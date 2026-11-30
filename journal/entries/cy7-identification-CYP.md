@@ -41,6 +41,8 @@ slug: cy7-identification-cyp
 
 Το σώμαν εν ψηλόν ως πολλά πίσω, τζ̌αι ύστερα στενεύκει άξιππα στον μίσχον του νούρου. Το ραχιαίον τζ̌αι το εδρικόν πτερύγιον εν μακρά τζ̌αι φτάννουν ως τον μίσχον του νούρου. Το πτερύγιον του νούρου έσ̌ει μ̌ιάλην διχάλαν. Ομπρός που το ραχιαίον (ή το εδρικόν) πτερύγιον φαίνουνται τουλάχιστον 3 λεία αγκάθκια, σε ξεχωριστήν ομάδαν. Μπορεί να 'σ̌εν τζ̌αι άλλα στο κομμάτιν που εχάθην.
 
+Στον μίσχον φαίνεται τζ̌αι έναν σχήμαν σγιαν πλάκες ή ασπίδες, αλλά εν είμαι σίουρος. Αν εν, θα ήταν σημάδιν για Καραντζ̌ίδες, που πολλές φορές έχουν αγκαθωτές πλάκες στην πλευρικήν γραμμήν ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Carangidae)).
+
 ## Η πρώτη ταυτοποίηση
 
 Πρώτα είχα το δημοσιεύσει στο myFOSSIL[^myfossil]. Κάποιος που τζ̌αμαί εταυτοποίησεν το ως [Ακτινοπτερύγιον](../tree/animalia/chordata/osteichthyes/actinopterygii/actinopterygii), τζ̌αι για κάμποσον τζ̌αιρόν εν το 'χα ψάξει περίτου. 
@@ -51,19 +53,28 @@ slug: cy7-identification-cyp
 
 **1. Τι φαίνεται στες φωτογραφίες.** Διχαλωτός νούρος, τουλάχιστον 3 αγκάθκια χωριστά που το μακρύν πτερύγιον, τζ̌αι τουλάχιστον 23 μαλαχτές ακτίνες στο μακρύν πτερύγιον.
 
-**2. Είντα ψάρκα έσ̌ει στην Αλάσσαν.** Τα πιο συνηθισμένα ψάρκα της Αλάσσας εν πιθκιαύλια (Συγγναθίδες), τζ̌αι πιο σπάνια οι σαρτέλλες (Κλουπεΐδες) τζ̌αι τα σπαθόψαρκα (Τριχιουρίδες) ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf), σ. 1036). Κανέναν που τούτα εν ταιρκάζζει με το CY_7 ([FishBase](https://www.fishbase.se/)):
+**2. Είντα ψάρκα έσ̌ει στην Αλάσσαν.** Τα πιο συνηθισμένα ψάρκα της Αλάσσας εν πιθκιαύλια (Συγγναθίδες), τζ̌αι πιο σπάνια οι σαρτέλλες (Κλουπεΐδες) τζ̌αι τα σπαθόψαρκα (Τριχιουρίδες) ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf), σ. 1036). Κανέναν που τούτα εν ταιρκάζζει με το CY_7:
 
-- οι σαρτέλλες έχουν έναν μιτσίν ραχιαίον πτερύγιον στην μέσην του σώματος, μόνον με μαλαχτές ακτίνες·
-- τα σπαθόψαρκα έχουν σώμαν μακρουλλόν σαν κορδέλλαν τζ̌αι μιτσίν νούρον, αν έχουν καν·
-- τα πιθκιαύλια έχουν κοκκαλένια λέπια σε δαχτύλιους γυρόν-γυρόν που το σώμαν.
+- οι σαρτέλλες έχουν έναν μιτσίν ραχιαίον πτερύγιον στην μέσην του σώματος, μόνον με μαλαχτές ακτίνες ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Clupeidae))·
+- τα σπαθόψαρκα έχουν σώμαν μακρουλλόν σαν κορδέλλαν τζ̌αι μιτσίν νούρον, αν έχουν καν ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Trichiuridae))·
+- τα πιθκιαύλια έχουν κοκκαλένια λέπια σε δαχτύλιους γυρόν-γυρόν που το σώμαν ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Syngnathidae)).
 
-**3. Ποιες οικογένειες αποκλείουνται.** Ο Πράκτορας (Κλαύδιος/Claude) εσύγκρινεν το CY_7 με τες περιγραφές του FishBase τζ̌αι του FAO. Εφύαν δώδεκα:
+**3. Ποιες οικογένειες αποκλείουνται.** Ο Πράκτορας (Κλαύδιος/Claude) εσύγκρινεν το CY_7 με τες περιγραφές του FishBase τζ̌αι του FAO.
 
-- Εν έχουν αγκάθκια: [Κορυφαινίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Coryphaenidae), [Μηνίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Menidae).
-- Εν έχουν διχάλαν στον νούρον: [Καπροΐδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Caproidae), [Ζεΐδες](https://www.fao.org/docrep/pdf/009/y4161e/y4161e41.pdf).
-- Έχουν λλίες μαλαχτές ακτίνες (ως 17): [Τετραγωνουρίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Tetragonuridae), [Σπαρίδες](https://www.fao.org/docrep/pdf/009/e9163e/e9163e4h.pdf).
-- Έχουν έναν μόνον ραχιαίον, δίχα χωριστά αγκάθκια: [Βραμίδες](https://www.fao.org/4/y0770e/y0770e05.pdf) (στην Ελλάδαν [θαλασσομπράμα](https://www.fishbase.se/comnames/391)), [Στρωματεΐδες](https://www.fao.org/4/y4162e/y4162e56.pdf) (στην Ελλάδαν [ψευτολίτσα](https://www.fishbase.se/comnames/1198)), [Κεντρολοφίδες](https://www.fao.org/docrep/pdf/009/y4162e/y4162e55.pdf), [Πολυμυξιίδες τζ̌αι Λαμπρίδες](https://www.fao.org/4/y4161e/y4161e24.pdf).
-- Έχουν μιτσ̌ά πτερυγιούθκια πριν τον νούρον, ενώ του CY_7 τα μακρά πτερύγια φτάννουν αδιάκοπα ως τον νούρον: [Σκομβρίδες](https://www.fao.org/4/y4162e/y4162e52.pdf) (σκουμπριά).
+Εν ταιρκάζζουν δώδεκα:
+
+- Κορυφαινίδες: εν έχουν αγκάθκια ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Coryphaenidae)).
+- Μηνίδες: εν έχουν αγκάθκια ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Menidae)).
+- Καπροΐδες: στροντζ̌υλός νούρος ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Caproidae)).
+- Ζεΐδες: νούρος δίχα διχάλαν ([FAO](https://www.fao.org/docrep/pdf/009/y4161e/y4161e41.pdf)).
+- Σκομβρίδες (σκουμπριά): μιτσ̌ά πτερυγιούθκια πριν τον νούρον ([FAO](https://www.fao.org/4/y4162e/y4162e52.pdf)). Του CY_7 τα μακρά πτερύγια φτάννουν αδιάκοπα ως τον νούρον.
+- Τετραγωνουρίδες: ως 17 μαλαχτές ακτίνες ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Tetragonuridae)).
+- Σπαρίδες: ως 15 μαλαχτές ακτίνες ([FAO](https://www.fao.org/docrep/pdf/009/e9163e/e9163e4h.pdf)).
+- Πολυμυξιίδες: έναν μόνον ραχιαίον, τζ̌αι ως 18 ακτίνες στο εδρικόν ([FAO](https://www.fao.org/4/y4161e/y4161e24.pdf)).
+- Βραμίδες (στην Ελλάδαν [θαλασσομπράμα](https://www.fishbase.se/comnames/391)): έναν μόνον ραχιαίον ([FAO](https://www.fao.org/4/y0770e/y0770e05.pdf)), δίχα αγκάθκια στο εδρικόν ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Bramidae)).
+- Κεντρολοφίδες: έναν συνεχές ραχιαίον, τζ̌αι τα αγκάθκια του εδρικού κολλημένα με τες ακτίνες ([FAO](https://www.fao.org/docrep/pdf/009/y4162e/y4162e55.pdf)).
+- Λαμπρίδες: έναν ραχιαίον τζ̌αι έναν εδρικόν, δίχα χωριστόν κομμάτιν ([FAO](https://www.fao.org/4/y4161e/y4161e24.pdf)).
+- Στρωματεΐδες (στην Ελλάδαν [ψευτολίτσα](https://www.fishbase.se/comnames/1198)): έναν ραχιαίον τζ̌αι έναν εδρικόν, με λλία αδύναμα αγκάθκια ([FAO](https://www.fao.org/4/y4162e/y4162e56.pdf)) ή με κοντές λεπίδες ([FAO](https://www.fao.org/4/ad468e/ad468eMV.pdf)).
 
 <figure>
   <picture>
@@ -73,12 +84,12 @@ slug: cy7-identification-cyp
   <figcaption>Τα αγκάθκια του CY_7 - κότσ̌ινα τα χωριστά αγκάθκια, μπλε η αρκή του μακρού πτερυγίου.</figcaption>
 </figure>
 
-Εμείναν τέσσερις, που έχουν ούλλες θκυο ραχιαία:
+Ταιρκάζζουν τέσσερις, αν η ράσ̌η εν πάνω. Έχουν διχάλαν στον νούρον τζ̌αι θκυο ραχιαία, το πρώτον με αγκάθκια:
 
-- [Καραντζ̌ίδες](https://www.fishbase.se/Summary/FamilySummary.php?Family=Carangidae) (μινέρκα, λίτσες)
-- [Πωματομίδες](https://www.fao.org/docrep/pdf/009/e9163e/e9163e3k.pdf)
-- [Νομεΐδες](https://www.fao.org/docrep/pdf/009/y4162e/y4162e55.pdf)
-- [Γεμπυλίδες](https://www.fao.org/4/y4162e/y4162e50.pdf)
+- Καραντζ̌ίδες (μινέρκα, λίτσες): 3-9 αγκάθκια, 18-37 ακτίνες ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Carangidae)).
+- Πωματομίδες: 7-8 αγκάθκια, 23-28 ακτίνες ([FAO](https://www.fao.org/docrep/pdf/009/e9163e/e9163e3k.pdf)).
+- Νομεΐδες: 9-12 λεγνά αγκάθκια, 15-32 ακτίνες ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Nomeidae), [FAO](https://www.fao.org/docrep/pdf/009/y4162e/y4162e55.pdf)).
+- Γεμπυλίδες: 8-10 αγκάθκια, 17-44 ακτίνες ([FAO](https://www.fao.org/4/y4162e/y4162e50.pdf)).
 
 # Μεθοδολογία
 
