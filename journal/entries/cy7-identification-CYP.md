@@ -138,18 +138,21 @@ slug: cy7-identification-cyp
       <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Τσ̌ιαττίζζει">✓</b> Χωριστόν πρώτον ραχιαίον πτερύγιον με σκληρά αγκάθκια. Το δεύτερον με έναν αγκάθθιν τζ̌αι 12-27 μαλαχτές ακτίνες. Ο νούρος διχαλωτός.</td>
       <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Αποκλείεται">✗</b> Εν έχουν δεύτερον ξεχωριστόν εδρικόν πτερύγιον.</td>
     </tr>
-    <tr>
-      <th scope="row"><img src="media/cy7-identification/silhouettes/Tetragonurus.svg" alt="" width="72"><span title="Τετραγωνουρίδες">Τετραγωνουρίδες</span><sup><a href="#cy7-src-tetragonuridae" aria-label="Πηγές για Τετραγωνουρίδες">5</a></sup></th>
-      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Μπορεί">;✓</b> Έχουν θκυο ραχιαία πτερύγια τζ̌αι έναν εδρικόν. Ο αριθμός των ακτινών εν μιτσής για το απολίθωμαν, τζ̌αι το σχήμαν του νούρου εν-ι-τσ̌ιαττίζζει.</td>
-      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον εδρικόν πτερύγιον.</td>
-    </tr>
   </tbody>
   <tbody>
     <tr class="cy7-group"><th scope="rowgroup" colspan="3">Γνωστά είδη που ταιρκάζζουν με την ράσ̌ην <b>κάτω</b></th></tr>
     <tr>
-      <th scope="row"><img src="media/cy7-identification/silhouettes/Sparidae.svg" alt="" width="72"><span title="Σπαρίδες">Σπαρίδες</span><sup><a href="#cy7-src-sparidae" aria-label="Πηγές για Σπαρίδες">6</a></sup></th>
+      <th scope="row"><img src="media/cy7-identification/silhouettes/Sparidae.svg" alt="" width="72"><span title="Σπαρίδες">Σπαρίδες</span><sup><a href="#cy7-src-sparidae" aria-label="Πηγές για Σπαρίδες">5</a></sup></th>
       <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον συνεχόμενον ραχιαίον πτερύγιον.</td>
       <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Μπορεί">;✓</b> Έναν μόνον εδρικόν πτερύγιον τζ̌αι ο αριθμός των αγκαθκιών/ακτινών (11-15) εν-ι-τσ̌ιαττίζζει. Όμως έχουσιν μ̌ιάλα κοιλιακά πτερύγια με 6 ακτίνες, τζ̌αι μπορεί να 'ν τζ̌είνα που φαίνουνται πασ' στο απολίθωμαν, διπλωμένα προς τα πίσω.</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr class="cy7-group"><th scope="rowgroup" colspan="3">Μάλλον όι με την ράσ̌ην <b>πάνω</b></th></tr>
+    <tr>
+      <th scope="row"><img src="media/cy7-identification/silhouettes/Tetragonurus.svg" alt="" width="72"><span title="Τετραγωνουρίδες">Τετραγωνουρίδες</span><sup><a href="#cy7-src-tetragonuridae" aria-label="Πηγές για Τετραγωνουρίδες">6</a></sup></th>
+      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Μάλλον όι">;✗</b> Το πισινόν ραχιαίον τζ̌αι το εδρικόν πτερύγιον τελ̌ειώννουν αρκετά ομπρός που τον νούρον. Όμως έσ̌ει θκυο ραχιαία πτερύγια. </td>
+      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον εδρικόν πτερύγιον.</td>
     </tr>
   </tbody>
   <tbody>
@@ -227,8 +230,8 @@ slug: cy7-identification-cyp
     <li id="cy7-src-gempylidae"><b>Gempylidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=414">FishBase</a> · <a href="https://www.fao.org/4/t0539e/t0539e05.pdf">FAO</a>.</li>
     <li id="cy7-src-nomeidae"><b>Nomeidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=422">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e55.pdf#page=3">FAO</a>.</li>
     <li id="cy7-src-pomatomidae"><b>Pomatomidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=311">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e05.pdf">FAO</a>.</li>
-    <li id="cy7-src-tetragonuridae"><b>Tetragonuridae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=424">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e56.pdf">FAO</a>.</li>
     <li id="cy7-src-sparidae"><b>Sparidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=330">FishBase</a> · <a href="https://www.fao.org/4/e9163e/e9163e4h.pdf">FAO</a>.</li>
+    <li id="cy7-src-tetragonuridae"><b>Tetragonuridae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=424">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e56.pdf">FAO</a>.</li>
     <li id="cy7-src-stromateidae"><b>Stromateidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=425">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e56.pdf#page=2">FAO</a>.</li>
     <li id="cy7-src-centrolophidae"><b>Centrolophidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=421">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e55.pdf">FAO</a>.</li>
     <li id="cy7-src-bramidae"><b>Bramidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=319">FishBase</a> · <a href="https://www.fao.org/4/y0770e/y0770e05.pdf">FAO</a>.</li>
