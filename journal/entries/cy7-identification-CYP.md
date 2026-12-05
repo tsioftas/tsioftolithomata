@@ -117,7 +117,7 @@ slug: cy7-identification-cyp
     </tr>
   </thead>
   <tbody>
-    <tr class="cy7-group"><th scope="rowgroup" colspan="3">Γνωστά είδη που ταιρκάζζουν με την ράσ̌ην <b>πάνω</b></th></tr>
+    <tr class="cy7-group"><th scope="rowgroup" colspan="3">Οικογένειες που τσ̌αττίζζουν</th></tr>
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Carangidae.svg" alt="" width="72"><span title="Καραντζ̌ίδες">Καραντζ̌ίδες</span><sup><a href="#cy7-src-carangidae" aria-label="Πηγές για Καραντζ̌ίδες">1</a></sup></th>
       <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Τσ̌ιαττίζζει">✓</b> Έχουν έναν μπροστινόν ραχιαίον πτερύγιον με αγκάθκια, έναν πισινόν με έναν αγκάθθιν τζ̌αι 18-37 μαλαχτές ακτίνες, τζ̌αι βαθκειάν διχάλαν στον νούρον.</td>
@@ -131,32 +131,41 @@ slug: cy7-identification-cyp
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Nomeus.svg" alt="" width="72"><span title="Νομεΐδες">Νομεΐδες</span><sup><a href="#cy7-src-nomeidae" aria-label="Πηγές για Νομεΐδες">3</a></sup></th>
       <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Τσ̌ιαττίζζει">✓</b> Έχουν θκυο χώρκα ραχιαία πτερύγια, το μπροστινόν με αγκάθκια τζ̌αι το πισινόν με 0-3 αγκάθκια τζ̌αι 15-32 μαλαχτές ακτίνες. Ο νούρος εν διχαλωτός.</td>
-      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Αποκλείεται">✗</b> Εν έχουν δεύτερον ξεχωριστόν εδρικόν πτερύγιον.</td>
+      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Μπορεί">;✓</b> Τα θωρακικά πτερύγια εν μακρά. Αν στο απολίθωμαν εν διπλωμένον προς τα πίσω, μπορεί οι ακτίνες του να ’ν τζ̌είνες που φαίνουνται χώρκα ομπρός που το εδρικόν.</td>
     </tr>
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Pomatomus.svg" alt="" width="72"><span title="Πωματομίδες">Πωματομίδες</span><sup><a href="#cy7-src-pomatomidae" aria-label="Πηγές για Πωματομίδες">4</a></sup></th>
       <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Τσ̌ιαττίζζει">✓</b> Χωριστόν πρώτον ραχιαίον πτερύγιον με σκληρά αγκάθκια. Το δεύτερον με έναν αγκάθθιν τζ̌αι 12-27 μαλαχτές ακτίνες. Ο νούρος διχαλωτός.</td>
       <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Αποκλείεται">✗</b> Εν έχουν δεύτερον ξεχωριστόν εδρικόν πτερύγιον.</td>
     </tr>
-  </tbody>
-  <tbody>
-    <tr class="cy7-group"><th scope="rowgroup" colspan="3">Γνωστά είδη που ταιρκάζζουν με την ράσ̌ην <b>κάτω</b></th></tr>
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Sparidae.svg" alt="" width="72"><span title="Σπαρίδες">Σπαρίδες</span><sup><a href="#cy7-src-sparidae" aria-label="Πηγές για Σπαρίδες">5</a></sup></th>
       <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον συνεχόμενον ραχιαίον πτερύγιον.</td>
-      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Μπορεί">;✓</b> Έναν μόνον εδρικόν πτερύγιον τζ̌αι ο αριθμός των αγκαθκιών/ακτινών (11-15) εν-ι-τσ̌ιαττίζζει. Όμως έχουσιν μ̌ιάλα κοιλιακά πτερύγια με 6 ακτίνες, τζ̌αι μπορεί να 'ν τζ̌είνα που φαίνουνται πασ' στο απολίθωμαν, διπλωμένα προς τα πίσω.</td>
+      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Μπορεί">;✓</b> Τα θωρακικά πτερύγια εν μακρά. Αν στο απολίθωμαν εν διπλωμένον προς τα πίσω, μπορεί οι ακτίνες του να ’ν τζ̌είνες που φαίνουνται χώρκα ομπρός που το εδρικόν.</td>
     </tr>
   </tbody>
   <tbody>
-    <tr class="cy7-group"><th scope="rowgroup" colspan="3">Μάλλον όι με την ράσ̌ην <b>πάνω</b></th></tr>
+    <tr class="cy7-group"><th scope="rowgroup" colspan="3">Οικογένειες πό'ν-ι-τσ̌ιαττίζζουν</th></tr>
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Tetragonurus.svg" alt="" width="72"><span title="Τετραγωνουρίδες">Τετραγωνουρίδες</span><sup><a href="#cy7-src-tetragonuridae" aria-label="Πηγές για Τετραγωνουρίδες">6</a></sup></th>
       <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Μάλλον όι">;✗</b> Το πισινόν ραχιαίον τζ̌αι το εδρικόν πτερύγιον τελ̌ειώννουν αρκετά ομπρός που τον νούρον. Όμως έσ̌ει θκυο ραχιαία πτερύγια. </td>
       <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον εδρικόν πτερύγιον.</td>
     </tr>
-  </tbody>
-  <tbody>
-    <tr class="cy7-group"><th scope="rowgroup" colspan="3">Αποκλείουνται τζ̌αι στες θκυο στάσεις με τα γνωρίσματα που φαίνουνται</th></tr>
+    <tr>
+      <th scope="row"><img src="media/cy7-identification/silhouettes/Lampris.svg" alt="" width="72"><span title="Λαμπρίδες">Λαμπρίδες</span><sup><a href="#cy7-src-lampridae" aria-label="Πηγές για Λαμπρίδες">14</a></sup></th>
+      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον συνεχόμενον ραχιαίον πτερύγιον.</td>
+      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Μάλλον όι">;✗</b> Έναν μόνον εδρικόν πτερύγιον· αν τζ̌αι φτάννει ως τα κοιλιακά πτερύγια οπότε θα εμπορούσεν να 'ν τζ̌είνα που φαίνουνται χώρκα στο απολίθωμαν. Όμως σες τζ̌είν' το σημείον το σχήμαν του σώματος εν πολλά χαρακτηριστικόν, πράμαν που εν φαίνεται στο απολίθωμαν.</td>
+    </tr>
+    <tr>
+      <th scope="row"><img src="media/cy7-identification/silhouettes/Mene.svg" alt="" width="72"><span title="Μηνίδες">Μηνίδες</span><sup><a href="#cy7-src-menidae" aria-label="Πηγές για Μηνίδες">15</a></sup></th>
+      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον συνεχόμενον ραχιαίον πτερύγιον.</td>
+      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Μάλλον όι">;✗</b> Έναν μόνον εδρικόν πτερύγιον· αν τζ̌αι φτάννει ως τα κοιλιακά πτερύγια οπότε θα εμπορούσεν να 'ν τζ̌είνα που φαίνουνται χώρκα στο απολίθωμαν. Όμως σες τζ̌είν' το σημείον το σχήμαν του σώματος εν πολλά χαρακτηριστικόν, πράμαν που εν φαίνεται στο απολίθωμαν.</td>
+    </tr>
+    <tr>
+      <th scope="row"><img src="media/cy7-identification/silhouettes/Trichiurus.svg" alt="" width="72"><span title="Τριχιουρίδες">Τριχιουρίδες</span><sup><a href="#cy7-src-trichiuridae" aria-label="Πηγές για Τριχιουρίδες">16</a></sup></th>
+      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον ραχιαίον πτερύγιον, μερικές φορές με βαθούλλωμαν στην μέσην αλλά δίχα να χωρίζζεται σε θκυο.</td>
+      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Αποκλείεται">✗</b> Ο νούρος τους εν μιτσής ή ανύπαρκτος. Το εδρικόν πτερύγιον εν χαμηλόν, με το πολύν θκυο αγκάθκια να στέκουν χώρκα ομπρός του - όι αρκετά για το CY_7.</td>
+    </tr>
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Peprilus.svg" alt="" width="72"><span title="Στρωματεΐδες">Στρωματεΐδες</span><sup><a href="#cy7-src-stromateidae" aria-label="Πηγές για Στρωματεΐδες">7</a></sup></th>
       <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον συνεχόμενον ραχιαίον πτερύγιον.</td>
@@ -191,21 +200,6 @@ slug: cy7-identification-cyp
       <th scope="row"><img src="media/cy7-identification/silhouettes/Syngnathus.svg" alt="" width="72"><span title="Συγγναθίδες">Συγγναθίδες</span><sup><a href="#cy7-src-syngnathidae" aria-label="Πηγές για Συγγναθίδες">13</a></sup></th>
       <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον συνεχόμενον ραχιαίον πτερύγιον.</td>
       <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον συνεχόμεον ή τζ̌αι χωρίς εδρικόν πτερύγιον.</td>
-    </tr>
-    <tr>
-      <th scope="row"><img src="media/cy7-identification/silhouettes/Lampris.svg" alt="" width="72"><span title="Λαμπρίδες">Λαμπρίδες</span><sup><a href="#cy7-src-lampridae" aria-label="Πηγές για Λαμπρίδες">14</a></sup></th>
-      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον συνεχόμενον ραχιαίον πτερύγιον.</td>
-      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Μάλλον όι">;✗</b> Έναν μόνον εδρικόν πτερύγιον· αν τζ̌αι φτάννει ως τα κοιλιακά πτερύγια οπότε θα εμπορούσεν να 'ν τζ̌είνα που φαίνουνται χώρκα στο απολίθωμαν. Όμως σες τζ̌είν' το σημείον το σχήμαν του σώματος εν πολλά χαρακτηριστικόν, πράμαν που εν φαίνεται στο απολίθωμαν.</td>
-    </tr>
-    <tr>
-      <th scope="row"><img src="media/cy7-identification/silhouettes/Mene.svg" alt="" width="72"><span title="Μηνίδες">Μηνίδες</span><sup><a href="#cy7-src-menidae" aria-label="Πηγές για Μηνίδες">15</a></sup></th>
-      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον συνεχόμενον ραχιαίον πτερύγιον.</td>
-      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Μάλλον όι">;✗</b> Έναν μόνον εδρικόν πτερύγιον· αν τζ̌αι φτάννει ως τα κοιλιακά πτερύγια οπότε θα εμπορούσεν να 'ν τζ̌είνα που φαίνουνται χώρκα στο απολίθωμαν. Όμως σες τζ̌είν' το σημείον το σχήμαν του σώματος εν πολλά χαρακτηριστικόν, πράμαν που εν φαίνεται στο απολίθωμαν.</td>
-    </tr>
-    <tr>
-      <th scope="row"><img src="media/cy7-identification/silhouettes/Trichiurus.svg" alt="" width="72"><span title="Τριχιουρίδες">Τριχιουρίδες</span><sup><a href="#cy7-src-trichiuridae" aria-label="Πηγές για Τριχιουρίδες">16</a></sup></th>
-      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον ραχιαίον πτερύγιον, μερικές φορές με βαθούλλωμαν στην μέσην αλλά δίχα να χωρίζζεται σε θκυο.</td>
-      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Αποκλείεται">✗</b> Ο νούρος τους εν μιτσής ή ανύπαρκτος. Το εδρικόν πτερύγιον εν χαμηλόν, με το πολύν θκυο αγκάθκια να στέκουν χώρκα ομπρός του - όι αρκετά για το CY_7.</td>
     </tr>
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Zenopsis.svg" alt="" width="72"><span title="Ζεΐδες">Ζεΐδες</span><sup><a href="#cy7-src-zeidae" aria-label="Πηγές για Ζεΐδες">17</a></sup></th>
