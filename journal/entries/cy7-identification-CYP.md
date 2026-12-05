@@ -84,56 +84,168 @@ slug: cy7-identification-cyp
 
 # Οικογενειακόν ξεκαθάρισμαν
 
-Τον Νιόβρην του 2026 άρκεψα να κάμνω έλεγχον σε ούλλες τες ταυτοποιήσεις της συλλογής, με την βοήθειαν τεχνητής νοημοσύνης για συλλογήν δεδομένων τζ̌αι ψυχολογικήν υποστήριξην (λολ). Φτάννοντας στο CY_7, αποφάσισα να αξιοποιήσω στο έπακρον την ποιότητα που εδιατηρήθην το απολίθωμαν. Αλλά εφόσον εν είμαι ειδικός, εκατέφυγα στον Κλαύδιον να κάμει έρευναν τζ̌αι να εύρει τες οικογένειες που μπορεί το δείγμαν να ανήκει. Ο πίνακας δείχνει είντα τσ̌ιαττίζζει για κάθε οικογένειαν, με την ράσ̌ην του απολιθώματος πάνω τζ̌αι με την ράσ̌ην κάτω.
+Τον Νιόβρην του 2026 άρκεψα να κάμνω έλεγχον σε ούλλες τες ταυτοποιήσεις της συλλογής, με την βοήθειαν τεχνητής νοημοσύνης για συλλογήν δεδομένων τζ̌αι ψυχολογικήν υποστήριξην (λολ). Φτάννοντας στο CY_7, αποφάσισα να αξιοποιήσω στο έπακρον την ποιότητα που εδιατηρήθην το απολίθωμαν. Εξεκίνησα 
 
-**1. Τι φαίνεται στες φωτογραφίες.** Νούρος με βαθκειάν διχάλαν, τουλάχιστον 3 αγκάθκια χωριστά που το μακρύν πτερύγιον, τζ̌αι τουλάχιστον 23 ακτίνες στο μακρύν πτερύγιον.
+Άρκεψα την έρευνάν μου εξετάζοντας το απολίθωμαν τζ̌αι γυρεύκοντας είντα ψάρκα ευρεθήκαν προηγουμένως στον ίδδιον τόπον:
 
-**2. Είντα ψάρκα έσ̌ει στην Αλάσσαν.** Τα πιο συνηθισμένα ψάρκα της Αλάσσας εν πιθκιαύλια (Συγγναθίδες), τζ̌αι πιο σπάνια οι σαρτέλλες (Κλουπεΐδες) τζ̌αι τα σπαθόψαρκα (Τριχιουρίδες) ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf), σ. 1036). Κανέναν που τούτα εν ταιρκάζζει με το CY_7:
 
-- οι σαρτέλλες έχουν έναν μιτσίν ραχιαίον πτερύγιον στην μέσην του σώματος, μόνον με μαλαχτές ακτίνες ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Clupeidae))·
-- τα σπαθόψαρκα έχουν σώμαν μακρουλλόν σαν κορδέλλαν τζ̌αι μιτσίν νούρον, αν έχουν καν ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Trichiuridae))·
-- τα πιθκιαύλια έχουν κοκκαλένια λέπια σε δαχτύλιους γυρόν-γυρόν που το σώμαν ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Syngnathidae)).
+**1. Είνταμπου φαίνεται στες φωτογραφίες.** Νούρος με βαθκειάν διχάλαν. Έναν πτερύγιον σε κάθε πάνταν που φτάννει ως τον νούρον. Το έναν εν σώζζεται ολόκληρον αλλά φατσάρει συμμετρικόν με το άλλον, όσον φαίνεται. Το πτερύγιον που σώζζεται ολόκληρον αριθμά γύρω στες 22 ακτίνες, οι οποίες παρουσιάζουν διακλαδώσεις τζ̌αι πιθανώς τμηματοποίησην. Ομπρός που το ολόκληρον πτερύγιον, χωριστά, φαίνουνται 3-4 αγκάθκια/ακτίνες.
 
-**3. Ποιες οικογένειες αποκλείουνται.** Ο Πράκτορας (Κλαύδιος/Claude) εσύγκρινεν το CY_7 με τες περιγραφές του FishBase τζ̌αι του FAO. Οι οδηγοί του FAO εν για συγκεκριμένες περιοχές τζ̌αι για τωρασινά ψάρκα.
+**2. Είντα ψάρκα έσ̌ει στην Αλάσσαν.** Τα πιο συνηθισμένα ψάρκα της Αλάσσας εν πιθκιαύλια (Συγγναθίδες), τζ̌αι πιο σπάνια σαρτέλλες (Κλουπεΐδες) τζ̌αι σπαθόψαρκα (Τριχιουρίδες) ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf), σ. 1036). Κ
 
-Εν τσ̌ιαττίζζουν δώδεκα, όπως τζ̌αι να γυρίσεις το ψάριν:
-
-- Κορυφαινίδες: εν έχουν αγκάθκια ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Coryphaenidae)).
-- Μηνίδες: εν έχουν αγκάθκια ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Menidae)).
-- Καπροΐδες: στροντζ̌υλός νούρος ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Caproidae)).
-- Ζεΐδες: νούρος δίχα διχάλαν ([FAO](https://www.fao.org/docrep/pdf/009/y4161e/y4161e41.pdf)).
-- Σκομβρίδες (σκουμπριά): μιτσ̌ιά πτερυγιούθκια πριν τον νούρον ([FAO](https://www.fao.org/4/y4162e/y4162e52.pdf)). Του CY_7 τα μακρά πτερύγια φτάννουν αδιάκοπα ως τον νούρον.
-- Τετραγωνουρίδες: το πολλύν 17 ακτίνες στο δεύτερον ραχιαίον, τζ̌αι το πολλύν 17 στο εδρικόν μαζίν με το αγκάθιν ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Tetragonuridae)).
-- Σπαρίδες: έναν μόνον ραχιαίον, τζ̌αι ως 15 αγκάθκια τζ̌αι ακτίνες μαζί στο εδρικόν ([FAO](https://www.fao.org/docrep/pdf/009/e9163e/e9163e4h.pdf)).
-- Πωματομίδες: η διχάλα του νούρου τους έννεν βαθκειά ([FAO](https://www.fao.org/docrep/pdf/009/e9163e/e9163e3k.pdf)).
-- Βραμίδες (στην Ελλάδαν [θαλασσομπράμα](https://www.fishbase.se/comnames/391)): έναν μόνον ραχιαίον ([FAO](https://www.fao.org/4/y0770e/y0770e05.pdf)), δίχα αγκάθκια στο εδρικόν ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Bramidae)).
-- Τζ̌εντρολοφίδες: έναν συνεχές ραχιαίον, τζ̌αι τα αγκάθκια του εδρικού κολλημένα με τες ακτίνες ([FAO](https://www.fao.org/docrep/pdf/009/y4162e/y4162e55.pdf)).
-- Λαμπρίδες: έναν ραχιαίον τζ̌αι έναν εδρικόν, δίχα χωριστόν κομμάτιν ([FAO](https://www.fao.org/4/y4161e/y4161e24.pdf)).
-- Στρωματεΐδες (στην Ελλάδαν [ψευτολίτσα](https://www.fishbase.se/comnames/1198)): έναν μόνον ραχιαίον ([FAO](https://www.fao.org/4/y4162e/y4162e56.pdf)), τζ̌αι τα αγκάθκια του εδρικού κολλημένα με τες ακτίνες ([Haedrich 1967](https://archive.org/download/biostor-748/biostor-748.pdf)).
+Εφόσον εν είμαι ειδικός, εκατέφυγα στον Κλαύδιον (Claude) να κάμει έρευναν τζ̌αι να εύρει τες οικογένειες που μπορεί το δείγμαν να ανήκει. Ο πίνακας δείχνει για 19 οικογένειες είντα τσ̌ιαττίζζει για κάθε μιαν, λαμβάννοντας υπόψιν τους θκυο διαφορετικούς προσανατολισμούς του απολιθώματος (ράσ̌η πάνω ή κάτω).
 
 <figure>
   <picture>
     <source srcset="media/cy7-identification/webp_dir/cy7-spines.webp 1x" type="image/webp">
-    <img src="media/cy7-identification/cy7-spines.jpg" alt="Το CY_7 που κοντά: κότσ̌ινες τελειούες γυρόν που τα χωριστά αγκάθκια τζ̌αι μπλε τελειούες στην αρκήν του μακρού πτερυγίου.">
+    <img src="media/cy7-identification/cy7-spines.jpg" alt="Το CY_7 που κοντά: κότσ̌ινες τελειούες γυρόν που τα χωριστά αγκάθκια τζ̌αι μπλε τελειούες στην αρκήν του σωζόμενου πτερυγίου.">
   </picture>
-  <figcaption>Τα αγκάθκια του CY_7 - κότσ̌ινα τα χωριστά αγκάθκια, μπλε η αρκή του μακρού πτερυγίου.</figcaption>
+  <figcaption>Τα αγκάθκια του CY_7 - κότσ̌ινα τα χωριστά αγκάθκια, μπλε η αρκή του σωζόμενου πτερυγίου.</figcaption>
 </figure>
 
-Αν η ράσ̌η εν πάνω, τα χώρκα αγκάθκια εν του ραχιαίου πτερυγίου. Τσ̌ιαττίζζουν τρεις:
+(TODO: I edited and reordered things in this table. make sure the order matches what is below in the references list)
+<table class="cy7-screen" id="cy7-family-table">
+  <caption>
+    <img class="cy7-screen-key" src="media/cy7-identification/cy7-table-key.svg" alt="Σχέδιον με το χώρκα ραχιαίον, τα χώρκα αγκάθκια ομπρός που το εδρικόν, τες μαλαχτές ακτίνες του κάθε πτερυγίου, την διχάλαν του νούρου τζ̌αι πτερυγιούθκια.">
+    <strong>Ποια οικογένεια έσ̌ει τούτα τα γνωρίσματα μαζίν;</strong>
+    Στο CY_7 φαίνουνται χώρκα αγκάθκια ή ακτίνες ομπρός που το εδρικόν ή ραχιαίον πτερύγιον, βαθκειά διχάλα στον νούρον τζ̌αι συνεχόμενες ακτίνες ως πίσω τζ̌αι στο ραχιαίον τζ̌αι στο εδρικόν, δίχως πτερυγιούθκια.
+  </caption>
+  <thead>
+    <tr>
+      <th scope="row">Στο ψάριν του CY_7</th>
+      <th scope="col">Με την ράσ̌ην πάνω<small>Τα αγκάθκια θα ήτουν σε χώρκα <b>ραχιαίον</b> πτερύγιον, ομπρός που το πίσω ραχιαίον. Του εδρικού πτερυγίου σώζεται μόνον η πισινή άκρα του.</small></th>
+      <th scope="col">Με την ράσ̌ην κάτω<small>Τα αγκάθκια θα ήτουν σε χώρκα <b>εδρικόν</b> πτερύγιον, ομπρός που το πίσω εδρικόν. Του ραχιαίου πτερυγίου σώζεται μόνον η πισινή άκρα του.</small></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="cy7-group"><th scope="rowgroup" colspan="3">Γνωστά είδη που ταιρκάζζουν με την ράσ̌ην <b>πάνω</b></th></tr>
+    <tr>
+      <th scope="row"><img src="media/cy7-identification/silhouettes/Carangidae.svg" alt="" width="72"><span title="Καραντζ̌ίδες">Καραντζ̌ίδες</span><sup><a href="#cy7-src-carangidae" aria-label="Πηγές για Καραντζ̌ίδες">1</a></sup></th>
+      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Τσ̌ιαττίζζει">✓</b> Έχουν έναν μπροστινόν ραχιαίον πτερύγιον με αγκάθκια, έναν πισινόν με έναν αγκάθθιν τζ̌αι 18-37 μαλαχτές ακτίνες, τζ̌αι βαθκειάν διχάλαν στον νούρον.</td>
+      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Μάλλον όι">;✗</b> Το πολλύν δκυο χώρκα αγκάθκια ομπρός που το εδρικόν πτερύγιον· λλιόττερα απ' όσα φαίνουνται στο απολίθωμαν.</td>
+    </tr>
+    <tr>
+      <th scope="row"><img src="media/cy7-identification/silhouettes/Ruvettus.svg" alt="" width="72"><span title="Γεμπυλίδες">Γεμπυλίδες</span><sup><a href="#cy7-src-gempylidae" aria-label="Πηγές για Γεμπυλίδες">3</a></sup></th>
+      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Τσ̌ιαττίζζει">✓</b> Έχουν έναν μπροστινον ραχιαίον πτερύγιον με αγκάθκια, έναν πισινόν με 0-1 αγκάθθιν τζ̌αι 17-44 μαλαχτές ακτίνες. Ο νούρος του εν διχαλωτός.</td>
+      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Μάλλον όι">;✗</b> Το πολλύν δκυο χώρκα αγκάθκια ομπρός που το εδρικόν πτερύγιον· λλιόττερα απ' όσα φαίνουνται στο απολίθωμαν.</td>
+    </tr>
+    <tr>
+      <th scope="row"><img src="media/cy7-identification/silhouettes/Nomeus.svg" alt="" width="72"><span title="Νομεΐδες">Νομεΐδες</span><sup><a href="#cy7-src-nomeidae" aria-label="Πηγές για Νομεΐδες">2</a></sup></th>
+      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Τσ̌ιαττίζζει">✓</b> Έχουν θκυο χώρκα ραχιαία πτερύγια, το μπροστινόν με αγκάθκια τζ̌αι το πισινόν με 0-3 αγκάθκια τζ̌αι 15-32 μαλαχτές ακτίνες. Ο νούρος εν διχαλωτός.</td>
+      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Αποκλείεται">✗</b> Εν έχουν δεύτερον ξεχωριστόν εδρικόν πτερύγιον.</td>
+    </tr>
+    <tr>
+      <th scope="row"><img src="media/cy7-identification/silhouettes/Pomatomus.svg" alt="" width="72"><span title="Πωματομίδες">Πωματομίδες</span><sup><a href="#cy7-src-pomatomidae" aria-label="Πηγές για Πωματομίδες">4</a></sup></th>
+      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Τσ̌ιαττίζζει">✓</b> Χωριστόν πρώτον ραχιαίον πτερύγιον με σκληρά αγκάθκια. Το δεύτερον με έναν αγκάθθιν τζ̌αι 12-27 μαλαχτές ακτίνες. Ο νούρος διχαλωτός.</td>
+      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Αποκλείεται">✗</b> Εν έχουν δεύτερον ξεχωριστόν εδρικόν πτερύγιον.</td>
+    </tr>
+    <tr>
+      <th scope="row"><img src="media/cy7-identification/silhouettes/Tetragonurus.svg" alt="" width="72"><span title="Τετραγωνουρίδες">Τετραγωνουρίδες</span><sup><a href="#cy7-src-tetragonuridae" aria-label="Πηγές για Τετραγωνουρίδες">10</a></sup></th>
+      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Μπορεί">;✓</b> Έχουν θκυο ραχιαία πτερύγια τζ̌αι έναν εδρικόν. Ο αριθμός των ακτινών εν μιτσής για το απολίθωμαν, τζ̌αι το σχήμαν του νούρου εν-ι-τσ̌ιαττίζζει.</td>
+      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον εδρικόν πτερύγιον.</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr class="cy7-group"><th scope="rowgroup" colspan="3">Γνωστά είδη που ταιρκάζζουν με την ράσ̌ην <b>κάτω</b></th></tr>
+    <tr>
+      <th scope="row"><img src="media/cy7-identification/silhouettes/Sparidae.svg" alt="" width="72"><span title="Σπαρίδες">Σπαρίδες</span><sup><a href="#cy7-src-sparidae" aria-label="Πηγές για Σπαρίδες">9</a></sup></th>
+      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον συνεχόμενον ραχιαίον πτερύγιον.</td>
+      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Μπορεί">;✓</b> Έναν μόνον εδρικόν πτερύγιον τζ̌αι ο αριθμός των αγκαθκιών/ακτινών (11-15) εν-ι-τσ̌ιαττίζζει. Όμως έχουσιν μ̌ιάλα κοιλιακά πτερύγια με 6 ακτίνες, τζ̌αι μπορεί να 'ν τζ̌είνα που φαίνουνται πασ' στο απολίθωμαν, διπλωμένα προς τα πίσω.</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr class="cy7-group"><th scope="rowgroup" colspan="3">Αποκλείουνται τζ̌αι στες θκυο στάσεις με τα γνωρίσματα που φαίνουνται</th></tr>
+    <tr>
+      <th scope="row"><img src="media/cy7-identification/silhouettes/Peprilus.svg" alt="" width="72"><span title="Στρωματεΐδες">Στρωματεΐδες</span><sup><a href="#cy7-src-stromateidae" aria-label="Πηγές για Στρωματεΐδες">5</a></sup></th>
+      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον συνεχόμενον ραχιαίον πτερύγιον.</td>
+      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον συνεχόμενον εδρικόν πτερύγιον.</td>
+    </tr>
+    <tr>
+      <th scope="row"><img src="media/cy7-identification/silhouettes/Icichthys.svg" alt="" width="72"><span title="Τζ̌εντρολοφίδες">Τζ̌εντρολοφίδες</span><sup><a href="#cy7-src-centrolophidae" aria-label="Πηγές για Τζ̌εντρολοφίδες">6</a></sup></th>
+      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον συνεχόμενον ραχιαίον πτερύγιον.</td>
+      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον συνεχόμεον εδρικόν πτερύγιον.</td>
+    </tr>
+    <tr>
+      <th scope="row"><img src="media/cy7-identification/silhouettes/Brama.svg" alt="" width="72"><span title="Βραμίδες">Βραμίδες</span><sup><a href="#cy7-src-bramidae" aria-label="Πηγές για Βραμίδες">7</a></sup></th>
+      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον συνεχόμενον ραχιαίον πτερύγιον.</td>
+      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον συνεχόμεον εδρικόν πτερύγιον.</td>
+    </tr>
+    <tr>
+      <th scope="row"><img src="media/cy7-identification/silhouettes/Polymixia.svg" alt="" width="72"><span title="Πολυμιξίδες">Πολυμιξίδες</span><sup><a href="#cy7-src-polymixiidae" aria-label="Πηγές για Πολυμιξίδες">8</a></sup></th>
+      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον συνεχόμενον ραχιαίον πτερύγιον.</td>
+      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον συνεχόμεον εδρικόν πτερύγιον.</td>
+    </tr>
+    <tr>
+      <th scope="row"><img src="media/cy7-identification/silhouettes/Coryphaena.svg" alt="" width="72"><span title="κορυφαινίδες">Κορυφαινίδες</span><sup><a href="#cy7-src-coryphaenidae" aria-label="Πηγές για Κορυφαινίδες">16</a></sup></th>
+      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον συνεχόμενον ραχιαίον πτερύγιον.</td>
+      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον συνεχόμεον εδρικόν πτερύγιον.</td>
+    </tr>
+    <tr>
+      <th scope="row"><img src="media/cy7-identification/silhouettes/Clupea.svg" alt="" width="72"><span title="Κλουπεΐδες">Κλουπεΐδες</span><sup><a href="#cy7-src-clupeidae" aria-label="Πηγές για Κλουπεΐδες">18</a></sup></th>
+      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον συνεχόμενον ραχιαίον πτερύγιον.</td>
+      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον συνεχόμεον εδρικόν πτερύγιον.</td>
+    </tr>
+    <tr>
+      <th scope="row"><img src="media/cy7-identification/silhouettes/Syngnathus.svg" alt="" width="72"><span title="Συγγναθίδες">Συγγναθίδες</span><sup><a href="#cy7-src-syngnathidae" aria-label="Πηγές για Συγγναθίδες">19</a></sup></th>
+      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον συνεχόμενον ραχιαίον πτερύγιον.</td>
+      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον συνεχόμεον ή τζ̌αι χωρίς εδρικόν πτερύγιον.</td>
+    </tr>
+    <tr>
+      <th scope="row"><img src="media/cy7-identification/silhouettes/Lampris.svg" alt="" width="72"><span title="Λαμπρίδες">Λαμπρίδες</span><sup><a href="#cy7-src-lampridae" aria-label="Πηγές για Λαμπρίδες">17</a></sup></th>
+      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον συνεχόμενον ραχιαίον πτερύγιον.</td>
+      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Μάλλον όι">;✗</b> Έναν μόνον εδρικόν πτερύγιον· αν τζ̌αι φτάννει ως τα κοιλιακά πτερύγια οπότε θα εμπορούσεν να 'ν τζ̌είνα που φαίνουνται χώρκα στο απολίθωμαν. Όμως σες τζ̌είν' το σημείον το σχήμαν του σώματος εν πολλά χαρακτηριστικόν, πράμαν που εν φαίνεται στο απολίθωμαν.</td>
+    </tr>
+    <tr>
+      <th scope="row"><img src="media/cy7-identification/silhouettes/Mene.svg" alt="" width="72"><span title="Μηνίδες">Μηνίδες</span><sup><a href="#cy7-src-menidae" aria-label="Πηγές για Μηνίδες">11</a></sup></th>
+      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον συνεχόμενον ραχιαίον πτερύγιον.</td>
+      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Μάλλον όι">;✗</b> Έναν μόνον εδρικόν πτερύγιον· αν τζ̌αι φτάννει ως τα κοιλιακά πτερύγια οπότε θα εμπορούσεν να 'ν τζ̌είνα που φαίνουνται χώρκα στο απολίθωμαν. Όμως σες τζ̌είν' το σημείον το σχήμαν του σώματος εν πολλά χαρακτηριστικόν, πράμαν που εν φαίνεται στο απολίθωμαν.</td>
+    </tr>
+    <tr>
+      <th scope="row"><img src="media/cy7-identification/silhouettes/Trichiurus.svg" alt="" width="72"><span title="Τριχιουρίδες">Τριχιουρίδες</span><sup><a href="#cy7-src-trichiuridae" aria-label="Πηγές για Τριχιουρίδες">15</a></sup></th>
+      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον ραχιαίον πτερύγιον, μερικές φορές με βαθούλλωμαν στην μέσην αλλά δίχα να χωρίζζεται σε θκυο.</td>
+      <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Αποκλείεται">✗</b> Ο νούρος τους εν μιτσής ή ανύπαρκτος. Το εδρικόν πτερύγιον εν χαμηλόν, με το πολύν θκυο αγκάθκια να στέκουν χώρκα ομπρός του - όι αρκετά για το CY_7.</td>
+    </tr>
+    <tr>
+      <th scope="row"><img src="media/cy7-identification/silhouettes/Zenopsis.svg" alt="" width="72"><span title="Ζεΐδες">Ζεΐδες</span><sup><a href="#cy7-src-zeidae" aria-label="Πηγές για Ζεΐδες">12</a></sup></th>
+      <td colspan="2"><span class="cy7-case">Τζ̌αι στες θκυο στάσεις</span><b aria-label="Αποκλείεται">✗</b> Ο νούρος τους εν στροντζ̌υλός δίχα διχάλαν. Οι ακτίνες του ραχιαίου τζ̌αι του εδρικού πτερυγίου εν δίχα διακλαδώσεις.</td>
+    </tr>
+    <tr>
+      <th scope="row"><img src="media/cy7-identification/silhouettes/Capros.svg" alt="" width="72"><span title="Καπροΐδες">Καπροΐδες</span><sup><a href="#cy7-src-caproidae" aria-label="Πηγές για Καπροΐδες">13</a></sup></th>
+      <td colspan="2"><span class="cy7-case">Τζ̌αι στες θκυο στάσεις</span><b aria-label="Αποκλείεται">✗</b> Ο νούρος τους εν στροντζ̌υλός δίχα διχάλαν.</td>
+    </tr>
+    <tr>
+      <th scope="row"><img src="media/cy7-identification/silhouettes/Scomber.svg" alt="" width="72"><span title="Σκομβρίδες">Σκομβρίδες</span><sup><a href="#cy7-src-scombridae" aria-label="Πηγές για Σκομβρίδες">14</a></sup></th>
+      <td colspan="2"><span class="cy7-case">Τζ̌αι στες θκυο στάσεις</span><b aria-label="Αποκλείεται">✗</b> Έχουσιν πτερυγιούθκια μεταξύ του νούρου τζ̌αι του ραχιαίου τζ̌αι εδρικού πτερυγίου. Στο απολίθωμαν τα πτερύγια φτάννουν ως τον νούρον.</td>
+    </tr>
+  </tbody>
+</table>
 
-- Καραντζ̌ίδες (μινέρκα, λίτσες): θκυο ραχιαία, το πρώτον με 3-9 αγκάθκια, το δεύτερον συνήθως με 18-37 ακτίνες ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Carangidae)).
-- Νομεΐδες: θυκο ραχιαία, το πρώτον με 9-12 λεγνά αγκάθκια, το δεύτερον με 15-32 ακτίνες ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Nomeidae)).
-- Γεμπυλίδες: θκυο ραχιαία, το πρώτον με 8-10 αγκάθκια, το δεύτερον με 17-44 ακτίνες ([FAO](https://www.fao.org/4/y4162e/y4162e50.pdf)).
-
-Αν η ράσ̌η εν κάτω, τα χώρκα αγκάθκια εν του εδρικού πτερυγίου. Που τες οικογένειες που ελέγξαμεν, εν τσ̌ιαττίζζει καμιά.
-
-<figure>
-  <picture>
-    <source srcset="media/cy7-identification/webp_dir/cy7-lineup.webp 1x" type="image/webp">
-    <img src="media/cy7-identification/cy7-lineup.jpg" alt="Σιλουέττες ψαρκών: οι τρεις οικογένειες που τσ̌ιαττίζζουν (Καραντζ̌ίδες, Γεμπυλίδες, Νομεΐδες) τζ̌αι οι δώδεκα που εν τσ̌ιαττίζζουν.">
-  </picture>
-  <figcaption>Οι οικογένειες που ελέγξαμεν - οι άδειες θέσεις εν όπου εν εύραμεν σιλουέτταν να βάλουμεν. Σιλουέττες που το <a href="https://www.phylopic.org/">PhyloPic</a>, με αλλαγμένον χρώμαν: <a href="https://www.phylopic.org/images/4eadbf2e-8256-4bbd-85cc-a3606762ae89">Ruvettus</a> (John E. Randall, vectorized by Russell Engelman, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), <a href="https://www.phylopic.org/images/043baf6f-40f4-4c1b-b267-b853bf26b435">Nomeus</a> (Tony Ayling, vectorized by T. Michael Keesey, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>), <a href="https://www.phylopic.org/images/3641b536-643e-41db-9f34-a1e406276f4a">Coryphaena</a> (Richard Winterbottom, vectorized by Russell Engelman, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)· οι υπόλοιπες CC0 ή public domain.</figcaption>
-</figure>
+(TODO: fix these. the order should be the same as in the table. also it's a  bit too specific. keep it to FishBase and FAO sources only. I removed an outdaded source for Stromateidae)
+<details class="cy7-notes">
+  <summary>Πηγές για τα γνωρίσματα</summary>
+  <p>Οι περιγραφές αφορούν τα σημμερινά είδη των οδηγών. Οι καταχωρήσεις για τες οικογένειες τζ̌αι τα πτερυγιούθκια εν που το FishBase 25.04. <a href="https://huggingface.co/datasets/cboettig/fishbase/blob/main/data/fb/v25.04/parquet/families.parquet">Οικογένειες</a> · <a href="https://huggingface.co/datasets/cboettig/fishbase/blob/main/data/fb/v25.04/parquet/morphdat.parquet">Γνωρίσματα ανά είδος</a>.</p>
+  <ol>
+    <li id="cy7-src-carangidae"><b>Carangidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=314">FishBase</a> · <a href="https://www.fao.org/4/x2400e/x2400e51.pdf">FAO</a> · <a href="https://www.fao.org/4/y4162e/y4162e06.pdf#page=14">FAO · <i>Caranx crysos</i></a> · <a href="https://watlfish.com/species/caragidae/archives/2012/06/06/caranx-crysos/">Σχήμαν του νούρου</a>.</li>
+    <li id="cy7-src-nomeidae"><b>Nomeidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=422">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e55.pdf#page=3">FAO</a> · <a href="https://fishesofaustralia.net.au/home/species/2927"><i>Nomeus</i></a> · <a href="https://www.fishbase.se/physiology/Nomeus_gronovii">Πτερυγιούθκια · <i>Nomeus gronovii</i></a>.</li>
+    <li id="cy7-src-gempylidae"><b>Gempylidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=414">FishBase</a> · <a href="https://www.fao.org/4/t0539e/t0539e05.pdf">FAO</a> · <a href="https://www.fao.org/4/y4162e/y4162e50.pdf">Ακτίνες</a> · <a href="https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers17-05/010011191.pdf#page=137">Διχάλα · <i>Rexea</i></a> · <a href="https://www.fao.org/4/y4162e/y4162e50.pdf#page=5">FAO · <i>Diplospinus</i></a> · <a href="https://www.fao.org/4/ad468e/ad468eDX.pdf#page=7">Πτερυγιούθκια · <i>Diplospinus</i></a>.</li>
+    <li id="cy7-src-pomatomidae"><b>Pomatomidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=311">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e05.pdf">FAO</a> · <a href="https://repository.library.noaa.gov/view/noaa/33309/noaa_33309_DS1.pdf#page=13">NOAA</a> · <a href="https://txmarspecies.tamug.edu/fishdetails.cfm?scinameID=Pomatomus+saltatrix">Texas A&amp;M</a> · <a href="https://www.fao.org/4/x2400e/x2400e50.pdf#page=2">Βάθος της διχάλας · Collette</a> · <a href="https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/fish-bull/fb53.14.pdf#page=33">Βάθος της διχάλας · Bigelow &amp; Schroeder</a>.</li>
+    <li id="cy7-src-stromateidae"><b>Stromateidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=425">FishBase</a> · <a href="https://www.fao.org/4/x3478e/x3478e10.pdf#page=36">Ακτίνες · Ναμίμπια</a> · <a href="https://www.fao.org/4/x2400e/x2400e51.pdf#page=2">Αγκάθκια του <i>Pampus</i></a>.</li>
+    <li id="cy7-src-centrolophidae"><b>Centrolophidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=421">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e55.pdf">FAO</a> · <a href="https://www.fao.org/4/x3478e/x3478e10.pdf#page=36">Ακτίνες · Ναμίμπια</a>.</li>
+    <li id="cy7-src-bramidae"><b>Bramidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=319">FishBase</a> · <a href="https://www.fao.org/4/y0770e/y0770e05.pdf">FAO</a> · <a href="https://www.fao.org/4/x2401e/x2401e17.pdf#page=25">Ραχιαίον τζ̌αι εδρικόν</a>.</li>
+    <li id="cy7-src-polymixiidae"><b>Polymixiidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=238">FishBase</a> · <a href="https://biogeodb.stri.si.edu/caribbean/en/thefishes/taxon/3054">Smithsonian</a> · <a href="https://biogeodb.stri.si.edu/caribbean/en/thefishes/species/3055">Ακτίνες · <i>P. lowei</i></a> · <a href="https://www.fra.go.jp/jamarc/archive/database/indian/10/10.htm">Διχάλα · <i>P. busakhini</i></a>.</li>
+    <li id="cy7-src-sparidae"><b>Sparidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=330">FishBase</a> · <a href="https://www.fao.org/4/e9163e/e9163e4h.pdf">FAO</a> · <a href="https://www.fishbase.se/physiology/Calamus_penna">Καταχώρηση για <i>Calamus penna</i></a>.</li>
+    <li id="cy7-src-tetragonuridae"><b>Tetragonuridae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=424">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e56.pdf">FAO</a> · <a href="https://www.fra.go.jp/jamarc/archive/database/indian/45/45.htm">Διχάλα · <i>T. atlanticus</i></a>.</li>
+    <li id="cy7-src-menidae"><b>Menidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=317">FishBase</a> · <a href="https://www.fao.org/4/y0770e/y0770e02.pdf">FAO</a> · <a href="https://www.fishbase.se/summary/Mene-maculata.html">Ακτίνες · <i>Mene maculata</i></a>.</li>
+    <li id="cy7-src-zeidae"><b>Zeidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=249">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e41.pdf#page=5">FAO</a> · <a href="https://www.fao.org/4/x2400e/x2400e17.pdf#page=3">Ραχιαίον τζ̌αι νούρος</a> · <a href="https://www.ciesm.org/atlas_preview/Zenopsisconchifer.php"><i>Zenopsis conchifer</i></a>.</li>
+    <li id="cy7-src-caproidae"><b>Caproidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=252">FishBase</a> · <a href="https://fishes-fnam.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=110013">Ακτίνες · <i>Capros aper</i></a> · <a href="https://www.fishbase.se/summary/Capros-aper.html"><i>Capros aper</i></a>.</li>
+    <li id="cy7-src-scombridae"><b>Scombridae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=416">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e52.pdf">FAO</a> · <a href="https://www.kahaku.go.jp/research/db/zoology/Fishes_of_Andaman_Sea/contents/carangidae/top.html">Kimura</a> · <a href="https://fishbase.org/summary/118">Ακτίνες · <i>Scomber scombrus</i></a>.</li>
+    <li id="cy7-src-trichiuridae"><b>Trichiuridae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=415">FishBase</a> · <a href="https://www.fao.org/4/t0539e/t0539e09.pdf">FAO</a> · <a href="https://www.fao.org/4/y4162e/y4162e50.pdf">Πτερυγιούθκια</a> · <a href="https://www.fao.org/4/y0870e/y0870e35.pdf#page=1">Ραχιαίον τζ̌αι νούρος</a>.</li>
+    <li id="cy7-src-coryphaenidae"><b>Coryphaenidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=315">FishBase</a> · <a href="https://www.fao.org/4/x2400e/x2400e50.pdf#page=8">FAO</a>.</li>
+    <li id="cy7-src-lampridae"><b>Lampridae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=222">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e24.pdf">FAO</a>.</li>
+    <li id="cy7-src-clupeidae"><b>Clupeidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=43">FishBase</a> · <a href="https://www.fao.org/4/x2401e/x2401e29.pdf">FAO</a> · <a href="https://www.fishbase.org/summary/1350">Ακτίνες · <i>Sardina pilchardus</i></a>.</li>
+    <li id="cy7-src-syngnathidae"><b>Syngnathidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=258">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e42.pdf">FAO</a>.</li>
+  </ol>
+</details>
 
 # Μεθοδολογία
 
@@ -149,18 +261,26 @@ $$
 
 Τα χιλιοστά εν μόνον για να έχουμεν εικόναν του μεγέθους. Η σύγκριση με τα άλλα ψάρκα γίνεται με λόγους τζ̌αι εν χρειάζεται κλίμακαν.
 
-### Τα σημάδκια
+### Τα σημάθκια
 
-Την πέτραν εσημάθκιασα την τρεις φορές. Την δεύτερην εν εθωρούσα τα πρώτα σημάδκια, τζ̌αι την τρίτην ήξερα ήδη το αποτέλεσμαν. Το αρνητικόν εσημάθκιασα το μιαν φοράν· τζ̌αμαί φαίνουνται μόνον 5 αποστάσεις, που τον νούρον τζ̌αι ομπρός. Η πέτρα τζ̌αι το αρνητικόν εμετρηθήκαν χωριστά. Οι αριθμοί τζ̌αι οι φιγούρες πιο κάτω εν που την πρώτην φοράν.
+Την πέτραν εσημάθκιασα την τρεις φορές, σε διάστημαν τριών ημερών για να εν όσον το δυνατόν πιο ανεξάρτητες οι μετρήσεις. Εσημάθκιασα σημεία σε τρεις φωτογραφίες: 1 που δείχνει το κυρίως σώμαν, 2 που δείχνουν τον νούρον τζ̌αι 1 που δείχνει την «αρνητικήν» αποτύπωσην του νούρου.
 
 Πάνω στην φωτογραφίαν εσημάθκιασα με το ποντίκιν τούτα:
 
-- **T**, η βάση του νούρου: Τζ̌αμαί που τελ̌ειώννει η σπονδυλική στήλη τζ̌αι αρκεύκουν τα υπουραία οστά, τα πλαθκειά κόκκαλα κάτω που την άκραν της στήλης που ανοίουν σαν βεντάλ̌ια ([Cumplido κ.ά. 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7268543), εικ. 2).
-- **P₁, P₂, …**, πού ντζ̌ίζζει το κάθε αγκάθθιν πάνω στην σπονδυλικήν στήλην. Οι αρθρώσεις των σπονδύλων εν εφαίνουνταν παντού ξεκάθαρα, οπότε επήρα την απόστασην ανάμεσα σε θκυο διπλανά αγκάθκια σαν το μάκρος ενός σπονδύλου. Εσημάθκιασα μόνον όπου ήμουν σίουρος: 10 σημάδκια σε έναν κομμάτιν τζ̌αι 3 σε άλλον.
-- **F**, ο πιο μπροστινός σπόνδυλος που σώζεται, πιο κοντά στην κκελλέν.
-- Το πάνω τζ̌αι το κάτω περίγραμμαν του μίσχου του νούρου, εσημείωσα τα με καμπόσα σημάδκια.
-- Η πισινή άκρα της βάσης των θκυο μακρών πτερυγίων, τζ̌αμαί που τελ̌ειώννει το καθέναν.
+(TODO: update/complete these bullet points & the accompanying pictures)
+- **T**, η βάση του νούρου: Τζ̌αμαί που φατσάρει να τελ̌ειώννει η σπονδυλική στήλη τζ̌αι αρκεύκουν τα υπουραία οστά, τα πλαθκειά κόκκαλα κάτω που την άκραν της στήλης που ανοίουν σαν βεντάλ̌ια ([Cumplido κ.ά. 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7268543), εικ. 2).
+- **P₁, P₂, …**, τα σημεία όπου φατσάρουν ότι ένουσιν οι αρθρώσεις των σπονδύλων. 6 σημάθκια στα κομμάθκια με τον νούρον τζ̌αι 16 στο κυρίως σώμα. Ο έβδομος σπόνδυλος εν σώζεται, περνά πο'μέσα του η χαραμαθκιά.
+- Το πίσω σημείον που το κάθε πτερύγιον ενώννεται με το σώμαν.
+- Το μπροστινόν σημείον του πτερυγίου που σώζζεται ολόκληρον.
+- Τα σημεία όπου το το πτερύγιον που εσώθηκεν ολόκληρον ντζ̌ίζζει πας στην χαραμαθκιάν. (TODO: what do we do with this?)
+- Η ρίζα των θκυο μεσαίων ακτινών του πτερυγίου του νούρου.
+- Το περίγραμμαν του σώματος που τζ̌αμαί που τελ̌ειώννουν τα πτερύγια ως στο σημείον που εν η ρίζα των ακτινών του νούρου. Τούτον χρησιμοποιείται για τον υπολογισμόν του ύψους του νούρου (TODO: link to relevant section). (TODO#2: maybe each measurement should be explained in its own section?)
+- Το περίγραμμαν του πτερυγίου του νούρου
+- Η ρίζα τζ̌αι η άκρα της πιο μ̌ιάλης ακτίνας του πτερυγίου του νούρου.
+- Αριθμός μαλαχτών ακτινών του πτερυγίου που διασώζεται ολόκληρον. Μετρημένες που την ρίζαν. Μια μέτρηση για τον αριθμόν που φαίνεται στο έναν κομμάτιν του ρότσου τζ̌αι άλλη μέτρηση για το άλλον.
 
+
+(TODO: Fix the figure)
 <figure>
   <picture>
     <source srcset="media/cy7-identification/webp_dir/cy7-marks.webp 1x" type="image/webp">
@@ -256,22 +376,20 @@ $$
 
 ### Πόθθεν ένουσιν
 
-Οι πιο πολλές ακτινογραφίες εβρεθήκαν μέσω του [GBIF](https://www.gbif.org/), μιας βάσης δεδομένων για την βιοποικιλότητα:
+Οι παραπάνω ακτινογραφίες εβρεθήκαν μέσω του [GBIF](https://www.gbif.org/), μιας βάσης δεδομένων για την βιοποικιλότητα. Μερικές που τες πρωτογενείς πηγές ένουν:
 
-- Του Μουσείου της Ακαδημίας Επιστημών της Καλιφόρνιας (CAS) εν ελεύθερες για χρήσην (CC0), αλλά ο σέρβερ τους εν αφήνει προγράμματα να τες κατεβάσουν. Εκατέβασα τες με το χέρι.
-- Του Ιδρύματος Σμιθσόνιαν (USNM) κατεβαίνουν κανονικά.
-- Του Μουσείου Φυσικής Ιστορίας του Λονδίνου (NHM).
-- Άλλες συλλογές εν αφήνουν καθόλου αυτόματα προγράμματα.
+- Το Μουσείον της Ακαδημίας Επιστημών της Καλιφόρνιας (CAS)
+- Το Σμιθσόνειον Ιδρυμαν (USNM)
+- Το Μουσείον Φυσικής Ιστορίας του Λονδίνου (NHM)
 
-Εμετρήσαμεν 40 ψάρκα που τες τρεις οικογένειες που τσ̌ιαττίζζουν αν η ράσ̌η εν πάνω: 19 Καραντζ̌ίδες (10 του CAS, 9 του USNM), 10 Γεμπυλίδες (ούλλοι του USNM) τζ̌αι 11 Νομεΐδες (10 του USNM, έναν του NHM). Σε έναν Γεμπυλίδην εν έχουμεν τες άκρες των πτερυγίων, οπότε στην σύγκρισην εμείναν 39: 19 Καραντζ̌ίδες (19 είδη), 9 Γεμπυλίδες (7 είδη) τζ̌αι 11 Νομεΐδες (4 είδη). Άλλες τρεις ακτινογραφίες (θκυο Γεμπυλίδες, έναν Νομεΐδην) εφκάλαμεν τες γιατί ήταν θολές, αφού είχαμεν ήδη δει τα πρώτα αποτελέσματα.
+TODO: make sure these are up to date.
+Εχρησιμοποιηθήκαν ακτινογραφίες που Χ είδη ψαρκών που τες Ψ οικογένειες που τσ̌ιαττίζζουν αν η ράσ̌η εν πάνω: Ζ Καραντζ̌ίδες (Υ είδη), κτλ. (TODO: don't mention the left-out x-rays, just the counts of how many were actually used) τρεις ακτινογραφίες (θκυο Γεμπυλίδες, έναν Νομεΐδην) εφκάλαμεν τες γιατί ήταν θολές, αφού είχαμεν ήδη δει τα πρώτα αποτελέσματα.
 
 ### Τα σημάδκια στες ακτινογραφίες
 
-Στες ακτινογραφίες εσημαθκιαστήκαν τα ίδια σημεία όπως στο CY_7: την βάσην του νούρου, τον κάθε σπόνδυλον, το πάνω τζ̌αι το κάτω περίγραμμαν του μίσχου, τζ̌αι τες πισινές άκρες των θκυο μακρών πτερυγίων. Μια διαφορά: στες ακτινογραφίες φαίνουνται οι αρθρώσεις ανάμεσα στους σπονδύλους, ενώ στο CY_7 εσημάθκιασα τες βάσεις των αγκαθκιών.
+Στες ακτινογραφίες εσημάθκιασα τα ίδια σημεία όπως στο CY_7: την βάσην του νούρου, τον κάθε σπόνδυλον, το πάνω τζ̌αι το κάτω περίγραμμαν του νούρου, τζ̌αι τες πισινές άκρες των θκυο μακρών πτερυγίων (TODO: update this list).
 
-Στους 10 που τους Καραντζ̌ίδες τους σπόνδυλους τζ̌αι το περίγραμμαν εσημάθκιασα τα εγιώ με το σ̌έριν. Στους άλλους 9 εσημαθκιαστήκαν που πρόγραμμαν τζ̌αι που τον Κλαύδιον. Στους Γεμπυλίδες τζ̌αι τους Νομεΐδες το περίγραμμαν έκαμεν το πρώτα πρόγραμμαν, τζ̌αι ύστερα εδιόρθωσα το δίχα να θωρώ τα ονόματα.
-
-Τες άκρες των πτερυγίων στους 17 που τους 19 Καραντζ̌ίδες έβαλεν τες πρώτα ο Κλαύδιος με το μμάτιν, τζ̌αι στους άλλους θκυο εγιώ. Ύστερα έλεγξα τους 17 δίχα να θωρώ τα ονόματα, αλλά με τα σημάδκια του Κλαύδιου ήδη βαλμένα. Στους Γεμπυλίδες τζ̌αι τους Νομεΐδες έβαλα τες εγιώ, τζ̌αι ύστερα εξανάβαλα κάμποσες. Τότε εφαίνουνταν τα ονόματα τζ̌αι ήξερα ήδη τα πρώτα αποτελέσματα. Μιαν που τζ̌είνες (*Neoepinnula orientalis*, USNM RAD111145) εδιόρθωσα την ξανά, γιατί ήταν πολλά μακρά που των άλλων ψαρκών. Ο τρόπος έννεν ο ίδιος για ούλλες τες οικογένειες, τζ̌αι η έτοιμη γραμμή του προγράμματος μπορεί να επηρεάζει το μμάτιν.
+Μερικά που τα σημάθκια έβαλα τα εγιώ με το σ̌ιέριν, κάμποσα όμως (ιδίως οι αρθρώσεις των σπονδύλων) εμπήκασιν αυτοματοποιημένον τρόπον. Επεράσαν ούλλα που έλεγχον τζ̌αι διορθώσεις όπου εχρειάζζετουν.
 
 <figure>
   <picture>
@@ -282,6 +400,7 @@ $$
 </figure>
 
 ### Οι τέσσερις μετρήσεις
+(TODO: update metrics section)
 
 Εν έχουν ούλλες οι ακτινογραφίες κλίμακαν: εν-ι-ξέρουμεν πόσα χιλιοστά εν το κάθε ππίξελ. Οπότε εν μπορούμεν να συγκρίνουμεν χιλιοστά. Συγκρίνουμεν λόγους: διαιρούμεν μιαν απόστασην με άλλην της ίδιας φωτογραφίας, τζ̌αι η κλίμακα φεύκει.
 
@@ -328,107 +447,16 @@ $$
 
 # Αποτελέσματα
 
-Εσυγκρίναμεν το CY_7 με 39 ψάρκα: 19 Καραντζ̌ίδες, 9 Γεμπυλίδες τζ̌αι 11 Νομεΐδες. Την πέτραν εσημάθκιασα την τρεις φορές, τζ̌αι το αρνητικόν μιαν. Την τρίτην φοράν ήξερα ήδη το αποτέλεσμαν των άλλων.
-
-<figure>
-  <picture>
-    <source srcset="media/cy7-identification/webp_dir/cy7-scatter.webp 1x" type="image/webp">
-    <img src="media/cy7-identification/cy7-scatter.jpg" alt="Διάγραμμαν με το ύψος του μίσχου σε σπόνδυλους τζ̌αι το μάκρος του μίσχου διά το ύψος του: το CY_7 ππέφτει τζ̌αμαί που ανακατώννουνται Καραντζ̌ίδες τζ̌αι Γεμπυλίδες, μακρά που τους Νομεΐδες.">
-  </picture>
-  <figcaption>Οι μετρήσεις 1 τζ̌αι 2 - κάθε τελειά έναν ψάριν, μαύρα τα τρία σημαθκιάσματα της πέτρας του CY_7. Οι σπόνδυλοι στες θέσεις της πρώτης φοράς· το αρνητικόν εν μπαίννει, γιατί μετρά άλλους σπόνδυλους. Σιλουέττες: PhyloPic (όπως στες οικογένειες πιο πάνω).</figcaption>
-</figure>
-
 ## Ξεχωρίζουν οι οικογένειες;
 
-Πρώτα εδοκιμάσαμεν την μέθοδον σε ψάρκα που ξέρουμεν ήδη την οικογένειαν τους. Φκάλλουμεν έναν είδος που την σύγκρισην, τζ̌αι θωρούμεν με ποιαν οικογένειαν μοιάζουν τα ψάρκα του. Με τες τέσσερις μετρήσεις εβρέθην η σωστή οικογένεια σε 33 που τα 39 ψάρκα: 14 που τους 19 Καραντζ̌ίδες, τους 9 Γεμπυλίδες ούλλους, τζ̌αι 10 που τους 11 Νομεΐδες. Χωρίς την τέταρτην μέτρησην η μέθοδος εν λλιόττερον καλή: 29 που τα 39 με τες μετρήσεις της τρίτης φοράς, 30 με του αρνητικού.
-
-<figure>
-  <picture>
-    <source srcset="media/cy7-identification/webp_dir/cy7-method.webp 1x" type="image/webp">
-    <img src="media/cy7-identification/cy7-method.jpg" alt="39 σιλουέττες ψαρκών: σωστά 14 που τους 19 Καραντζ̌ίδες, 10 που τους 11 Νομεΐδες τζ̌αι 9 που τους 9 Γεμπυλίδες.">
-  </picture>
-  <figcaption>Η δοκιμή σε ψάρκα που ξέρουμεν - με παύλες γυρόν τους τα 6 που εφκήκαν σε λάθος οικογένειαν. Σιλουέττες: PhyloPic (όπως πιο πάνω).</figcaption>
-</figure>
 
 ## Με ποιους μοιάζει το CY_7;
 
-<figure>
-  <picture>
-    <source srcset="media/cy7-identification/webp_dir/cy7-support.webp 1x" type="image/webp">
-    <img src="media/cy7-identification/cy7-support.jpg" alt="Ραβδόγραμμαν: πέτρα πρώτη φορά 84% Καραντζ̌ίδες, δεύτερη 50%, τρίτη 31%, αρνητικόν 52%.">
-  </picture>
-  <figcaption>Πόσον ταιρκάζζει το CY_7 με την κάθε οικογένειαν, στα τέσσερα σημαθκιάσματα. Έννεν πιθανότητες. Σιλουέττες: PhyloPic (όπως πιο πάνω).</figcaption>
-</figure>
-
-Τα ποσοστά δείχνουν πόσον ταιρκάζζει το CY_7 με την κάθε οικογένειαν, σε σύγκρισην με τες άλλες θκυο. Για κάθε οικογένειαν πιάννουμεν τον μέσον όρον των μετρήσεων (σε λογαριθμικήν κλίμακαν οι λόγοι 1, 2 τζ̌αι 4) τζ̌αι θωρούμεν πόσον μακρά του εν το CY_7, ανάλογα με το πόσον διαφέρουν μεταξύ τους τα ψάρκα της ίδιας οικογένειας. Οι τρεις οικογένειες αρκεύκουν ίσια, τζ̌αι τα ποσοστά τους κάμνουν 100%. Έννεν πιθανότητες: η σωστή οικογένεια μπορεί να μεν εν καν μέσα.
-
-- **Νομεΐδες:** διαφέρει που τους Νομεΐδες που εμετρήσαμεν. Το ύψος του μίσχου του CY_7 εν 1.9 ως 2.3 σπόνδυλοι, ενώ σε ούλλους τους Νομεΐδες εν πάνω που 3.3.
-- **Καραντζ̌ίδες ή Γεμπυλίδες:** εν μπορούμεν να πούμεν. Οι Καραντζ̌ίδες φκαίννουν πρώτοι στες τρεις που τες τέσσερις φορές, αλλά στο αρνητικόν μόνον για λλίον (52% με 47%).
 
 ## Πόσον σίουρον εν τούτον;
 
-Όι πολλά. Αλλάξαμεν κάτι κάθε φοράν, να δούμεν αν αλλάσσει τζ̌αι το αποτέλεσμαν. Οι πιο πολλοί έλεγχοι εγινήκαν αφού είδαμεν τα πρώτα αποτελέσματα.
-
-<figure>
-  <picture>
-    <source srcset="media/cy7-identification/webp_dir/cy7-tug.webp 1x" type="image/webp">
-    <img src="media/cy7-identification/cy7-tug.jpg" alt="Διάγραμμαν με την διαφοράν Καραντζ̌ίδων τζ̌αι Γεμπυλίδων σε εφτά ελέγχους για τα τέσσερα σημαθκιάσματα: άλλοτε φκαίννουν πρώτοι οι μεν, άλλοτε οι δε.">
-  </picture>
-  <figcaption>Καραντζ̌ίδες ή Γεμπυλίδες, σε κάθε έλεγχον - πόσες μονάδες % ομπρός εν η μια οικογένεια που την άλλην. «Πιο κοντοί» τζ̌αι «πιο μακριοί σπόνδυλοι» εν οι άκρες του ενδοτεταρτημοριακού εύρους. Σιλουέττες: PhyloPic (όπως πιο πάνω).</figcaption>
-</figure>
-
-- **Χωρίς την μέτρησην 4.** Στο CY_7 στηρίζεται σε 2 ως 4 σπόνδυλους που κάθε μερκάν, τζ̌αι έννεν αξιόπιστη. Χωρίς τζ̌είνην, στην πέτραν φκαίννουν πρώτοι οι Γεμπυλίδες τζ̌αι τες τρεις φορές (70%, 70% τζ̌αι 62%).
-- **Χωρίς έναν γένος.** Εφκάλλαμεν έναν γένος κάθε φοράν. Στες 54 που τες 84 δοκιμές εφκήκαν πρώτοι οι Καραντζ̌ίδες, στες 30 οι Γεμπυλίδες. Χωρίς τον *Trachinotus* (4 που τους 19 Καραντζ̌ίδες), οι Γεμπυλίδες φκαίννουν πρώτοι τζ̌αι στες τέσσερις φορές.
-- **Με πιο κοντούς σπόνδυλους.** Αν πιάσουμεν την χαμηλήν άκρην του ενδοτεταρτημοριακού εύρους, οι Γεμπυλίδες φκαίννουν πρώτοι σε τρεις φορές (2η, 3η, αρνητικόν).
-- **Με τες τρεις θολές ακτινογραφίες.** Η 2η φορά γινήσκεται σχεδόν ισόπαλη, ενώ στο αρνητικόν μιαλύνει η διαφορά των Καραντζ̌ίδων (65% με 34%).
-- **Πριν να διορθώσω τες άκρες των πτερυγίων.** Οι Καραντζ̌ίδες εφκαίνναν πρώτοι τζ̌αι στες τέσσερις φορές (86%, 63%, 56%, 86%).
-
-Με λλία λόγια: που τες τρεις οικογένειες, το CY_7 διαφέρει που τους Νομεΐδες που εμετρήσαμεν, τζ̌αι εν μπορούμεν να το ξεχωρίσουμεν ανάμεσα σε Καραντζ̌ίδες τζ̌αι Γεμπυλίδες. Τούτα ισχύουν μόνον αν η ράσ̌η εν πάνω, τζ̌αι μόνον για τωρασινές οικογένειες.
-
-## Τα αγκάθκια
-
-Στο CY_7 φαίνουνται 3 ως 4 χωριστά αγκάθκια. Αν η ράσ̌η εν πάνω, πρέπει να εν του πρώτου ραχιαίου. Στο πρώτον ραχιαίον οι Καραντζ̌ίδες έχουν 3-9 αγκάθκια, οι Γεμπυλίδες 8-10 τζ̌αι οι Νομεΐδες 9-12 (οι πηγές εν πιο πάνω, στες οικογένειες).
-
-<figure>
-  <picture>
-    <source srcset="media/cy7-identification/webp_dir/cy7-counts.webp 1x" type="image/webp">
-    <img src="media/cy7-identification/cy7-counts.jpg" alt="Ράβδοι με τα αγκάθκια του πρώτου ραχιαίου τζ̌αι τες ακτίνες του δεύτερου στες τρεις οικογένειες, με γραμμήν στα 3 αγκάθκια τζ̌αι στες 23 ακτίνες του CY_7.">
-  </picture>
-  <figcaption>Αγκάθκια τζ̌αι ακτίνες στες τρεις οικογένειες - η μαύρη γραμμή εν όσα φαίνουνται το λλιόττερον στο CY_7. Των Καραντζ̌ίδων οι ακτίνες εν οι συνηθισμένες. Σιλουέττες: PhyloPic (όπως πιο πάνω).</figcaption>
-</figure>
-
-- Για να εν Καραντζ̌ίδης, εν χρειάζεται να λείπει κανέναν αγκάθιν.
-- Για να εν Γεμπυλίδης, πρέπει να λείπουν τουλάχιστον 4.
-- Για να εν Νομεΐδης, πρέπει να λείπουν τουλάχιστον 5.
-
-Έναν κομμάτιν του ψαρκού εχάθην, οπότε μπορεί να εχαθήκαν τζ̌αι αγκάθκια. Άρα τα αγκάθκια εν αποκλείουν καμιάν που τες τρεις. Οι ακτίνες (τουλάχιστον 23) τσ̌ιαττίζζουν τζ̌αι στες τρεις.
-
 # Συμπέρασμαν
 
-<figure>
-  <picture>
-    <source srcset="media/cy7-identification/webp_dir/cy7-verdict.webp 1x" type="image/webp">
-    <img src="media/cy7-identification/cy7-verdict.jpg" alt="Τρεις κάρτες: Καραντζ̌ίδες μπορεί, Γεμπυλίδες μπορεί, Νομεΐδες διαφέρει.">
-  </picture>
-  <figcaption>Το αποτέλεσμαν με μιαν μμαθκιάν - αν η ράσ̌η εν πάνω, τζ̌αι μόνον που τες οικογένειες που ελέγξαμεν. Σιλουέττες: PhyloPic (όπως πιο πάνω).</figcaption>
-</figure>
-
-Εν ηύραμεν είντα ψάριν εν το CY_7. Ηύραμεν όμως κάμποσα:
-
-- Που τες δεκαπέντε οικογένειες που ελέγξαμεν, εμείναν τρεις.
-- Ο μίσχος του νούρου του διαφέρει που τους Νομεΐδες που εμετρήσαμεν.
-- Εμείναν οι Καραντζ̌ίδες τζ̌αι οι Γεμπυλίδες, τζ̌αι οι μετρήσεις εν τους ξεχωρίζουν.
-
-Τζ̌αι κάμποσα που εν-ι-ξέρουμεν:
-
-- **Πού εν η ράσ̌η.** Αν εν κάτω, εν τσ̌ιαττίζζει καμιά που τες οικογένειες που ελέγξαμεν.
-- **Οικογένειες που εν ελέγξαμεν.** Εμετρήσαμεν μόνον τωρασινά ψάρκα. Το CY_7 μπορεί να εν που οικογένειαν που εχάθην.
-- **Λλία ψάρκα.** Οι Γεμπυλίδες εν 9 τζ̌αι οι Νομεΐδες 11, τζ̌αι οι πιο πολλοί Νομεΐδες εν έναν είδος (*Psenes maculatus*).
-- **Το σ̌έριν που σημαθκιάζει.** Τα σημάδκια του CY_7 εν βκαίννουν πάντα τα ίδια, τζ̌αι κάποιες διορθώσεις εγινήκαν αφού ηξέραμεν τα πρώτα αποτελέσματα.
-
-## Το «cf.»
-
-Στην συλλογήν το CY_7 εν γραμμένον ως «cf. Carangidae». Το «cf.» ομπρός που έναν όνομαν δείχνει πως η ταυτοποίηση έννεν σίουρη ([Bengtson 1988](https://www.palass.org/publications/palaeontology-journal/archive/31/1/article_pp223-227)).
 
 <!-- TODO: Μετά που τούτα τα αποτελέσματα, μεινίσκει «cf. Carangidae»; Η απόφαση εν δική σου. -->
 
