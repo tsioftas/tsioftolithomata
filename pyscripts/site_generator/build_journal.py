@@ -23,6 +23,8 @@ from .journal_views import load_views
 
 import frontmatter
 from markdown_it import MarkdownIt
+from mdit_py_plugins.dollarmath import dollarmath_plugin
+from mdit_py_plugins.footnote import footnote_plugin
 from mdit_py_plugins.front_matter import front_matter_plugin
 from mdit_py_plugins.tasklists import tasklists_plugin
 
@@ -30,6 +32,8 @@ _md = (
     MarkdownIt("commonmark", {"html": True, "linkify": True})
     .use(front_matter_plugin)
     .use(tasklists_plugin)
+    .use(footnote_plugin)
+    .use(dollarmath_plugin)  # $..$ / $$..$$ -> .math spans, typeset client-side by KaTeX
 )
 
 # Enable strikethrough
@@ -329,6 +333,7 @@ def main() -> int:
             page_url=f"{BASE_URL}/{lang_variants(rel_path)[e.lang]}",
             og_image=f"{BASE_URL}/journal/{e.cover}" if e.cover else "",
             slug=e.slug,
+            has_math='class="math ' in e.html,
             # The nav dict prefixes the label with an emoji (📝); drop it so the
             # back link reads cleanly next to its "←" arrow.
             journal_label=re.sub(
