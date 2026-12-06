@@ -475,19 +475,22 @@ A second way to look at the same distances is to group the family averages and C
 
 CY_7's measurements, as the average of the three days. Ratios are given as plain numbers; the spread is how much one day's reading differs from another's, typically.
 
-| Measurement | CY_7 | Spread between readings | Readings |
-| --- | --- | --- | --- |
-| Stalk length / stalk depth, from the end of the complete fin | 1.66 | 10% | 9 |
-| Stalk length / stalk depth, from the end of the other fin | 1.72 | 14% | 9 |
-| Base of the complete fin / stalk depth | 5.07 | 2% | 3 |
-| Longest tail-fin ray / stalk depth | 3.39 | 10% | 3 |
-| Tail fin height² / tail fin area | 2.38 | 8% | 3 |
-| Tail fin height / stalk depth | 3.76 | 1% | 3 |
-| Stalk depth / vertebra length | 2.05 | 8% | 9 |
-| Vertebrae 8-15 / vertebrae 2-6, length | 0.87 | 4% | 3 |
-| Angle from the tail base to the end of the complete fin | 20.1° | 2.9° | 9 |
-| Angle from the tail base to the end of the other fin | 30.2° | 2.1° | 9 |
-| Soft rays in the complete fin | about 24 | 5% | 3 |
+<table style="width:100%;border-collapse:collapse;font-size:.9rem;line-height:1.4">
+  <thead><tr><th scope="col" style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:start;border-bottom:2px solid var(--rule-2)">Measurement</th><th scope="col" style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;border-bottom:2px solid var(--rule-2)">CY_7</th><th scope="col" style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;border-bottom:2px solid var(--rule-2)">Spread</th></tr></thead>
+  <tbody>
+    <tr><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top">Stalk length / stalk depth, from the end of the complete fin</td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums"><b>1.66</b></td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink-2)">±10%<br><small>9 readings</small></td></tr>
+    <tr><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top">Stalk length / stalk depth, from the end of the other fin</td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums"><b>1.72</b></td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink-2)">±14%<br><small>9 readings</small></td></tr>
+    <tr><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top">Base of the complete fin / stalk depth</td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums"><b>5.07</b></td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink-2)">±2%<br><small>3 readings</small></td></tr>
+    <tr><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top">Longest tail-fin ray / stalk depth</td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums"><b>3.39</b></td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink-2)">±10%<br><small>3 readings</small></td></tr>
+    <tr><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top">Tail fin height² / tail fin area</td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums"><b>2.38</b></td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink-2)">±8%<br><small>3 readings</small></td></tr>
+    <tr><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top">Tail fin height / stalk depth</td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums"><b>3.76</b></td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink-2)">±1%<br><small>3 readings</small></td></tr>
+    <tr><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top">Stalk depth / vertebra length</td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums"><b>2.05</b></td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink-2)">±8%<br><small>9 readings</small></td></tr>
+    <tr><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top">Vertebrae 8-15 / vertebrae 2-6, length</td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums"><b>0.87</b></td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink-2)">±4%<br><small>3 readings</small></td></tr>
+    <tr><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top">Angle from the tail base to the end of the complete fin</td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums"><b>20.1°</b></td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink-2)">±2.9°<br><small>9 readings</small></td></tr>
+    <tr><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top">Angle from the tail base to the end of the other fin</td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums"><b>30.2°</b></td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink-2)">±2.1°<br><small>9 readings</small></td></tr>
+    <tr><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top">Soft rays in the complete fin</td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums"><b>about 24</b></td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink-2)">±5%<br><small>3 readings</small></td></tr>
+  </tbody>
+</table>
 
 With the back up the complete fin is the dorsal fin, with the back down the anal fin; the ranking compares it with the matching fin of every reference fish in each case. Readings: 9 where the main slab, the counterpart and the tail close-up all show it, 3 where only one view does.
 
@@ -511,39 +514,25 @@ How this fits [the first table](#cy7-family-table):
 
 **My own marking.** I measured everything three times, on three different days. The difference between the days is part of each measurement's error in the ranking, next to the variation between fish of one species.
 
-The tail vertebrae needed one more step. The main slab and the counterpart (the tail negative) did not agree on where the vertebrae near the base of the tail were. So I marked the tail vertebrae again, three more times, on one view with both pieces on top of each other. Move the slider to fade between them.
+The tail vertebrae needed one more step. The main slab and the counterpart (the tail negative) did not agree on where the vertebrae near the base of the tail were. So I marked the tail vertebrae again, three more times, on one view with both pieces on top of each other. Move the slider to slide from one piece to the other.
 
 <figure id="cy7-pair" class="cy7-pair">
-  <div class="cy7-pair-view" style="position:relative;max-width:1200px;aspect-ratio:3/2;overflow:hidden;border-radius:8px;background:#272218">
+  <div style="position:relative;max-width:1200px;aspect-ratio:3/2;overflow:hidden;border-radius:8px;background:#272218">
     <img src="media/cy7-identification/cy7-pair-main.jpg" width="1200" height="800" alt="The tail stalk of CY_7 on the main slab." style="position:absolute;inset:0;width:100%;height:100%;display:block">
-    <img id="cy7-pair-cp" src="media/cy7-identification/cy7-pair-counterpart.jpg" width="1200" height="800" alt="The same stretch on the counterpart, turned and mirrored to lie on the main slab." style="position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0">
-    <svg id="cy7-pair-marks" viewBox="0 0 1200 800" style="position:absolute;inset:0;width:100%;height:100%" aria-hidden="true" hidden></svg>
+    <img id="cy7-pair-cp" src="media/cy7-identification/cy7-pair-counterpart.jpg" width="1200" height="800" alt="The same stretch on the counterpart, turned and mirrored to lie on the main slab." style="position:absolute;inset:0;width:100%;height:100%;display:block;clip-path:inset(0 0 0 50%)">
+    <div id="cy7-pair-line" aria-hidden="true" style="position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;background:#faf4e5;box-shadow:0 0 4px rgba(0,0,0,.6)"></div>
   </div>
-  <div style="display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:8px">
-    <label style="display:flex;align-items:center;gap:8px;flex:1 1 260px">Main slab <input id="cy7-pair-slider" type="range" min="0" max="100" value="0" style="flex:1" aria-label="Fade from the main slab to the counterpart"> Counterpart</label>
-    <label style="display:flex;align-items:center;gap:6px"><input id="cy7-pair-show" type="checkbox"> Show the three retakes</label>
-  </div>
-  <figcaption>The tail stalk of CY_7: the main slab, and the counterpart turned and mirrored onto it. The dots are the tail base and the vertebra joints of the three retakes.</figcaption>
+  <label style="display:flex;align-items:center;gap:8px;margin-top:8px">Main slab <input id="cy7-pair-slider" type="range" min="0" max="100" value="50" style="flex:1;min-width:0" aria-label="Slide between the main slab and the counterpart"> Counterpart</label>
+  <figcaption>The tail stalk of CY_7: the main slab on the left of the line, the counterpart, turned and mirrored onto it, on the right.</figcaption>
 </figure>
 
 <script>
 (function () {
-  var J = {"R1": [[911.6, 238.6], [850.8, 262.4], [667.6, 344.8], [565.0, 394.4], [451.4, 447.4], [341.2, 533.6], [220.2, 624.2]],
-           "R2": [[910.4, 238.2], [818.4, 267.8], [685.6, 336.6], [568.6, 393.6], [433.4, 465.2], [332.0, 535.4], [218.0, 617.2]],
-           "R3": [[915.2, 244.0], [830.6, 271.8], [702.4, 338.2], [565.8, 389.6], [435.0, 454.2], [331.4, 538.6], [208.2, 626.2]]};
-  var C = {"R1": "#e9b44c", "R2": "#5fd3c6", "R3": "#f2f2f2"};
-  var cp = document.getElementById("cy7-pair-cp"), s = document.getElementById("cy7-pair-slider");
-  var svg = document.getElementById("cy7-pair-marks"), box = document.getElementById("cy7-pair-show");
-  if (!cp || !s || !svg || !box) return;
-  var NS = "http://www.w3.org/2000/svg", k;
-  for (k in J) J[k].forEach(function (p, i) {
-    var c = document.createElementNS(NS, "circle");
-    c.setAttribute("cx", p[0]); c.setAttribute("cy", p[1]); c.setAttribute("r", i ? 9 : 14);
-    c.setAttribute("fill", "none"); c.setAttribute("stroke", C[k]); c.setAttribute("stroke-width", 3);
-    svg.appendChild(c);
-  });
-  s.addEventListener("input", function () { cp.style.opacity = s.value / 100; });
-  box.addEventListener("change", function () { svg.hidden = !box.checked; });
+  var cp = document.getElementById("cy7-pair-cp"), line = document.getElementById("cy7-pair-line"), s = document.getElementById("cy7-pair-slider");
+  if (!cp || !line || !s) return;
+  function set() { var v = 100 - s.value; cp.style.clipPath = "inset(0 0 0 " + v + "%)"; line.style.left = v + "%"; }
+  s.addEventListener("input", set);
+  set();
 })();
 </script>
 
