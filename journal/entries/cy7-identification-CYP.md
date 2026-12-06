@@ -449,13 +449,113 @@ $$
 
 # Αποτελέσματα
 
+*English draft, to be translated.*
+
 ## Ξεχωρίζουν οι οικογένειες;
 
+The map below puts the 74 reference species and CY_7 into one picture. Each dot is the average of one species. Every measurement is divided by how much it varies between species of the same family, plus CY_7's own reading error, so an equal distance on the map means an equally large difference. This is the same space the ranking measures in.
+
+The map can only show two of the eleven directions in which the fish differ: the first holds 46% of the spread between species, the second about 20%. The ranking further down uses all eleven. For the map alone, 34 missing values (a folded tail, a fin without a count) were filled with their family's average. The ranking fills nothing.
+
+<figure id="cy7-pca">
+  <img src="media/cy7-identification/cy7-pca.svg" width="760" height="470" alt="Two scatter plots, back up and back down, of 74 fish species coloured by family. Most jacks (Carangidae) sit together at the bottom, the other families overlap above them. CY_7 lies among the jacks, next to their average, in both plots, and the three days' readings fall close together.">
+  <figcaption>CY_7 among the 74 reference species, with the fish back up and back down. Rings are family averages, small diamonds CY_7 measured from one day's readings.</figcaption>
+</figure>
+
+Most of the jacks (Carangidae) form their own group at the bottom of the map. The other families overlap more. CY_7 falls among the jacks, next to their average, whichever way up the fish lies. The three days' readings land close together.
+
+A second way to look at the same distances is to group the family averages and CY_7 step by step, always joining the two closest first (average linkage, on all eleven directions). In both orientations CY_7 joins the jacks before anything else.
+
+<figure id="cy7-tree">
+  <img src="media/cy7-identification/cy7-tree.svg" width="760" height="450" alt="Two clustering trees, back up and back down, of ten fish families and CY_7. In both, CY_7 joins Carangidae first.">
+  <figcaption>Which family CY_7 joins first. The further right two branches meet, the more different they are.</figcaption>
+</figure>
 
 ## Με ποιους μοιάζει το CY_7;
 
+CY_7's measurements, as the average of the three days. Ratios are given as plain numbers; the spread is how much one day's reading differs from another's, typically.
+
+| Measurement | CY_7 | Spread between readings | Readings |
+| --- | --- | --- | --- |
+| Stalk length / stalk depth, from the end of the complete fin | 1.66 | 10% | 9 |
+| Stalk length / stalk depth, from the end of the other fin | 1.72 | 14% | 9 |
+| Base of the complete fin / stalk depth | 5.07 | 2% | 3 |
+| Longest tail-fin ray / stalk depth | 3.39 | 10% | 3 |
+| Tail fin height² / tail fin area | 2.38 | 8% | 3 |
+| Tail fin height / stalk depth | 3.76 | 1% | 3 |
+| Stalk depth / vertebra length | 2.05 | 8% | 9 |
+| Vertebrae 8-15 / vertebrae 2-6, length | 0.87 | 4% | 3 |
+| Angle from the tail base to the end of the complete fin | 20.1° | 2.9° | 9 |
+| Angle from the tail base to the end of the other fin | 30.2° | 2.1° | 9 |
+| Soft rays in the complete fin | about 24 | 5% | 3 |
+
+With the back up the complete fin is the dorsal fin, with the back down the anal fin; the ranking compares it with the matching fin of every reference fish in each case. Readings: 9 where the main slab, the counterpart and the tail close-up all show it, 3 where only one view does.
+
+<figure id="cy7-ranking">
+  <img src="media/cy7-identification/cy7-ranking.svg" width="640" height="434" alt="Dot plot of the distance score from CY_7 to ten families. Carangidae 0.21 back up and 0.12 back down; Pomatomidae 0.83 and 0.73; Centrolophidae 0.92 and 0.85; Gempylidae 0.93 and 0.92; the other six 0.97 to 1.00.">
+  <figcaption>How far CY_7 sits from each family, with all its measurements and their errors. 0: at the family's average. 1: further out than almost any species of that family.</figcaption>
+</figure>
+
+The jacks (Carangidae) come first in both orientations: 0.21 with the back up, 0.12 with the back down. The next family is far behind: Pomatomidae at 0.83 and 0.73, then Centrolophidae at 0.92 and 0.85 and Gempylidae at 0.93 and 0.92. The other six families sit at 0.97 or more. The score is not a probability; it says how unusual CY_7 would be as a member of each family.
+
+How this fits [the first table](#cy7-family-table):
+
+- **Carangidae** fit the visible traits with the back up, and come first here in both orientations. The measurements alone sit a little closer with the back down (0.12 against 0.21), where the table says probably not. Together they point to a jack lying back up.
+- **Pomatomidae** also fit with the back up, but come a distant second (0.83).
+- **Gempylidae** fit with the back up, but are fourth (0.93).
+- **Nomeidae** fit with the back up and maybe with the back down, but score 0.99 to 1.00: their proportions are unlike CY_7's.
+- **Sparidae** may fit with the back down, but score 1.00 in both.
+- **Centrolophidae** come third here, but the table rules them out in both orientations.
 
 ## Πόσον σίουρον εν τούτον;
+
+**My own marking.** I measured everything three times, on three different days. The difference between the days is part of each measurement's error in the ranking, next to the variation between fish of one species.
+
+The tail vertebrae needed one more step. The main slab and the counterpart (the tail negative) did not agree on where the vertebrae near the base of the tail were. So I marked the tail vertebrae again, three more times, on one view with both pieces on top of each other. Move the slider to fade between them.
+
+<figure id="cy7-pair" class="cy7-pair">
+  <div class="cy7-pair-view" style="position:relative;max-width:1200px;aspect-ratio:3/2;overflow:hidden;border-radius:8px;background:#272218">
+    <img src="media/cy7-identification/cy7-pair-main.jpg" width="1200" height="800" alt="The tail stalk of CY_7 on the main slab." style="position:absolute;inset:0;width:100%;height:100%;display:block">
+    <img id="cy7-pair-cp" src="media/cy7-identification/cy7-pair-counterpart.jpg" width="1200" height="800" alt="The same stretch on the counterpart, turned and mirrored to lie on the main slab." style="position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0">
+    <svg id="cy7-pair-marks" viewBox="0 0 1200 800" style="position:absolute;inset:0;width:100%;height:100%" aria-hidden="true" hidden></svg>
+  </div>
+  <div style="display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:8px">
+    <label style="display:flex;align-items:center;gap:8px;flex:1 1 260px">Main slab <input id="cy7-pair-slider" type="range" min="0" max="100" value="0" style="flex:1" aria-label="Fade from the main slab to the counterpart"> Counterpart</label>
+    <label style="display:flex;align-items:center;gap:6px"><input id="cy7-pair-show" type="checkbox"> Show the three retakes</label>
+  </div>
+  <figcaption>The tail stalk of CY_7: the main slab, and the counterpart turned and mirrored onto it. The dots are the tail base and the vertebra joints of the three retakes.</figcaption>
+</figure>
+
+<script>
+(function () {
+  var J = {"R1": [[911.6, 238.6], [850.8, 262.4], [667.6, 344.8], [565.0, 394.4], [451.4, 447.4], [341.2, 533.6], [220.2, 624.2]],
+           "R2": [[910.4, 238.2], [818.4, 267.8], [685.6, 336.6], [568.6, 393.6], [433.4, 465.2], [332.0, 535.4], [218.0, 617.2]],
+           "R3": [[915.2, 244.0], [830.6, 271.8], [702.4, 338.2], [565.8, 389.6], [435.0, 454.2], [331.4, 538.6], [208.2, 626.2]]};
+  var C = {"R1": "#e9b44c", "R2": "#5fd3c6", "R3": "#f2f2f2"};
+  var cp = document.getElementById("cy7-pair-cp"), s = document.getElementById("cy7-pair-slider");
+  var svg = document.getElementById("cy7-pair-marks"), box = document.getElementById("cy7-pair-show");
+  if (!cp || !s || !svg || !box) return;
+  var NS = "http://www.w3.org/2000/svg", k;
+  for (k in J) J[k].forEach(function (p, i) {
+    var c = document.createElementNS(NS, "circle");
+    c.setAttribute("cx", p[0]); c.setAttribute("cy", p[1]); c.setAttribute("r", i ? 9 : 14);
+    c.setAttribute("fill", "none"); c.setAttribute("stroke", C[k]); c.setAttribute("stroke-width", 3);
+    svg.appendChild(c);
+  });
+  s.addEventListener("input", function () { cp.style.opacity = s.value / 100; });
+  box.addEventListener("change", function () { svg.hidden = !box.checked; });
+})();
+</script>
+
+One of the three retakes had an extra joint near the base of the tail that the other two did not. On the overlay it was a mistake, so I dropped it. After that, all three agree on the number of vertebrae, and they differ only in where exactly each joint sits. Compared with the original marks, the spread between days fell by about a fifth for both vertebra measurements.
+
+Before the retakes, with the original vertebra marks, Carangidae also came first (0.40 back up, 0.24 back down). The retakes made the lead clearer; they did not change it.
+
+**The crack.** Up to 5 mm of the complete fin may be lost in the crack between the two slabs. The fin base is counted as anywhere in that range, and the ray count as up to about three rays more than I can see. Both enter the ranking as extra error.
+
+**Which way up.** Both orientations were ranked, and the jacks come first in both. Together with the first table, back up is the better fit.
+
+**How often the method is right.** On the 73 known species, with one fin's ray count as on CY_7, the right family came first about 60 times and in the top three about 70 times (see the test in the method). Small families are rough: Bramidae and Zeidae have three species each and Pomatomidae one. If CY_7 belongs to a family outside the ten, one of the ten will still come first: the check for "unlike all ten" did not fire here, but it rarely does.
 
 # Συμπέρασμαν
 
