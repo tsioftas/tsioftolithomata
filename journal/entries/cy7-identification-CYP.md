@@ -522,7 +522,7 @@ The tail vertebrae needed one more step. The main slab and the counterpart (the 
     <img id="cy7-pair-cp" src="media/cy7-identification/cy7-pair-counterpart.jpg" width="1200" height="800" alt="The same stretch on the counterpart, turned and mirrored to lie on the main slab." style="position:absolute;inset:0;width:100%;height:100%;display:block;clip-path:inset(0 0 0 50%)">
     <div id="cy7-pair-line" aria-hidden="true" style="position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;background:#faf4e5;box-shadow:0 0 4px rgba(0,0,0,.6)"></div>
   </div>
-  <label style="display:flex;align-items:center;gap:8px;margin-top:8px">Main slab <input id="cy7-pair-slider" type="range" min="0" max="100" value="50" style="flex:1;min-width:0" aria-label="Slide between the main slab and the counterpart"> Counterpart</label>
+  <label style="display:flex;align-items:center;gap:8px;margin-top:8px">Counterpart <input id="cy7-pair-slider" type="range" min="0" max="100" value="50" style="flex:1;min-width:0" aria-label="Move the line between the main slab, on its left, and the counterpart, on its right"> Main slab</label>
   <figcaption>The tail stalk of CY_7: the main slab on the left of the line, the counterpart, turned and mirrored onto it, on the right.</figcaption>
 </figure>
 
@@ -530,7 +530,7 @@ The tail vertebrae needed one more step. The main slab and the counterpart (the 
 (function () {
   var cp = document.getElementById("cy7-pair-cp"), line = document.getElementById("cy7-pair-line"), s = document.getElementById("cy7-pair-slider");
   if (!cp || !line || !s) return;
-  function set() { var v = 100 - s.value; cp.style.clipPath = "inset(0 0 0 " + v + "%)"; line.style.left = v + "%"; }
+  function set() { var v = s.value; cp.style.clipPath = "inset(0 0 0 " + v + "%)"; line.style.left = v + "%"; }
   s.addEventListener("input", set);
   set();
 })();
