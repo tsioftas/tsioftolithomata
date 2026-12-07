@@ -2632,6 +2632,22 @@ html[data-theme="dark"] .cy7-screen th[scope="row"] img {
   color: var(--ink-3);
 }
 
+/* families with X-ray comparison data */
+.cy7-xray {
+  margin-inline-start: .35em;
+  color: var(--accent);
+  font-size: .8em;
+}
+
+.cy7-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 .cy7-case {
   display: none;
 }
@@ -4552,8 +4568,16 @@ html[data-theme="dark"] .cy7-screen th[scope="row"] img {
   font-size: 1.15em;
 }
 
+.cy7-metric.cy7-marks {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 24rem);
+}
+
 .cy7-metric figure {
   margin: 0;
+}
+
+.cy7-metric figcaption {
+  font-size: 0.85em;
 }
 
 .cy7-metric img {
@@ -4562,7 +4586,8 @@ html[data-theme="dark"] .cy7-screen th[scope="row"] img {
 }
 
 @media (max-width: 600px) {
-  .cy7-metric {
+  .cy7-metric,
+  .cy7-metric.cy7-marks {
     grid-template-columns: 1fr;
   }
 }
