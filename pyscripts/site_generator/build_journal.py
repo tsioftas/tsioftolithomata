@@ -3,8 +3,10 @@ import re
 import sys
 from dataclasses import dataclass
 from datetime import datetime
+from html import unescape
 from pathlib import Path
 from typing import Any
+from xml.etree import ElementTree as ET
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
@@ -77,14 +79,20 @@ def add_toc(html: str, lang: str) -> tuple[str, str]:
         return html, ""
 
     label = TOC_LABEL.get(lang, TOC_LABEL["en"])
-    items = "".join(
-        f'<li class="toc-h{level}"><a href="#{slug}">{text}</a></li>'
-        for level, slug, text in headings
-    )
+    outline = ET.Element("ul")
+    ancestors: list[tuple[int, ET.Element]] = []
+    for index, (level, slug, text) in enumerate(headings):
+        while ancestors and ancestors[-1][0] >= level:
+            ancestors.pop()
+        siblings = ancestors[-1][1] if ancestors else outline
+        item = ET.SubElement(siblings, "li")
+        ET.SubElement(item, "a", href=f"#{slug}").text = unescape(text)
+        if index + 1 < len(headings) and headings[index + 1][0] > level:
+            ancestors.append((level, ET.SubElement(item, "ul")))
     toc = (
         f'<nav class="journal-toc" aria-label="{label}">'
-        f"<details open><summary>{label}</summary>"
-        f"<ul>{items}</ul></details></nav>"
+        f'<div class="toc-title">{label}</div>'
+        f"{ET.tostring(outline, encoding='unicode', method='html')}</nav>"
     )
     return html_with_ids, toc
 
