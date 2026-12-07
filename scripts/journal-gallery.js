@@ -17,7 +17,8 @@
         const items = [];
         content.querySelectorAll('figure').forEach(function (figure) {
             const img = figure.querySelector('img');
-            if (!img) {
+            // An image wrapped in a link (e.g. an embedded figure from another site) opens its link, not the lightbox.
+            if (!img || img.closest('a')) {
                 return;
             }
             const caption = figure.querySelector('figcaption');

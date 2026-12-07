@@ -2668,6 +2668,26 @@ html[data-theme="dark"] .cy7-screen th[scope="row"] img {
   cursor: pointer;
 }
 
+.cy7-measurements {
+  width: 100%;
+  max-width: 40rem;
+  margin-block: .75rem;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.cy7-measurements th,
+.cy7-measurements td {
+  padding: .35rem .5rem;
+  border-bottom: 1px solid var(--rule);
+  text-align: end;
+  vertical-align: baseline;
+}
+
+.cy7-measurements th:first-child {
+  text-align: start;
+}
+
 @media (max-width: 600px) {
   .cy7-screen,
   .cy7-screen caption,
@@ -4519,4 +4539,32 @@ html[data-theme="dark"] .cy7-screen th[scope="row"] img {
   width: 0 !important;
   border-left-width: 3px;
   border-right-width: 0;
+}
+
+.cy7-metric {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 15rem);
+  gap: 1rem;
+  align-items: center;
+  margin-block: 1rem;
+}
+
+.cy7-formula {
+  margin-block: .5rem;
+  font-size: 1.15em;
+}
+
+.cy7-metric figure {
+  margin: 0;
+}
+
+.cy7-metric img {
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 600px) {
+  .cy7-metric {
+    grid-template-columns: 1fr;
+  }
 }
