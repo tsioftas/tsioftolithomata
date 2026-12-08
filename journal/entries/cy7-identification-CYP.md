@@ -678,7 +678,7 @@ The figure below shows a projection, from the 11-D space, where the fish were co
 
 <figure id="cy7-pca">
   <img src="media/cy7-identification/cy7-pca.svg" width="760" height="470" alt="Two scatter plots, back up and back down, of 74 fish species coloured by family. Most Carangidae sit together at the bottom, the other families overlap above them. CY_7 lies among Carangidae, near their average, in both plots, and the three days' readings fall close together.">
-  <figcaption>CY_7 among the 74 reference species, with the fish back up and back down. Rings are family averages. The white diamonds show where the three individual measurements of CY_7 fall, the black diamond shows their average.</figcaption>
+  <figcaption>CY_7 among the 74 reference species, with the fish back up and back down. Rings are family averages. The hollow diamonds show where the three individual measurements of CY_7 fall, the solid diamond shows their average.</figcaption>
 </figure>
 
 Most of the Carangidae form their own group at the bottom of the map. The other families overlap more. CY_7 falls among Carangidae, near their average, whichever way up the fish lies. The three separate readings land close together.

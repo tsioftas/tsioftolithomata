@@ -27,7 +27,7 @@
       .point { fill:#155952; stroke:#fffdf5; stroke-width:1.7 }
     </style>
   </defs>
-  <rect width="1080" height="660" fill="#fcf9f1"/>
+  <rect width="1080" height="660" fill="#efe4cc"/>
   <!-- The left edge crops the body; the dorsal surface is uppermost. -->
   <g clip-path="url(#field)">
     <!-- Spinous first dorsal, followed by a separate soft dorsal. -->

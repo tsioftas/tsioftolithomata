@@ -2534,6 +2534,36 @@ a.crumb:hover {
   font-size: 0.9rem;
 }
 
+/* Chart SVGs inlined by the build. They draw in var(--fig-*, light hex): light
+   mode uses the hex fallbacks, dark mode the values below. */
+.journal-entry-content svg.fig-svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+:root {
+  --fig-ground: var(--ground);
+}
+
+:root[data-theme="dark"] {
+  --fig-ink:     var(--ink);
+  --fig-muted:   var(--ink-3);
+  --fig-outline: var(--ink-2);
+  --fig-track:   #3a3023;
+  --fig-body:    #2e261b;
+  --fig-vert:    #4a3e2e;
+  --fig-vert-a:  #7a6544;
+  --fig-mint:    #2c5a55;
+  --fig-peach:   #8a4f2c;
+  --fig-grey:    #6b604f;
+  /* Families: validated for CVD and contrast on --ground. */
+  --fig-teal:    #18a7a1;
+  --fig-rust:    #c04732;
+  --fig-gold:    #aca220;
+  --fig-plum:    #9675cc;
+}
+
 /* Headings: h1 underlined, h2 accent bar above, h3 larger display, h4 italic accent. */
 .journal-entry-content h1 {
   font-size: 2rem;
