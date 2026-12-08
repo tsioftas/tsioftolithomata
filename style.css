@@ -4576,6 +4576,41 @@ html[data-theme="dark"] .cy7-screen th[scope="row"] img {
   margin: 0;
 }
 
+/* Row of photos, same height: each figure grows by its aspect ratio (--ar). */
+.cy7-family-photos {
+  display: flex;
+  gap: .75rem;
+  margin: -.5rem 0 1.5rem;
+}
+
+.journal-entry-content .cy7-family-photos figure {
+  flex: var(--ar) 1 0;
+  min-width: 0;
+  margin: 0;
+}
+
+.cy7-family-photos img {
+  width: 100%;
+  aspect-ratio: var(--ar);
+  object-fit: cover;
+}
+
+.journal-entry-content .cy7-family-photos figcaption {
+  margin-top: 4px;
+  font-size: .75rem;
+  line-height: 1.35;
+}
+
+@media (max-width: 600px) {
+  .cy7-family-photos {
+    flex-wrap: wrap;
+  }
+
+  .journal-entry-content .cy7-family-photos figure {
+    flex-basis: 40%;
+  }
+}
+
 .cy7-metric figcaption {
   font-size: 0.85em;
 }
