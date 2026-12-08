@@ -292,7 +292,7 @@ $$
 <figure id="cy7-pair" class="cy7-pair">
   <div style="position:relative;max-width:1200px;aspect-ratio:3/2;overflow:hidden;border-radius:8px;background:#272218">
     <img src="media/cy7-identification/cy7-pair-main.jpg" width="1200" height="800" alt="The tail stalk of CY_7 on the main slab." style="position:absolute;inset:0;width:100%;height:100%;display:block">
-    <img id="cy7-pair-cp" src="media/cy7-identification/cy7-pair-counterpart.jpg" width="1200" height="800" alt="The same stretch on the counterpart, turned and mirrored to lie on the main slab." style="position:absolute;inset:0;width:100%;height:100%;display:block;clip-path:inset(0 0 0 50%)">
+    <img id="cy7-pair-cp" src="media/cy7-identification/cy7-pair-counterpart.jpg" width="1200" height="800" alt="Ο μίσχος του νούρου του CY_7: Αριστερά της κάθετης γραμμής εν το κυρίως κομμάτιν του ρότσου, δεξιά εν το αρνητικόν, αντιστρεμμένον τζ̌αι μετατοπισμένον ώστε να τσ̌ιαττίζζει. Τα μ̌ιάλα κυκλούθκια δείχνουν την άκραν του τελευταίου σπονδύλου, Τ, τζ̌αι τα μιτσ̌ιά τες αρθρώσεις των σπονδύλων. Φαίνουνται τζ̌αι οι τρεις επαναλήψεις με διαφορετικόν χρώμαν." style="position:absolute;inset:0;width:100%;height:100%;display:block;clip-path:inset(0 0 0 50%)">
     <svg viewBox="0 0 1200 800" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none"><circle cx="911.6" cy="238.6" r="14" fill="none" stroke="#e9b44c" stroke-width="3"/><circle cx="850.8" cy="262.4" r="9" fill="none" stroke="#e9b44c" stroke-width="3"/><circle cx="667.6" cy="344.8" r="9" fill="none" stroke="#e9b44c" stroke-width="3"/><circle cx="565.0" cy="394.4" r="9" fill="none" stroke="#e9b44c" stroke-width="3"/><circle cx="451.4" cy="447.4" r="9" fill="none" stroke="#e9b44c" stroke-width="3"/><circle cx="341.2" cy="533.6" r="9" fill="none" stroke="#e9b44c" stroke-width="3"/><circle cx="220.2" cy="624.2" r="9" fill="none" stroke="#e9b44c" stroke-width="3"/><circle cx="910.4" cy="238.2" r="14" fill="none" stroke="#5fd3c6" stroke-width="3"/><circle cx="818.4" cy="267.8" r="9" fill="none" stroke="#5fd3c6" stroke-width="3"/><circle cx="685.6" cy="336.6" r="9" fill="none" stroke="#5fd3c6" stroke-width="3"/><circle cx="568.6" cy="393.6" r="9" fill="none" stroke="#5fd3c6" stroke-width="3"/><circle cx="433.4" cy="465.2" r="9" fill="none" stroke="#5fd3c6" stroke-width="3"/><circle cx="332" cy="535.4" r="9" fill="none" stroke="#5fd3c6" stroke-width="3"/><circle cx="218" cy="617.2" r="9" fill="none" stroke="#5fd3c6" stroke-width="3"/><circle cx="915.2" cy="244" r="14" fill="none" stroke="#f2f2f2" stroke-width="3"/><circle cx="830.6" cy="271.8" r="9" fill="none" stroke="#f2f2f2" stroke-width="3"/><circle cx="702.4" cy="338.2" r="9" fill="none" stroke="#f2f2f2" stroke-width="3"/><circle cx="565.8" cy="389.6" r="9" fill="none" stroke="#f2f2f2" stroke-width="3"/><circle cx="435.0" cy="454.2" r="9" fill="none" stroke="#f2f2f2" stroke-width="3"/><circle cx="331.4" cy="538.6" r="9" fill="none" stroke="#f2f2f2" stroke-width="3"/><circle cx="208.2" cy="626.2" r="9" fill="none" stroke="#f2f2f2" stroke-width="3"/></svg>
     <div id="cy7-pair-line" aria-hidden="true" style="position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;background:#faf4e5;box-shadow:0 0 4px rgba(0,0,0,.6)"></div>
   </div>
@@ -556,24 +556,47 @@ $$
   <table class="cy7-measurements">
     <thead><tr><th scope="col">Μέτρον σύγκρισης</th><th scope="col">Ζευκάρκα</th><th scope="col">Σφάλμαν</th></tr></thead>
     <tbody>
-      <tr><th scope="row">Μάκρος μίσχου / ύψος μίσχου, που το εδρικόν</th><td>15</td><td>0.050</td></tr>
-      <tr><th scope="row">Μάκρος μίσχου / ύψος μίσχου, που το ραχιαίον</th><td>15</td><td>0.178</td></tr>
-      <tr><th scope="row">Βάση εδρικού / ύψος μίσχου</th><td>15</td><td>0.088</td></tr>
-      <tr><th scope="row">Βάση ραχιαίου / ύψος μίσχου</th><td>15</td><td>0.175</td></tr>
-      <tr><th scope="row">Μακρύττερη ακτίνα νουριαίου / ύψος μίσχου</th><td>12</td><td>0.059</td></tr>
-      <tr><th scope="row">Ύψος νουριαίου² / επιφάνεια</th><td>10</td><td>0.027</td></tr>
-      <tr><th scope="row">Ύψος νουριαίου / ύψος μίσχου</th><td>10</td><td>0.036</td></tr>
-      <tr><th scope="row">Ύψος μίσχου / μάκρος σπονδύλου</th><td>15</td><td>0.043</td></tr>
-      <tr><th scope="row">Μάκρος σπονδύλων 8–15 / 2–6</th><td>15</td><td>0.038</td></tr>
-      <tr><th scope="row">Γωνιά στο τέλος του εδρικού</th><td>15</td><td>0.99°</td></tr>
-      <tr><th scope="row">Γωνιά στο τέλος του ραχιαίου</th><td>15</td><td>2.81°</td></tr>
+      <tr><th scope="row">Μάκρος μίσχου / ύψος μίσχου, που το εδρικόν</th><td>15</td><td>±5%</td></tr>
+      <tr><th scope="row">Μάκρος μίσχου / ύψος μίσχου, που το ραχιαίον</th><td>15</td><td>±18%</td></tr>
+      <tr><th scope="row">Βάση εδρικού / ύψος μίσχου</th><td>15</td><td>±9%</td></tr>
+      <tr><th scope="row">Βάση ραχιαίου / ύψος μίσχου</th><td>15</td><td>±18%</td></tr>
+      <tr><th scope="row">Μακρύττερη ακτίνα νουριαίου / ύψος μίσχου</th><td>12</td><td>±6%</td></tr>
+      <tr><th scope="row">Ύψος νουριαίου² / επιφάνεια</th><td>10</td><td>±3%</td></tr>
+      <tr><th scope="row">Ύψος νουριαίου / ύψος μίσχου</th><td>10</td><td>±4%</td></tr>
+      <tr><th scope="row">Ύψος μίσχου / μάκρος σπονδύλου</th><td>15</td><td>±4%</td></tr>
+      <tr><th scope="row">Μάκρος σπονδύλων 8–15 / 2–6</th><td>15</td><td>±4%</td></tr>
+      <tr><th scope="row">Γωνιά στο τέλος του εδρικού</th><td>15</td><td>±1.0°</td></tr>
+      <tr><th scope="row">Γωνιά στο τέλος του ραχιαίου</th><td>15</td><td>±2.8°</td></tr>
+    </tbody>
+  </table>
+</details>
+
+<details class="cy7-notes">
+  <summary>Τα μέτρα σύγκρισης του CY_7</summary>
+
+  Ο μέσος όρος των τριών σημαθκιασμάτων τζ̌αι το σφάλμαν τους. Για τες ακτίνες γράφω ούλλον το εύρος, λοαρκάζζοντας τζ̌αι τζ̌είνες που μπορεί να εχαθήκαν στο σπάσιμον.
+
+  <table class="cy7-measurements">
+    <thead><tr><th scope="col">Μέτρον σύγκρισης</th><th scope="col">CY_7</th><th scope="col">Σφάλμαν</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Μάκρος μίσχου / ύψος μίσχου, που το ολόκληρον πτερύγιον</th><td><b>1.64</b></td><td>±9%</td></tr>
+      <tr><th scope="row">Μάκρος μίσχου / ύψος μίσχου, που το άλλον πτερύγιον</th><td><b>1.72</b></td><td>±14%</td></tr>
+      <tr><th scope="row">Βάση ολόκληρου πτερυγίου / ύψος μίσχου</th><td><b>5.07</b></td><td>±2%</td></tr>
+      <tr><th scope="row">Μακρύττερη ακτίνα νουριαίου / ύψος μίσχου</th><td><b>3.39</b></td><td>±10%</td></tr>
+      <tr><th scope="row">Ύψος νουριαίου² / επιφάνεια</th><td><b>2.38</b></td><td>±7%</td></tr>
+      <tr><th scope="row">Ύψος νουριαίου / ύψος μίσχου</th><td><b>3.76</b></td><td>±1%</td></tr>
+      <tr><th scope="row">Ύψος μίσχου / μάκρος σπονδύλου</th><td><b>1.86</b></td><td>±7%</td></tr>
+      <tr><th scope="row">Μάκρος σπονδύλων 8–15 / 2–6</th><td><b>0.78</b></td><td>±5%</td></tr>
+      <tr><th scope="row">Γωνιά στο τέλος του ολόκληρου πτερυγίου</th><td><b>22.4°</b></td><td>±3.2°</td></tr>
+      <tr><th scope="row">Γωνιά στο τέλος του άλλου πτερυγίου</th><td><b>31.1°</b></td><td>±2.6°</td></tr>
+      <tr><th scope="row">Μαλαχτές ακτίνες του ολόκληρου πτερυγίου</th><td><b>21–26</b></td><td>–</td></tr>
     </tbody>
   </table>
 </details>
 
 [^tem]: Τούτον λέεται τεχνικόν σφάλμαν μέτρησης ([Perini κ.ά. 2005](https://doi.org/10.1590/S1517-86922005000100009)). Το «διά θκυο» εν διότι η κάθε διαφορά έσ̌ει μέσα το σφάλμαν τζ̌αι των θκυο σημαθκιασμάτων. Έτσι μεινήσκει το σφάλμαν του ενός σημαθκιάσματος, στην ίδιαν μονάδαν με το μέτρον.
 
-[^log]: Η διαφορά θκυο λογαρίθμων εν σχεδόν η διαφορά σε % ([Törnqvist κ.ά. 1985](https://doi.org/10.1080/00031305.1985.10479385)): το 0.050 στον πίνακαν σημαίνει περίπου 5%. Τζ̌αι αν γράψω τον λόγον ανάποδα (α/β αντί β/α), η διαφορά μεινήσκει η ίδδια, μόνον αλλάσσει το πρόσημον.
+[^log]: Η διαφορά θκυο λογαρίθμων εν σχεδόν η διαφορά σε % ([Törnqvist κ.ά. 1985](https://doi.org/10.1080/00031305.1985.10479385)): το 0.050 εν περίπου 5%, τζ̌αι έτσι το γράφω στους πίνακες (Τούτον ισχύει παραπάνω για μιτσ̌ιά σφάλματα. Για το μ̌ιαλλύττερον σφάλμαν του πίνακα (18%), το πραγματικόν εύρος εν περίπου +19% / -16%). Επίσης ο λογάριθμος εν συνεπής αν γραφτεί ένας λόγος ανάποδα (α/β αντί β/α)· η διαφορά μεινήσκει η ίδδια, μόνον αλλάσσει το πρόσημον.
 
 ### Είνταλως τα εσύγκρινα
 
@@ -584,7 +607,7 @@ $$
 - τα ψάρκα του ίδδιου είδους διαφέρουν πολλά,
 - ή το ίδδιον το μέτρον έσ̌ει μιάλον σφάλμαν.
 
-Κάποιες μετρήσεις επηρεάζουν διάφορα μέτρα σύγκρισης. Για παράδειγμαν, ούλλα τα μήκη που εδιαίρεσα με το ύψος του μίσχου εξαρτούνται που το ίδδιον ύψος. Τούτον σημαίνει πως σ' έναν είδος με λεγνόν μίσχον, ούλλοι τούτοι οι λόγοι φκαίνουν μιάλοι μαζίν. Αν εμετρούσα το κάθε μέτρον χώρκα, την ίδιαν διαφοράν εν να την εμετρούσα πολλές φορές. Για τούτον ο υπολογισμός συμπεριλαμβάννει την συνδιακύμανσην (πόσον αλλάσσουν μαζίν τα μέτρα σύγκρισης) μέσα στες οικογένειες, ώστε οι κοινές διαφορές να μεν υπολογίζουνται παραπάνω που μιαν βολάν. Τούτη εν η απόσταση Mahalanobis ([Wikipedia](https://en.wikipedia.org/wiki/Mahalanobis_distance), [Mahalanobis 1936](https://insa.nic.in/writereaddata/UpLoadedFiles/PINSA/Vol02_1936_1_Art05.pdf)).
+Κάποιες μετρήσεις επηρεάζουν διάφορα μέτρα σύγκρισης. Για παράδειγμαν, ούλλα τα μήκη που εδιαίρεσα με το ύψος του μίσχου εξαρτούνται που το ίδδιον ύψος. Τούτον σημαίνει πως σ' έναν είδος με λεγνόν μίσχον, ούλλοι τούτοι οι λόγοι φκαίνουν μιάλοι μαζίν. Αν εμετρούσα το κάθε μέτρον χώρκα, την ίδιαν διαφοράν εν να την εμετρούσα πολλές φορές. Για τούτον ο υπολογισμός συμπεριλαμβάννει την συνδιακύμανσην (πόσον αλλάσσουν μαζίν τα μέτρα σύγκρισης) μέσα στες οικογένειες, ώστε οι κοινές διαφορές να μεν υπολογίζουνται παραπάνω που μιαν βολάν. Τούτη εν <span id="cy7-mahalanobis">η απόσταση Mahalanobis</span> ([Wikipedia](https://en.wikipedia.org/wiki/Mahalanobis_distance), [Mahalanobis 1936](https://insa.nic.in/writereaddata/UpLoadedFiles/PINSA/Vol02_1936_1_Art05.pdf)).
 
 Όπου έλειπεν έναν μέτρον στες ακτινογραφίες (ας πούμεν το νουριαίον πτερύγιον ήτουν διπλωμένον, ή εν ηύρα αριθμόν ακτινών), το συγκεκριμένον μέτρον εν ελοαρκάστηκεν στον υπολογισμόν του μέσου όρου για το είδος του. Αν έναν μέτρον έλειπεν που ολόκληρον το είδος, το είδος εν ελοαρκάστηκεν στον μέσον όρον της οικογένειας του. Κανέναν μέτρον εν έλειπεν που ολόκληρην οικογένειαν.
 
@@ -604,92 +627,78 @@ $$
   <figcaption>Πόσον συχνά το μοντέλλον ηύρεν την σωστήν οικογένειαν για έναν «χωσμένον» είδος, με τες ακτίνες ενός μόνον πτερυγίου όπως στο CY_7. 60-61 στες 73 βολές έφκαλεν την σωστήν οικογένειαν πρώτην, τζ̌αι 70-71 βολές η σωστή οικογένεια ήτουν μες στες τρεις πρώτες.</figcaption>
 </figure>
 
+Τούτον δείχνει μας πως οι οικογένειες ξεχωρίζουν αρκετά με τούντα 11 μέτρα σύγκρισης.
+
 Εδοκίμασα τζ̌αι να χώσω τζ̌αι ολόκληρες οικογένειες ψαρκών. Τες παραπάνω φορές, τα ψάρκα εν εφκαίνναν αρκετά μακριά που τες λάθος οικογένειες για να φκει συμπέρασμαν πως λείπει η σωστή οικογένεια. Αν το απολίθωμαν ανήκει σε οικογένειαν έξω που τες δέκα, πάλε μια που τες δέκα εννά'ρτει πρώτη.
 
-[^dist01]: Για να γενεί δίκαιη η σύγκριση αποστάσεων μεταξύ διανυσμάτων σε διαφορετικές διαστάσεις, οι αποστάσεις εμετατραπήκαν ούλες τους σε έναν νούμερον που το 0 ως το 1: πόσα που τα ψάρκα της οικογένειας πέφτουν πιο κοντά που το ψάριν. Το 0 σημαίνει πολλά κοντά, το 1 πολλά μακριά.
+[^dist01]: Για να γενεί δίκαιη η σύγκριση αποστάσεων μεταξύ διανυσμάτων σε διαφορετικές διαστάσεις, οι αποστάσεις εμετατραπήκαν ούλες τους σε έναν νούμερον που το 0 ως το 1: πόσον ασυνήθιστον εν το ψάριν για την οικογένειαν. Το 0 σημαίνει πολλά κοντά, το 1 πολλά μακριά (λεπτομέρειες δαμαί [^score]).
 
 # Αποτελέσματα
 
 *English draft, to be translated.*
 
-## Ξεχωρίζουν οι οικογένειες;
-
-The map below puts the 74 reference species and CY_7 into one picture. Each dot is the average of one species. Every measurement is divided by how much it varies between species of the same family, plus CY_7's own reading error, so an equal distance on the map means an equally large difference. This is the same space the ranking measures in.
-
-The map can only show two of the eleven directions in which the fish differ: the first holds 46% of the spread between species, the second about 20%. The ranking further down uses all eleven. For the map alone, 34 missing values (a folded tail, a fin without a count) were filled with their family's average. The ranking fills nothing.
-
-<figure id="cy7-pca">
-  <img src="media/cy7-identification/cy7-pca.svg" width="760" height="470" alt="Two scatter plots, back up and back down, of 74 fish species coloured by family. Most jacks (Carangidae) sit together at the bottom, the other families overlap above them. CY_7 lies among the jacks, next to their average, in both plots, and the three days' readings fall close together.">
-  <figcaption>CY_7 among the 74 reference species, with the fish back up and back down. Rings are family averages, small diamonds CY_7 measured from one day's readings.</figcaption>
-</figure>
-
-Most of the jacks (Carangidae) form their own group at the bottom of the map. The other families overlap more. CY_7 falls among the jacks, next to their average, whichever way up the fish lies. The three days' readings land close together.
-
-A second way to look at the same distances is to group the family averages and CY_7 step by step, always joining the two closest first (average linkage, on all eleven directions). In both orientations CY_7 joins the jacks before anything else.
-
-<figure id="cy7-tree">
-  <img src="media/cy7-identification/cy7-tree.svg" width="760" height="450" alt="Two clustering trees, back up and back down, of ten fish families and CY_7. In both, CY_7 joins Carangidae first.">
-  <figcaption>Which family CY_7 joins first. The further right two branches meet, the more different they are.</figcaption>
-</figure>
-
 ## Με ποιους μοιάζει το CY_7;
-
-CY_7's measurements, as the average of the three days. Ratios are given as plain numbers; the spread is how much one day's reading differs from another's, typically.
-
-<table style="width:100%;border-collapse:collapse;font-size:.9rem;line-height:1.4">
-  <thead><tr><th scope="col" style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:start;border-bottom:2px solid var(--rule-2)">Measurement</th><th scope="col" style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;border-bottom:2px solid var(--rule-2)">CY_7</th><th scope="col" style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;border-bottom:2px solid var(--rule-2)">Spread</th></tr></thead>
-  <tbody>
-    <tr><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top">Stalk length / stalk depth, from the end of the complete fin</td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums"><b>1.66</b></td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink-2)">±10%<br><small>9 readings</small></td></tr>
-    <tr><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top">Stalk length / stalk depth, from the end of the other fin</td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums"><b>1.72</b></td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink-2)">±14%<br><small>9 readings</small></td></tr>
-    <tr><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top">Base of the complete fin / stalk depth</td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums"><b>5.07</b></td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink-2)">±2%<br><small>3 readings</small></td></tr>
-    <tr><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top">Longest tail-fin ray / stalk depth</td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums"><b>3.39</b></td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink-2)">±10%<br><small>3 readings</small></td></tr>
-    <tr><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top">Tail fin height² / tail fin area</td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums"><b>2.38</b></td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink-2)">±8%<br><small>3 readings</small></td></tr>
-    <tr><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top">Tail fin height / stalk depth</td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums"><b>3.76</b></td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink-2)">±1%<br><small>3 readings</small></td></tr>
-    <tr><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top">Stalk depth / vertebra length</td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums"><b>1.87</b></td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink-2)">±8%<br><small>9 readings</small></td></tr>
-    <tr><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top">Vertebrae 8-15 / vertebrae 2-6, length</td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums"><b>0.87</b></td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink-2)">±4%<br><small>3 readings</small></td></tr>
-    <tr><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top">Angle from the tail base to the end of the complete fin</td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums"><b>20.1°</b></td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink-2)">±2.9°<br><small>9 readings</small></td></tr>
-    <tr><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top">Angle from the tail base to the end of the other fin</td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums"><b>30.2°</b></td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink-2)">±2.1°<br><small>9 readings</small></td></tr>
-    <tr><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top">Soft rays in the complete fin</td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums"><b>about 24</b></td><td style="padding:.55rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink-2)">±5%<br><small>3 readings</small></td></tr>
-  </tbody>
-</table>
-
-With the back up the complete fin is the dorsal fin, with the back down the anal fin; the ranking compares it with the matching fin of every reference fish in each case. Readings: 9 where the main slab, the counterpart and the tail close-up all show it, 3 where only one view does.
 
 <figure id="cy7-ranking">
   <img src="media/cy7-identification/cy7-ranking.svg" width="640" height="434" alt="Dot plot of the distance score from CY_7 to ten families. Carangidae 0.19 back up and 0.12 back down; Pomatomidae 0.76 and 0.65; Gempylidae 0.90 and 0.90; Centrolophidae 0.90 and 0.81; the other six 0.97 to 1.00.">
-  <figcaption>How far CY_7 sits from each family, with all its measurements and their errors. 0: at the family's average. 1: further out than almost any species of that family.</figcaption>
+  <figcaption>How far CY_7 sits from each family, using all metrics and their errors. 0: CY_7 looks like a typical member of the family. 1: CY_7 looks nothing like the family.</figcaption>
 </figure>
 
-The jacks (Carangidae) come first in both orientations: 0.19 with the back up, 0.12 with the back down. The next family is far behind: Pomatomidae at 0.76 and 0.65, then Gempylidae at 0.90 and 0.90 and Centrolophidae at 0.90 and 0.81. The other six families sit at 0.97 or more. The score is not a probability; it says how unusual CY_7 would be as a member of each family.
+Carangidae come first in both orientations: 0.19 with the back up, 0.12 with the back down. The next family is far behind: Pomatomidae at 0.76 and 0.65, then Gempylidae at 0.90 and 0.90 and Centrolophidae at 0.90 and 0.81. The other six families sit at 0.97 or more. The score is not a probability; it says how unusual CY_7 would be as a member of each family.[^score]
 
-How this fits [the first table](#cy7-family-table):
+[^score]: The score is the share of a family's fish expected to sit closer to the family's average than CY_7 does. It comes from the family's average and how much its species vary ([chi-square distribution](https://en.wikipedia.org/wiki/Chi-squared_distribution)). So 0.90 means about 9 in 10 of the family's fish should look more typical than CY_7, and 1 means practically all of them.
 
-- **Carangidae** fit the visible traits with the back up, and come first here in both orientations. The measurements alone sit a little closer with the back down (0.12 against 0.19), where the table says probably not. Together they point to a jack lying back up.
-- **Pomatomidae** also fit with the back up, but come a distant second (0.76).
-- **Gempylidae** fit with the back up, but are third (0.90).
-- **Nomeidae** fit with the back up and maybe with the back down, but score 0.98 to 0.99: their proportions are unlike CY_7's.
-- **Sparidae** may fit with the back down, but score 1.00 in both.
-- **Centrolophidae** come fourth with the back up and third with the back down, but the table rules them out in both orientations.
+## Projected on a map
+
+The figure below shows a projection, from the 11-D space where the fish were compared onto a 2-D plane, of the 74 reference species and CY_7 into one picture, using principal component analysis ([PCA](https://en.wikipedia.org/wiki/Principal_component_analysis)). Each dot is the average of one species. The metrics are scaled as in the ranking ([the Mahalanobis distance above](#cy7-mahalanobis)), so an equal distance on the map means an equally large difference. To produce the map, missing values were filled with their family's average.
+
+<figure id="cy7-pca">
+  <img src="media/cy7-identification/cy7-pca.svg" width="760" height="470" alt="Two scatter plots, back up and back down, of 74 fish species coloured by family. Most Carangidae sit together at the bottom, the other families overlap above them. CY_7 lies among Carangidae, near their average, in both plots, and the three days' readings fall close together.">
+  <figcaption>CY_7 among the 74 reference species, with the fish back up and back down. Rings are family averages. The white diamonds show where the three individual measurements of CY_7 fall, the black diamond shows their average.</figcaption>
+</figure>
+
+Most of the Carangidae form their own group at the bottom of the map. The other families overlap more. CY_7 falls among Carangidae, near their average, whichever way up the fish lies. The three separate readings land close together.
 
 ## Πόσον σίουρον εν τούτον;
 
-**My own marking.** I measured everything three times, on three different days. The difference between the days is part of each measurement's error in the ranking, next to the variation between fish of one species.
+On the 73 known species, with one fin's ray count as on CY_7, the right family came first 60-61 times and in the top three 70-71 times ([test on known fish](#cy7-known-fish-test)). When the top family led the next one by 0.5 units or more, as the Carangidae do for CY_7, it was right ~97% of the time.
 
-The tail vertebrae needed one more step. The main slab and the counterpart (the tail negative) did not agree on where the vertebrae near the base of the tail were. So I marked the tail vertebrae again, three more times, on [one view with both pieces on top of each other](#cy7-pair).
+There are two obvious limitations to the whole approach: 
+- Small families are rough. I had only three species each of Bramidae and Zeidae, and the Pomatomidae family only has one living member (Pomatomus saltatrix). 
+- Only the ten families that were in the dataset can be in the results; if CY_7 belongs to another family, one of the ten will still come first.
 
-One of the three retakes had an extra joint near the base of the tail that the other two did not. On the overlay it was a mistake, so I dropped it. After that, all three agree on the number of vertebrae, and they differ only in where exactly each joint sits. Compared with the original marks, the spread between days fell by about a fifth for vertebrae 8–15 against 2–6, and stayed the same for stalk depth against vertebra length.
+# Συζήτηση
 
-Before the retakes, with the original vertebra marks, Carangidae also came first (0.37 back up, 0.22 back down). The retakes made the lead clearer; they did not change it.
+*English draft, to be translated.*
 
-**The crack.** Up to 5 mm of the complete fin may be lost in the crack between the two slabs. The fin base is counted as anywhere in that range, and the ray count as up to about three rays more than I can see. Both enter the ranking as extra error.
+## Comparison with the trait table
 
-**Which way up.** Both orientations were ranked, and the jacks come first in both. Together with the first table, back up is the better fit.
+In an [earlier table](#cy7-family-table) we investigated potential families based on visible traits alone. How do the quantitative results fit the qualitative fish family rule-out?
 
-**How often the method is right.** On the 73 known species, with one fin's ray count as on CY_7, the right family came first about 61 times and in the top three about 70 times (see the test in the method). Small families are rough: Bramidae and Zeidae have three species each and Pomatomidae one. If CY_7 belongs to a family outside the ten, one of the ten will still come first: the check for "unlike all ten" did not fire here, but it rarely does.
+- **Carangidae** fit the visible traits with the back up, and come first in the metrics in both orientations. The metrics alone sit a little closer with the back down (0.12 against 0.19), where the table says probably not. Together they point to a carangid lying **back up**.
+- **Pomatomidae** also fit with the back up, but come a distant second (0.76).
+- **Gempylidae** fit with the back up, tying for third with Centrolophidae (0.90).
+- **Nomeidae** fit with the back up and maybe with the back down, but score 0.98 to 0.99. Their proportions are unlike CY_7's.
+- **Sparidae** may fit with the back down, but score 1.00 in both orientations. Their proportions are unlike CY_7's.
+- **Centrolophidae** Despite having been ruled out based on visible traits, they tie for third with the back up and are third with the back down.
+
+## The setting
+
+CY_7 comes from the Pakhna Formation at Alassa, laid down in the Middle Miocene in "open-marine to hemi-pelagic" conditions ([Wallaard et al. 2023](https://www.palaeo-electronica.org/content/2023/3953-miocene-decapods-cyprus-anomura#:~:text=indicative%20of%20deposition%20in%20an%20open%2Dmarine%20to%20hemi%2Dpelagic%20environment)). The rock holds animals of the open water: drifting sea snails ([Janssen & Little 2010](https://doi.org/10.1111/j.1475-4983.2010.00993.x)), a paper nautilus ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf)) and small deep-water fish, mostly lanternfish and codlets, known from their otoliths ([Agathaggelou et al. 2018](https://ipc5.sciencesconf.org/data/IPC5_Abstract_Book.pdf#page=1028)). Fish from shallow water ended up there too. Skeletons of pipefish and sardines have been found at Alassa, along with cutlassfish ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf)). Pipefish are "usually limited to shallow water" ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=258)) and sardines belong to a family of "chiefly marine coastal and schooling fishes" ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=43)). So the mud collected fish from many depths, not only those living near the seabed.
+
+I could not find any mention of a carangid found at Alassa so far, but that does not rule them out. Carangidae are "fast swimming predators of the waters above the reef and in the open sea" ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=314)), and one that died above the slope would sink into the same mud. They have also been reported from the Miocene of the Mediterranean.[^pbdb]
+
+Of the families that follow in the ranking, Gempylidae and Centrolophidae live in deep water ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=414), [FAO](https://www.fao.org/4/y4162e/y4162e55.pdf)) and suit the setting a little better, while Pomatomidae are coastal ([FAO](https://www.fao.org/4/y4162e/y4162e05.pdf#page=2)). The setting does not decide between any of them.
+
+[^pbdb]: Miocene records in the Paleobiology Database for [Carangidae](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Carangidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29), [Gempylidae](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Gempylidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29), [Centrolophidae](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Centrolophidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29) and [Pomatomidae](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Pomatomidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29), within a rough outline of the Mediterranean. Pomatomidae have none, but the database holds only [eight records](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Pomatomidae) of the family worldwide, so the gap says little.
 
 # Συμπέρασμα
 
-*Εν να γραφτεί μετά τα αποτελέσματα.*
+*English draft, to be translated.*
+
+The fins, the measurements and the setting all allow Carangidae, and the measurements clearly favour them. CY_7 is most likely a carangid lying with its back up. It would be the first carangid reported from Alassa.
 
 <!-- TODO: Μετά που τούτα τα αποτελέσματα, μεινίσκει «cf. Carangidae»; Η απόφαση εν δική σου. -->
+
+<!-- For the conclusion: The lead is large: CY_7 would be an ordinary jack, while for six of the ten families it would be an outlier. -->
 

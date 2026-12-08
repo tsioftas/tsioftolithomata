@@ -4,21 +4,14 @@
 <text class="title" x="18" y="31">CY_7 among 74 reference species</text>
 <circle cx="24" cy="56" r="5.5" fill="#135e60"/><text class="label" x="34" y="61">Carangidae</text>
 <circle cx="140.0" cy="56" r="5.5" fill="#a45322"/><text class="label" x="150.0" y="61">Pomatomidae</text>
-<circle cx="264.6" cy="56" r="5.5" fill="#6b4f8a"/><text class="label" x="274.6" y="61">Centrolophidae</text>
-<circle cx="415.0" cy="56" r="5.5" fill="#b9ad97"/><text class="label" x="425.0" y="61">other families</text>
-<path d="M565.4,49 l7,7 l-7,7 l-7,-7z" fill="#272218"/><text class="label" x="577.4" y="61">CY_7</text>
+<circle cx="264.6" cy="56" r="5.5" fill="#b8860b"/><text class="label" x="274.6" y="61">Gempylidae</text>
+<circle cx="380.6" cy="56" r="5.5" fill="#6b4f8a"/><text class="label" x="390.6" y="61">Centrolophidae</text>
+<circle cx="531.0" cy="56" r="5.5" fill="#b9ad97"/><text class="label" x="541.0" y="61">other families</text>
+<path d="M681.4,49 l7,7 l-7,7 l-7,-7z" fill="#272218"/><text class="label" x="693.4" y="61">CY_7</text>
 <rect x="30" y="84" width="350" height="340" fill="none" stroke="#e5dbc6"/><text class="label" x="40" y="102" style="font-weight:bold">Back up</text><text class="small" x="372" y="442" text-anchor="end">PC1 (46%)</text><text class="small" x="372" y="102" text-anchor="end">PC2 (20%)</text>
 <circle cx="125.8" cy="207.5" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
 <circle cx="134.1" cy="166.8" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
 <circle cx="67.6" cy="168.5" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
-<circle cx="262.1" cy="269.2" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
-<circle cx="261.1" cy="270.7" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
-<circle cx="239.1" cy="270.6" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
-<circle cx="217.2" cy="299.3" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
-<circle cx="230.6" cy="271.4" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
-<circle cx="238.5" cy="267.5" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
-<circle cx="249.4" cy="263.8" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
-<circle cx="272.4" cy="309.6" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
 <circle cx="215.6" cy="168.9" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
 <circle cx="273.1" cy="213.3" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
 <circle cx="204.3" cy="145.6" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
@@ -81,12 +74,19 @@
 <circle cx="177.9" cy="181.8" r="4" fill="#6b4f8a" fill-opacity="0.9" stroke="#faf4e5"/>
 <circle cx="182.3" cy="237.7" r="4" fill="#6b4f8a" fill-opacity="0.9" stroke="#faf4e5"/>
 <circle cx="177.2" cy="260.7" r="4" fill="#6b4f8a" fill-opacity="0.9" stroke="#faf4e5"/>
+<circle cx="262.1" cy="269.2" r="4" fill="#b8860b" fill-opacity="0.9" stroke="#faf4e5"/>
+<circle cx="261.1" cy="270.7" r="4" fill="#b8860b" fill-opacity="0.9" stroke="#faf4e5"/>
+<circle cx="239.1" cy="270.6" r="4" fill="#b8860b" fill-opacity="0.9" stroke="#faf4e5"/>
+<circle cx="217.2" cy="299.3" r="4" fill="#b8860b" fill-opacity="0.9" stroke="#faf4e5"/>
+<circle cx="230.6" cy="271.4" r="4" fill="#b8860b" fill-opacity="0.9" stroke="#faf4e5"/>
+<circle cx="238.5" cy="267.5" r="4" fill="#b8860b" fill-opacity="0.9" stroke="#faf4e5"/>
+<circle cx="249.4" cy="263.8" r="4" fill="#b8860b" fill-opacity="0.9" stroke="#faf4e5"/>
+<circle cx="272.4" cy="309.6" r="4" fill="#b8860b" fill-opacity="0.9" stroke="#faf4e5"/>
 <circle cx="174.6" cy="233.9" r="4" fill="#a45322" fill-opacity="0.9" stroke="#faf4e5"/>
 <circle cx="109.2" cy="180.9" r="7" fill="none" stroke="#6f6656" stroke-width="2"/>
 <circle cx="177.7" cy="338.5" r="7" fill="none" stroke="#135e60" stroke-width="2"/>
 <circle cx="195.0" cy="209.3" r="7" fill="none" stroke="#6b4f8a" stroke-width="2"/>
-<circle cx="246.3" cy="277.8" r="7" fill="none" stroke="#6f6656" stroke-width="2"/>
-<text class="small" x="256.3" y="281.8">Gempylidae</text>
+<circle cx="246.3" cy="277.8" r="7" fill="none" stroke="#b8860b" stroke-width="2"/>
 <circle cx="225.2" cy="187.2" r="7" fill="none" stroke="#6f6656" stroke-width="2"/>
 <text class="small" x="235.2" y="191.2">Nomeidae</text>
 <circle cx="167.8" cy="179.5" r="7" fill="none" stroke="#6f6656" stroke-width="2"/>
@@ -102,14 +102,6 @@
 <circle cx="507.2" cy="201.0" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
 <circle cx="510.7" cy="161.0" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
 <circle cx="479.5" cy="162.4" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
-<circle cx="614.3" cy="268.8" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
-<circle cx="636.7" cy="278.5" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
-<circle cx="598.1" cy="269.0" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
-<circle cx="577.5" cy="298.6" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
-<circle cx="591.4" cy="271.7" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
-<circle cx="607.2" cy="270.7" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
-<circle cx="604.1" cy="261.4" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
-<circle cx="591.6" cy="293.3" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
 <circle cx="588.0" cy="169.1" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
 <circle cx="631.2" cy="214.2" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
 <circle cx="543.5" cy="126.2" r="4" fill="#b9ad97" fill-opacity="0.7" stroke="#faf4e5"/>
@@ -172,12 +164,19 @@
 <circle cx="583.8" cy="194.9" r="4" fill="#6b4f8a" fill-opacity="0.9" stroke="#faf4e5"/>
 <circle cx="577.9" cy="244.7" r="4" fill="#6b4f8a" fill-opacity="0.9" stroke="#faf4e5"/>
 <circle cx="581.1" cy="271.4" r="4" fill="#6b4f8a" fill-opacity="0.9" stroke="#faf4e5"/>
+<circle cx="614.3" cy="268.8" r="4" fill="#b8860b" fill-opacity="0.9" stroke="#faf4e5"/>
+<circle cx="636.7" cy="278.5" r="4" fill="#b8860b" fill-opacity="0.9" stroke="#faf4e5"/>
+<circle cx="598.1" cy="269.0" r="4" fill="#b8860b" fill-opacity="0.9" stroke="#faf4e5"/>
+<circle cx="577.5" cy="298.6" r="4" fill="#b8860b" fill-opacity="0.9" stroke="#faf4e5"/>
+<circle cx="591.4" cy="271.7" r="4" fill="#b8860b" fill-opacity="0.9" stroke="#faf4e5"/>
+<circle cx="607.2" cy="270.7" r="4" fill="#b8860b" fill-opacity="0.9" stroke="#faf4e5"/>
+<circle cx="604.1" cy="261.4" r="4" fill="#b8860b" fill-opacity="0.9" stroke="#faf4e5"/>
+<circle cx="591.6" cy="293.3" r="4" fill="#b8860b" fill-opacity="0.9" stroke="#faf4e5"/>
 <circle cx="549.1" cy="236.6" r="4" fill="#a45322" fill-opacity="0.9" stroke="#faf4e5"/>
 <circle cx="499.1" cy="174.8" r="7" fill="none" stroke="#6f6656" stroke-width="2"/>
 <circle cx="558.0" cy="340.6" r="7" fill="none" stroke="#135e60" stroke-width="2"/>
 <circle cx="583.9" cy="216.7" r="7" fill="none" stroke="#6b4f8a" stroke-width="2"/>
-<circle cx="602.6" cy="276.5" r="7" fill="none" stroke="#6f6656" stroke-width="2"/>
-<text class="small" x="612.6" y="280.5">Gempylidae</text>
+<circle cx="602.6" cy="276.5" r="7" fill="none" stroke="#b8860b" stroke-width="2"/>
 <circle cx="582.3" cy="180.7" r="7" fill="none" stroke="#6f6656" stroke-width="2"/>
 <text class="small" x="592.3" y="184.7">Nomeidae</text>
 <circle cx="635.9" cy="222.1" r="7" fill="none" stroke="#6f6656" stroke-width="2"/>
