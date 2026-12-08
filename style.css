@@ -2534,6 +2534,45 @@ a.crumb:hover {
   font-size: 0.9rem;
 }
 
+/* Headings: h1 underlined, h2 accent bar above, h3 larger display, h4 italic accent. */
+.journal-entry-content h1 {
+  font-size: 2rem;
+  margin: 3.5rem 0 1.25rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--rule-2);
+}
+
+.journal-entry-content h2 {
+  font-size: 1.65rem;
+  margin: 2.75rem 0 1rem;
+}
+
+.journal-entry-content h2::before {
+  content: "";
+  display: block;
+  width: 2.5rem;
+  height: 2px;
+  margin-bottom: 0.6rem;
+  background: var(--accent);
+}
+
+/* An h2 right under its h1 needs no extra gap. */
+.journal-entry-content h1 + h2 {
+  margin-top: 1.5rem;
+}
+
+.journal-entry-content h3 {
+  font-size: 1.4rem;
+  margin: 2.25rem 0 0.75rem;
+}
+
+.journal-entry-content h4 {
+  font-size: 1.15rem;
+  font-style: italic;
+  color: var(--accent);
+  margin: 1.75rem 0 0.5rem;
+}
+
 /* Footnotes: set apart from the closing section. */
 .journal-entry-content .footnotes-sep {
   width: 8rem;
