@@ -716,6 +716,31 @@ $$
 
 Με τες αναλογίες ενός Καραντζ̌ίδη, το CY_7 φκαίνει περίπου 10 cm χωρίς το πτερύγιον του νούρου, ή περίπου 12.5 cm μαζίν του. Οι πλείστες άλλες οικογένειες φκαίννουν περίπου το ίδδιον, 8 ως 10.5 cm. Μόνον οι Γεμπυλίδες διούν πιο μ̌ιάλον ψάριν, περίπου 14 cm. Άρα, όποιας οικογένειας τζ̌αι να 'ν το CY_7, αλόπως ήταν ψάριν περίπου 10 cm.
 
+<figure id="cy7-recon" class="cy7-pair">
+  <div style="position:relative;max-width:1600px;aspect-ratio:1600/499;overflow:hidden;border-radius:8px;background:#272218">
+    <img src="media/cy7-identification/cy7-recon-fossil.jpg" width="1600" height="499" alt="Το CY_7 πάνω στον βράχον." style="position:absolute;inset:0;width:100%;height:100%;display:block">
+    <img id="cy7-recon-drawing" src="media/cy7-identification/cy7-recon-outline.svg" width="1600" height="499" alt="Το CY_7 με άσπρον περίγραμμαν πάνω του: ούλον το ψάριν σαν Καραντζ̌ίδης." style="position:absolute;inset:0;width:100%;height:100%;display:block;clip-path:inset(0 0 0 50%)">
+    <div id="cy7-recon-line" aria-hidden="true" style="position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;background:#faf4e5;box-shadow:0 0 4px rgba(0,0,0,.6)"></div>
+  </div>
+  <label style="display:flex;align-items:center;gap:8px;margin-top:8px">Αναπαράσταση <input id="cy7-recon-slider" type="range" min="0" max="100" value="50" style="flex:1;min-width:0" aria-label="Τράβα τον σύρτην για να συγκρίνεις το απολίθωμαν με την αναπαράσταση."> Απολίθωμαν</label>
+  <figcaption>Το CY_7 σαν Καραντζ̌ίδης - πιθανή αναπαράσταση, με τη ράσ̌η πάνω. Οι διακεκομμένες γραμμές εν εικασία.</figcaption>
+</figure>
+
+<script>
+(function () {
+  var d = document.getElementById("cy7-recon-drawing"), line = document.getElementById("cy7-recon-line"), s = document.getElementById("cy7-recon-slider");
+  if (!d || !line || !s) return;
+  function set() { var v = s.value; d.style.clipPath = "inset(0 0 0 " + v + "%)"; line.style.left = v + "%"; }
+  s.addEventListener("input", set);
+  set();
+})();
+</script>
+
+<figure>
+  <img src="media/cy7-identification/cy7-live-trachurus-mediterraneus.jpg" width="1600" height="848" alt="Ζωντανός σούρος της Μεσογείου που το πλάι, με μακρύ ραχιαίο τζ̌αι μακρύ εδρικό πτερύγιον ως τον μίσχον του νούρου.">
+  <figcaption>Ζωντανός Καραντζ̌ίδης - σούρος της Μεσογείου, με πτερύγια σαν του CY_7. <small>Φωτογραφία: <a href="https://www.inaturalist.org/observations/135809444">Sylvain Le Bris</a>, <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></figcaption>
+</figure>
+
 <details class="cy7-notes">
   <summary>Το μάκρος του CY_7 ανά οικογένειαν</summary>
   <table class="cy7-measurements">

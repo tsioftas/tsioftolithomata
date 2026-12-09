@@ -717,6 +717,31 @@ $$
 
 Τὰς μὲν τῶν Καραγγιδῶν ἀναλογίας ἔχον, ὡς 10 ἑκατοστὰ τὸ CY_7 ἔχει ἄνευ τοῦ οὐραίου πτερυγίου, σὺν αὐτῷ δὲ ὡς 12.5. Αἱ πλεῖσται τῶν ἄλλων οἰκογενειῶν σχεδὸν τὰ αὐτὰ διδόασιν, ἀπὸ 8 μέχρι 10.5 ἑκατοστῶν. Μόνοι δὲ οἱ Γεμπυλίδαι μείζονα ἰχθὺν ποιοῦσιν, ὡς 14 ἑκατοστῶν. Ὁποίας οὖν ἂν οἰκογενείας ᾖ, ὡς 10 ἑκατοστῶν ἦν ὁ ἰχθύς.
 
+<figure id="cy7-recon" class="cy7-pair">
+  <div style="position:relative;max-width:1600px;aspect-ratio:1600/499;overflow:hidden;border-radius:8px;background:#272218">
+    <img src="media/cy7-identification/cy7-recon-fossil.jpg" width="1600" height="499" alt="Τὸ CY_7 ἐπὶ τοῦ λίθου, ἄνευ κεφαλῆς." style="position:absolute;inset:0;width:100%;height:100%;display:block">
+    <img id="cy7-recon-drawing" src="media/cy7-identification/cy7-recon-outline.svg" width="1600" height="499" alt="Τὸ CY_7 μετὰ λευκῆς περιγραφῆς ἐπ᾽ αὐτοῦ: ὅλος ὁ ἰχθὺς ὡς Καραγγίδης, τῆς κεφαλῆς καὶ τῶν προσθίων τοῦ σώματος πέραν τοῦ ἄκρου τοῦ λίθου προστεθέντων." style="position:absolute;inset:0;width:100%;height:100%;display:block;clip-path:inset(0 0 0 50%)">
+    <div id="cy7-recon-line" aria-hidden="true" style="position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;background:#faf4e5;box-shadow:0 0 4px rgba(0,0,0,.6)"></div>
+  </div>
+  <label style="display:flex;align-items:center;gap:8px;margin-top:8px">Ἀπεικασία <input id="cy7-recon-slider" type="range" min="0" max="100" value="50" style="flex:1;min-width:0" aria-label="Κίνησον τὸν δείκτην, ἵνα ἴδῃς ὁτὲ μὲν τὸ ἀπολίθωμα, ὁτὲ δὲ τὴν ἀπεικασίαν."> Ἀπολίθωμα</label>
+  <figcaption>Τὸ CY_7 ὡς Καραγγίδης - πιθανὴ ὅλου τοῦ ἰχθύος ἀπεικασία, τὰ νῶτα ἄνω ἔχοντος. Τὰ δὲ διακεκομμένα, ἡ κεφαλὴ καὶ τὰ πρόσθια τοῦ σώματος, εἰκάζονται.</figcaption>
+</figure>
+
+<script>
+(function () {
+  var d = document.getElementById("cy7-recon-drawing"), line = document.getElementById("cy7-recon-line"), s = document.getElementById("cy7-recon-slider");
+  if (!d || !line || !s) return;
+  function set() { var v = s.value; d.style.clipPath = "inset(0 0 0 " + v + "%)"; line.style.left = v + "%"; }
+  s.addEventListener("input", set);
+  set();
+})();
+</script>
+
+<figure>
+  <img src="media/cy7-identification/cy7-live-trachurus-mediterraneus.jpg" width="1600" height="848" alt="Σαῦρος τῆς Μεσογείου ζῶν, ἐκ πλαγίου ἐν σκοτεινῷ, μακρὸν μαλακὸν νωτιαῖον πτερύγιον καὶ μακρὸν ἑδρικὸν ἔχων μέχρι τοῦ στενοῦ μίσχου τῆς οὐρᾶς, καὶ οὐρὰν διχαλήν.">
+  <figcaption>Καραγγίδης ζῶν - σαῦρος τῆς Μεσογείου, πτερύγια ὅμοια τοῖς τοῦ CY_7 ἔχων. <small>Φωτογραφία: <a href="https://www.inaturalist.org/observations/135809444">Sylvain Le Bris</a>, <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></figcaption>
+</figure>
+
 <details class="cy7-notes">
   <summary>Τὸ μῆκος τοῦ CY_7 καθ᾽ ἑκάστην οἰκογένειαν</summary>
   <table class="cy7-measurements">

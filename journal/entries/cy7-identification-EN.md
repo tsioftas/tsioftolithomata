@@ -717,6 +717,31 @@ $$
 
 With the proportions of a carangid, CY_7 comes out at about 10 cm without the tail fin, or about 12.5 cm with it. Most other families give about the same, 8 to 10.5 cm. Only Gempylidae give a bigger fish, about 14 cm. So whatever its family, CY_7 was a fish of about 10 cm.
 
+<figure id="cy7-recon" class="cy7-pair">
+  <div style="position:relative;max-width:1600px;aspect-ratio:1600/499;overflow:hidden;border-radius:8px;background:#272218">
+    <img src="media/cy7-identification/cy7-recon-fossil.jpg" width="1600" height="499" alt="CY_7 on the rock, without a head." style="position:absolute;inset:0;width:100%;height:100%;display:block">
+    <img id="cy7-recon-drawing" src="media/cy7-identification/cy7-recon-outline.svg" width="1600" height="499" alt="CY_7 with a white outline drawn over it: the whole fish as a carangid, with the missing head and front of the body added beyond the edge of the rock." style="position:absolute;inset:0;width:100%;height:100%;display:block;clip-path:inset(0 0 0 50%)">
+    <div id="cy7-recon-line" aria-hidden="true" style="position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;background:#faf4e5;box-shadow:0 0 4px rgba(0,0,0,.6)"></div>
+  </div>
+  <label style="display:flex;align-items:center;gap:8px;margin-top:8px">Reconstruction <input id="cy7-recon-slider" type="range" min="0" max="100" value="50" style="flex:1;min-width:0" aria-label="Drag the slider to compare the fossil with the reconstruction."> Fossil</label>
+  <figcaption>CY_7 as a carangid - a possible reconstruction of the whole fish, with the back up. The dashed parts, the head and the front of the body, are guesses.</figcaption>
+</figure>
+
+<script>
+(function () {
+  var d = document.getElementById("cy7-recon-drawing"), line = document.getElementById("cy7-recon-line"), s = document.getElementById("cy7-recon-slider");
+  if (!d || !line || !s) return;
+  function set() { var v = s.value; d.style.clipPath = "inset(0 0 0 " + v + "%)"; line.style.left = v + "%"; }
+  s.addEventListener("input", set);
+  set();
+})();
+</script>
+
+<figure>
+  <img src="media/cy7-identification/cy7-live-trachurus-mediterraneus.jpg" width="1600" height="848" alt="A live Mediterranean horse mackerel seen from the side on a dark background, with a long soft dorsal fin and a long anal fin reaching back to a narrow tail stalk, and a forked tail.">
+  <figcaption>A living carangid - Mediterranean horse mackerel, with fins similar to those of CY_7. <small>Photo: <a href="https://www.inaturalist.org/observations/135809444">Sylvain Le Bris</a>, <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></figcaption>
+</figure>
+
 <details class="cy7-notes">
   <summary>Length of CY_7 by family</summary>
   <table class="cy7-measurements">
