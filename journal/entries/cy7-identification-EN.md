@@ -102,11 +102,11 @@ I started by setting what the fossil shows next to the fish already found at the
 
 **1. What the photos show.** A tail with a deep fork. One fin on each side that reaches the tail. One is not preserved whole, but as far as can be seen it looks symmetrical with the other. A quick count gives about 22 rays on the fin that is preserved whole, which are branched and possibly segmented. In front of the whole fin, separately, 3-4 spines/rays can be seen.
 
-**2. Which fish are found at Alassa.** From what I found at first, the most common fish at Alassa are pipefish (Syngnathidae), and less often sardines (Clupeidae) and cutlassfish (Trichiuridae) ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf), p. 1036).
+**2. Which fish are found at Alassa.** From what I found at first, the most common fish at Alassa are pipefish (Syngnathidae), and less often sardines (Alosidae) and cutlassfish (Trichiuridae) ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf), p. 1036).
 
 These do not match what we see in the fossil very well:
 - Syngnathidae have hard scales and an elongated shape<sup><a href="#cy7-src-syngnathidae" aria-label="Sources for Syngnathidae">13</a></sup>.
-- Clupeidae have one dorsal fin and one anal fin<sup><a href="#cy7-src-clupeidae" aria-label="Sources for Clupeidae">12</a></sup>.
+- Alosidae typically have one dorsal fin over the middle of the body, a short-based anal fin whose origin lies well behind the dorsal-fin base, a forked tail, and no true fin spines<sup><a href="#cy7-src-alosidae" aria-label="Sources for Alosidae">12</a></sup>.
 - Trichiuridae have a very small tail or none at all<sup><a href="#cy7-src-trichiuridae" aria-label="Sources for Trichiuridae">16</a></sup>.
 
 <div class="cy7-family-photos">
@@ -118,9 +118,9 @@ These do not match what we see in the fossil very well:
   <img src="media/cy7-identification/cy7-live-syngnathidae.jpg" alt="A live pipefish on the sea floor, long and thin like a twig, over pebbles.">
   <figcaption>Live pipefish - elongated body. <small>Photo: <a href="https://commons.wikimedia.org/wiki/File:Aguja_mula_(Syngnathus_typhle),_Xwejni_Bay,_Gozo,_Malta,_2021-08-23,_DD_42.jpg">Diego Delso</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></small></figcaption>
 </figure>
-<figure style="--ar: 1.333">
-  <img src="media/cy7-identification/cy7-live-clupeidae.jpg" alt="A school of live clupeids in the sea, above sand. Most are seen from the side, with a single dorsal fin.">
-  <figcaption>Live clupeids - a single dorsal fin, without separate spines. <small>Photo: <a href="https://commons.wikimedia.org/wiki/File:Harengula_humeralis_Martinique.jpg">Donald Davesne</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></small></figcaption>
+<figure style="--ar: 1.938">
+  <img src="media/cy7-identification/cy7-live-sardina-pilchardus.jpg" width="1682" height="868" alt="European sardines swimming together in the Ligurian Sea. Several are seen side-on, with a short dorsal fin midway along the back.">
+  <figcaption>An alosid school in the Ligurian Sea. <small>Photo by <a href="https://commons.wikimedia.org/wiki/File:Sardina_pilchardus.jpg">Alessandro Duci</a> (public domain).</small></figcaption>
 </figure>
 <figure style="--ar: 0.75">
   <img src="media/cy7-identification/cy7-live-trichiuridae.jpg" alt="A live cutlassfish upright in the water, with a long dorsal fin and a body that narrows to the tip without a tail.">
@@ -227,9 +227,8 @@ Since I am not an expert, I turned to Claude to do research and find the familie
       <td><span class="cy7-case">Back down · anal</span><b aria-label="Ruled out">✗</b> A single continuous anal fin.</td>
     </tr>
     <tr>
-      <th scope="row"><img src="media/cy7-identification/silhouettes/Clupea.svg" alt="" width="72"><span title="Clupeidae">Clupeidae</span><sup><a href="#cy7-src-clupeidae" aria-label="Sources for Clupeidae">12</a></sup></th>
-      <td><span class="cy7-case">Back up · dorsal</span><b aria-label="Ruled out">✗</b> A single continuous dorsal fin.</td>
-      <td><span class="cy7-case">Back down · anal</span><b aria-label="Ruled out">✗</b> A single continuous anal fin.</td>
+      <th scope="row"><img src="media/cy7-identification/silhouettes/Alosidae.svg" alt="" width="72"><span title="Alosidae">Alosidae</span><sup><a href="#cy7-src-alosidae" aria-label="Sources for Alosidae family traits">12</a></sup></th>
+      <td colspan="2"><span class="cy7-case">Both orientations</span><b aria-label="Probably not">;✗</b> In Alosidae the anal fin base is further behind the dorsal fin base. As far as can be seen from the fossil, they look like they overlap quite a lot. Also, Alosidae have no spines on their fins.</td>
     </tr>
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Syngnathus.svg" alt="" width="72"><span title="Syngnathidae">Syngnathidae</span><sup><a href="#cy7-src-syngnathidae" aria-label="Sources for Syngnathidae">13</a></sup></th>
@@ -266,7 +265,7 @@ Since I am not an expert, I turned to Claude to do research and find the familie
     <li id="cy7-src-bramidae"><b>Bramidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=319">FishBase</a> · <a href="https://www.fao.org/4/y0770e/y0770e05.pdf">FAO</a>.</li>
     <li id="cy7-src-polymixiidae"><b>Polymixiidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=238">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e24.pdf#page=9">FAO</a>.</li>
     <li id="cy7-src-coryphaenidae"><b>Coryphaenidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=315">FishBase</a> · <a href="https://www.fao.org/4/x2400e/x2400e50.pdf#page=8">FAO</a>.</li>
-    <li id="cy7-src-clupeidae"><b>Clupeidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=43">FishBase</a> · <a href="https://www.fao.org/4/x2401e/x2401e29.pdf">FAO</a>.</li>
+    <li id="cy7-src-alosidae"><b>Alosidae</b> · <a href="https://biogeodb.stri.si.edu/sftep/en/thefishes/taxon/5973/on">Shorefishes of the Eastern Pacific family diagnosis</a>.</li>
     <li id="cy7-src-syngnathidae"><b>Syngnathidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=258">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e42.pdf">FAO</a>.</li>
     <li id="cy7-src-lampridae"><b>Lampridae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=222">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e24.pdf">FAO</a>.</li>
     <li id="cy7-src-menidae"><b>Menidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=317">FishBase</a> · <a href="https://www.fao.org/4/y0770e/y0770e02.pdf">FAO</a>.</li>
@@ -280,29 +279,6 @@ Since I am not an expert, I turned to Claude to do research and find the familie
 ## Measurements
 
 ### The fossil
-
-#### The 2-euro coin for scale
-
-In photo 2 there is a 2-euro coin. Its diameter is 25.75 mm ([ECB](https://www.ecb.europa.eu/euro/coins/common/html/index.en.html)), and in the photo it spans about 500 pixels horizontally and 487 vertically, so the millimetres carry an uncertainty of 2-3%. With the horizontal reading, 1 mm is 19.4 pixels, and every length measured in pixels becomes millimetres like this:
-
-$$
-\ell_{\text{mm}} = \frac{\ell_{\text{px}}}{19.4}
-$$
-
-The millimetres are only there to give an idea of size. The comparison with the other fish uses ratios and needs no scale.
-
-<figure id="cy7-coin">
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="2570 1080 890 650" width="445" style="max-width: 100%; height: auto; display: block; margin-inline: auto" role="img" aria-labelledby="cy7-coin-title">
-    <title id="cy7-coin-title">The 2-euro coin on the rock, with a line from one edge of the coin to the other.</title>
-    <image href="/images/cy_collection/sample7/U7_2.jpg" width="4032" height="2268"/>
-    <defs><path id="cy7-coin-diameter" d="M2779 1410 H3276 M2779 1398 V1422 M3276 1398 V1422"/></defs>
-    <g fill="none">
-      <use href="#cy7-coin-diameter" stroke="#251e16" stroke-width="9"/>
-      <use href="#cy7-coin-diameter" stroke="white" stroke-width="4"/>
-    </g>
-  </svg>
-  <figcaption>The 2-euro coin in photo 2. The line shows the horizontal diameter I use for the scale.</figcaption>
-</figure>
 
 #### The marks
 
@@ -712,9 +688,62 @@ In the [trait table](#cy7-family-table), I compared the families using only what
 - **Sparidae** may fit with the back down, but score 1.00 in both orientations. Their proportions are unlike CY_7's.
 - **Centrolophidae**, despite having been ruled out based on visible traits, tie for third with the back up and are third with the back down.
 
+## Size
+
+### The 2-euro coin for scale
+
+The comparison with the other fish uses only ratios, so it needs no scale. To say how big CY_7 was, though, I need millimetres, and for that there is the 2-euro coin in photo 2. The coin is 25.75 mm across ([ECB](https://www.ecb.europa.eu/euro/coins/common/html/index.en.html)). In the photo it spans about 500 pixels from side to side and 487 from top to bottom, so the millimetres can be off by 2-3%. I use the first: 1 mm is 19.4 pixels.
+
+$$
+\ell_{\text{mm}} = \frac{\ell_{\text{px}}}{19.4}
+$$
+
+<figure id="cy7-coin">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="2570 1080 890 650" width="445" style="max-width: 100%; height: auto; display: block; margin-inline: auto" role="img" aria-labelledby="cy7-coin-title">
+    <title id="cy7-coin-title">The 2-euro coin on the rock, with a line from one edge of the coin to the other.</title>
+    <image href="/images/cy_collection/sample7/U7_2.jpg" width="4032" height="2268"/>
+    <defs><path id="cy7-coin-diameter" d="M2779 1410 H3276 M2779 1398 V1422 M3276 1398 V1422"/></defs>
+    <g fill="none">
+      <use href="#cy7-coin-diameter" stroke="#251e16" stroke-width="9"/>
+      <use href="#cy7-coin-diameter" stroke="white" stroke-width="4"/>
+    </g>
+  </svg>
+  <figcaption>The 2-euro coin in photo 2. The line shows the diameter I use for the scale.</figcaption>
+</figure>
+
+### The whole fish
+
+<span id="cy7-size"></span>What is left of CY_7 measures about 7.6 cm, from the first vertebra I marked to the tip of the tail. The head and the front of the body are missing, so I estimated them from the known fish. On each X-ray I marked the tip of the snout (the computer made a first guess, which I checked) and measured the standard length, from the snout to T. Then every length I measured on both CY_7 and that fish (the last 15 vertebrae, the height and length of the stalk, the base of the fin, the longest ray and the height of the tail fin) gives the standard length CY_7 would have with that fish's proportions. I took the average of these for each fish.
+
+With the proportions of a carangid, CY_7 comes out at about 10 cm without the tail fin, or about 12.5 cm with it. Most other families give about the same, 8 to 10.5 cm. Only Gempylidae give a bigger fish, about 14 cm. So whatever its family, CY_7 was a fish of about 10 cm.
+
+<details class="cy7-notes">
+  <summary>Length of CY_7 by family</summary>
+  <table class="cy7-measurements">
+    <thead><tr><th scope="col">Family</th><th scope="col">Fish</th><th scope="col">Without tail fin (cm)</th><th scope="col">With tail fin (cm)</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Zeidae</th><td>7</td><td>8.3 (6.9–12.4)</td><td>10.8 (9.4–14.9)</td></tr>
+      <tr><th scope="row">Sparidae</th><td>26</td><td>8.7 (7.7–11.7)</td><td>11.2 (10.2–14.2)</td></tr>
+      <tr><th scope="row">Centrolophidae</th><td>16</td><td>9.0 (8.0–11.1)</td><td>11.5 (10.5–13.6)</td></tr>
+      <tr><th scope="row">Nomeidae</th><td>11</td><td>9.6 (8.6–11.8)</td><td>12.1 (11.1–14.3)</td></tr>
+      <tr><th scope="row">Pomatomidae</th><td>5</td><td>9.8 (9.3–11.1)</td><td>12.3 (11.8–13.6)</td></tr>
+      <tr><th scope="row">Carangidae</th><td>18</td><td>9.9 (7.3–16.3)</td><td>12.4 (9.8–18.8)</td></tr>
+      <tr><th scope="row">Polymixiidae</th><td>5</td><td>9.9 (9.4–10.7)</td><td>12.4 (11.9–13.2)</td></tr>
+      <tr><th scope="row">Bramidae</th><td>4</td><td>10.0 (9.1–11.9)</td><td>12.5 (11.6–14.4)</td></tr>
+      <tr><th scope="row">Stromateidae</th><td>11</td><td>10.6 (7.2–14.2)</td><td>13.1 (9.7–16.7)</td></tr>
+      <tr><th scope="row">Gempylidae</th><td>10</td><td>14.4 (12.3–29.1)</td><td>16.9 (14.8–31.6)</td></tr>
+    </tbody>
+  </table>
+  <p>The middle value of all the known fish of each family, with the smallest and largest in brackets, with the back up. With the back down, no family changes by more than 1.5 cm. One <i>Carangoides armatus</i> was left out, because its head and tail are on two separate X-ray films.</p>
+</details>
+
+That is small. Many of the families in the ranking grow much larger ([FAO](https://www.fao.org/4/y4162e/y4162e05.pdf), [FAO](https://www.fao.org/4/y4162e/y4162e55.pdf), [FAO](https://www.fao.org/4/t0539e/t0539e05.pdf)), though some also have species of about 15 cm, such as the round scad ([FAO](https://www.fao.org/4/y4162e/y4162e07.pdf), p. 1446) and the black snake mackerel ([FAO](https://www.fao.org/4/t0539e/t0539e06.pdf), p. 32).
+
+Young fish die far more often than adults: in the early stages of life, the death rate of marine fish falls steeply as they grow ([Houde 2008](https://doi.org/10.2960/J.v41.m634), fig. 5). A small fossil may simply be a young fish.
+
 ## The setting
 
-CY_7 comes from the Pakhna Formation at Alassa, laid down in the Middle Miocene in "open-marine to hemi-pelagic" conditions ([Wallaard et al. 2023](https://www.palaeo-electronica.org/content/2023/3953-miocene-decapods-cyprus-anomura#:~:text=indicative%20of%20deposition%20in%20an%20open%2Dmarine%20to%20hemi%2Dpelagic%20environment)). The rock holds animals of the open water: drifting sea snails ([Janssen & Little 2010](https://doi.org/10.1111/j.1475-4983.2010.00993.x)), a paper nautilus ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf)) and small deep-water fish, mostly lanternfish and codlets, known from their otoliths ([Agathaggelou et al. 2018](https://ipc5.sciencesconf.org/data/IPC5_Abstract_Book.pdf#page=1028)). Fish from shallow water ended up there too. Skeletons of pipefish and sardines have been found at Alassa, along with cutlassfish ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf)). Pipefish are "usually limited to shallow water" ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=258)) and sardines belong to a family of "chiefly marine coastal and schooling fishes" ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=43)). So the mud collected fish from many depths, not only those living near the seabed.
+CY_7 comes from the Pakhna Formation at [Alassa](../localities/alassa), laid down in the Middle Miocene in "open-marine to hemi-pelagic" conditions ([Wallaard et al. 2023](https://www.palaeo-electronica.org/content/2023/3953-miocene-decapods-cyprus-anomura#:~:text=indicative%20of%20deposition%20in%20an%20open%2Dmarine%20to%20hemi%2Dpelagic%20environment)). The rock holds animals of the open water: drifting sea snails ([Janssen & Little 2010](https://doi.org/10.1111/j.1475-4983.2010.00993.x)), a paper nautilus ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf)) and small deep-water fish, mostly lanternfish and codlets, known from their otoliths ([Agathaggelou et al. 2018](https://ipc5.sciencesconf.org/data/IPC5_Abstract_Book.pdf#page=1028)). Fish from shallow water ended up there too. Skeletons of pipefish and sardines have been found at Alassa, along with cutlassfish ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf)). Pipefish are "usually limited to shallow water" ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=258)) and European sardines form schools in coastal waters ([FAO](https://www.fao.org/4/ac482e/AC482E11.pdf#page=6)). So the mud collected fish from many depths, not only those living near the seabed.
 
 I could not find any mention of a carangid found at Alassa so far, but that does not rule them out. Carangidae are "fast swimming predators of the waters above the reef and in the open sea" ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=314)), and one that died above the slope would sink into the same mud. They have also been reported from the Miocene of the Mediterranean.[^pbdb]
 

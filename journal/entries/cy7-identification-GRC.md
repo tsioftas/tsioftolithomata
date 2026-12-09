@@ -102,11 +102,11 @@ slug: cy7-identification-grc
 
 **α. Τί φαίνεται ἐν ταῖς φωτογραφίαις.** Ἡ οὐρὰ εἰς δύο λοβοὺς ἐπὶ πολὺ διῄρηται. Τῶν δὲ πτερυγίων τῶν μέχρι τῆς οὐρᾶς ἐξικνουμένων τὸ μὲν ὑπὲρ τὴν ῥάχιν ἐστί, τὸ δ᾽ ὑπ᾽ αὐτήν. Τοῦ μὲν ἑτέρου μέρος ἐλλείπει, ὅσον δὲ σῴζεται τῷ ἀντικειμένῳ κατὰ τὸ σχῆμα ἔοικεν. Ἐν δὲ τῷ ἀκεραίῳ ὡς 22 ἀκτῖνας ἀριθμῶ· αὗται σχίζονται καὶ ἴσως ἐκ μικρῶν τμημάτων σύγκεινται. Πρὸ δὲ τούτου τοῦ πτερυγίου χωρὶς φαίνονται τρεῖς ἢ τέτταρες ἄκανθαι ἢ ἀκτῖνες.
 
-**β. Τίνες ἰχθύες ἐν τῇ Ἀλάσσῃ εὕρηνται.** Ἐξ ὧν πρῶτον ἀνέγνων, πλεῖστοι μὲν ἐν τῇ Ἀλάσσῃ εὕρηνται Συγγναθίδαι, σπανιώτεροι δὲ Κλουπεΐδαι καὶ Τριχιουρίδαι ([Martill & Barker ͵βϛʹ](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf), σ. 1036).
+**β. Τίνες ἰχθύες ἐν τῇ Ἀλάσσῃ εὕρηνται.** Ἐξ ὧν πρῶτον ἀνέγνων, πλεῖστοι μὲν ἐν τῇ Ἀλάσσῃ εὕρηνται Συγγναθίδαι, σπανιώτεραι δὲ σαρδῖναι (Ἀλοσίδαι), σπανιώτεροι δὲ καὶ Τριχιουρίδαι ([Martill & Barker ͵βϛʹ](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf), σ. 1036).
 
 Οὗτοι δὲ οὐ πάνυ συμφωνοῦσι τοῖς ἐν τῷ ἀπολιθώματι ὁρωμένοις:
 - Οἱ Συγγναθίδαι λεπίδας σκληρὰς καὶ σχῆμα πρόμηκες ἔχουσιν<sup><a href="#cy7-src-syngnathidae" aria-label="Πηγαὶ περὶ Συγγναθιδῶν">13</a></sup>.
-- Οἱ Κλουπεΐδαι οὐκ ἔχουσι χωριστὸν νωτιαῖον ἢ ἑδρικὸν πτερύγιον<sup><a href="#cy7-src-clupeidae" aria-label="Πηγαὶ περὶ Κλουπεϊδῶν">12</a></sup>.
+- Οἱ Ἀλοσίδαι συνήθως ἓν νωτιαῖον πτερύγιον περὶ το μέσον τοῦ σώματος, βραχεῖαν βάσιν ἑδρικοῦ πτερυγίου ἀρχομένην πολὺ ὄπισθεν τοῦ νωτιαίου, οὐρὰν διχαλωτήν, καὶ οὐδεμίαν ἀληθῆ ἄκανθαν πτερυγίου ἔχουσιν<sup><a href="#cy7-src-alosidae" aria-label="Πηγαὶ περὶ τῶν Ἀλοσιδῶν">12</a></sup>.
 - Οἱ Τριχιουρίδαι οὐρὰν ἢ λίαν μικρὰν ἢ οὐδεμίαν ἔχουσιν<sup><a href="#cy7-src-trichiuridae" aria-label="Πηγαὶ περὶ Τριχιουριδῶν">16</a></sup>.
 
 <div class="cy7-family-photos">
@@ -118,9 +118,9 @@ slug: cy7-identification-grc
   <img src="media/cy7-identification/cy7-live-syngnathidae.jpg" alt="Συγγναθίδης ζῶν ἐν τῷ βυθῷ τῆς θαλάσσης, μακρὸς καὶ λεπτὸς ὥσπερ κλάδος, ἐπὶ ψηφίδων.">
   <figcaption>Συγγναθίδης ζῶν - σῶμα πρόμηκες. <small>Φωτογραφία: <a href="https://commons.wikimedia.org/wiki/File:Aguja_mula_(Syngnathus_typhle),_Xwejni_Bay,_Gozo,_Malta,_2021-08-23,_DD_42.jpg">Diego Delso</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></small></figcaption>
 </figure>
-<figure style="--ar: 1.333">
-  <img src="media/cy7-identification/cy7-live-clupeidae.jpg" alt="Ἀγέλη Κλουπεϊδῶν ζώντων ἐν τῇ θαλάσσῃ, ὑπὲρ ψάμμου. Οἱ πλεῖστοι ἐκ πλαγίου ὁρῶνται, ἓν μόνον νωτιαῖον πτερύγιον ἔχοντες.">
-  <figcaption>Κλουπεΐδαι ζῶντες - ἓν μόνον νωτιαῖον πτερύγιον, ἄνευ χωριστῶν ἀκανθῶν. <small>Φωτογραφία: <a href="https://commons.wikimedia.org/wiki/File:Harengula_humeralis_Martinique.jpg">Donald Davesne</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></small></figcaption>
+<figure style="--ar: 1.938">
+  <img src="media/cy7-identification/cy7-live-sardina-pilchardus.jpg" width="1682" height="868" alt="Ἀγέλη Ἀλοσιδῶν ἐν τῷ Λιγυστικῷ πελάγει. Πλείους ἐκ πλαγίου φαίνονται, βραχὺ πτερύγιον κατὰ μέσην τὴν ῥάχιν ἔχουσαι.">
+  <figcaption title="Alosidae">Ἀγέλη Ἀλοσιδῶν ἐν τῷ Λιγυστικῷ πελάγει. <small>Φωτογραφία <a href="https://commons.wikimedia.org/wiki/File:Sardina_pilchardus.jpg">Alessandro Duci</a> (κοινὸν κτῆμα).</small></figcaption>
 </figure>
 <figure style="--ar: 0.75">
   <img src="media/cy7-identification/cy7-live-trichiuridae.jpg" alt="Τριχιουρίδης ζῶν ὄρθιος ἐν τῷ ὕδατι, μακρὸν νωτιαῖον πτερύγιον ἔχων καὶ σῶμα μέχρι τοῦ ἄκρου στενούμενον ἄνευ οὐρᾶς.">
@@ -227,9 +227,8 @@ slug: cy7-identification-grc
       <td><span class="cy7-case">Νῶτα κάτω · ἑδρικόν</span><b aria-label="Ἀποκλείεται">✗</b> Ἓν μόνον ἑδρικὸν πτερύγιον συνεχές.</td>
     </tr>
     <tr>
-      <th scope="row"><img src="media/cy7-identification/silhouettes/Clupea.svg" alt="" width="72"><span title="Κλουπεΐδαι">Κλουπεΐδαι</span><sup><a href="#cy7-src-clupeidae" aria-label="Πηγαὶ περὶ Κλουπεϊδῶν">12</a></sup></th>
-      <td><span class="cy7-case">Νῶτα ἄνω · νωτιαῖον</span><b aria-label="Ἀποκλείεται">✗</b> Ἓν μόνον νωτιαῖον πτερύγιον συνεχές.</td>
-      <td><span class="cy7-case">Νῶτα κάτω · ἑδρικόν</span><b aria-label="Ἀποκλείεται">✗</b> Ἓν μόνον ἑδρικὸν πτερύγιον συνεχές.</td>
+      <th scope="row"><img src="media/cy7-identification/silhouettes/Alosidae.svg" alt="" width="72"><span title="Alosidae">Ἀλοσίδαι</span><sup><a href="#cy7-src-alosidae" aria-label="Sources for Alosidae family traits">12</a></sup></th>
+      <td colspan="2"><span class="cy7-case">Καθ᾽ ἑκατέραν θέσιν</span><b aria-label="Μᾶλλον οὔ">;✗</b> Ἐν τοῖς Ἀλοσίδεσι ἡ τοῦ ἑδρικοῦ πτερυγίου βάσις πόρρω ὀπισθώτερον τῆς τοῦ ραχιαίου κεῖται. Ἐν τῷ ἀπολιθώματι (ὡς δυνατόν καθορᾶσθαι) αἱ τῶν πτερυγίων βάσεις μᾶλλον ἀλληλοκαλύπτονται. Ἀλλά και ἄκανθας τοῖς πτερυγίοις οἱ Ἀλοσίδαι οὐκ ἔχουσιν.</td>
     </tr>
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Syngnathus.svg" alt="" width="72"><span title="Συγγναθίδαι">Συγγναθίδαι</span><sup><a href="#cy7-src-syngnathidae" aria-label="Πηγαὶ περὶ Συγγναθιδῶν">13</a></sup></th>
@@ -266,7 +265,7 @@ slug: cy7-identification-grc
     <li id="cy7-src-bramidae"><b>Βραμίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=319">FishBase</a> · <a href="https://www.fao.org/4/y0770e/y0770e05.pdf">FAO</a>.</li>
     <li id="cy7-src-polymixiidae"><b>Πολυμιξίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=238">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e24.pdf#page=9">FAO</a>.</li>
     <li id="cy7-src-coryphaenidae"><b>Κορυφαινίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=315">FishBase</a> · <a href="https://www.fao.org/4/x2400e/x2400e50.pdf#page=8">FAO</a>.</li>
-    <li id="cy7-src-clupeidae"><b>Κλουπεΐδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=43">FishBase</a> · <a href="https://www.fao.org/4/x2401e/x2401e29.pdf">FAO</a>.</li>
+    <li id="cy7-src-alosidae"><b>Ἀλοσίδαι</b> · <a href="https://biogeodb.stri.si.edu/sftep/en/thefishes/taxon/5973/on">Shorefishes of the Eastern Pacific, family diagnosis</a>.</li>
     <li id="cy7-src-syngnathidae"><b>Συγγναθίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=258">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e42.pdf">FAO</a>.</li>
     <li id="cy7-src-lampridae"><b>Λαμπρίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=222">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e24.pdf">FAO</a>.</li>
     <li id="cy7-src-menidae"><b>Μηνίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=317">FishBase</a> · <a href="https://www.fao.org/4/y0770e/y0770e02.pdf">FAO</a>.</li>
@@ -280,29 +279,6 @@ slug: cy7-identification-grc
 ## Μετρήσεις
 
 ### Τὸ ἀπολίθωμα
-
-#### Τὸ δίευρον ὡς μέτρον
-
-Ἐν τῇ δευτέρᾳ φωτογραφίᾳ δίευρον νόμισμα φαίνεται. Ἡ διάμετρος αὐτοῦ 25.75 χιλιοστὰ τοῦ μέτρου ἐστίν ([ΕΚΤ](https://www.ecb.europa.eu/euro/coins/common/html/index.en.html)). Ἐν δὲ τῇ εἰκόνι ὁριζοντίως μὲν ὡς 500 εἰκονοστοιχεῖα ἀριθμῶ κατὰ διάμετρον, καθέτως δὲ 487. Διὰ ταύτην τὴν διαφορὰν τὰ ἐν χιλιοστοῖς μήκη σφάλμα ὡς 2–3% ἔχει. Κατὰ τὴν ὁριζοντίαν διάμετρον 19.4 εἰκονοστοιχεῖα ἑνὶ χιλιοστῷ ἴσα ἐστίν. Οὕτως οὖν τὸ ἐν εἰκονοστοιχείοις μῆκος εἰς χιλιοστὰ μεταβάλλω.
-
-$$
-\ell_{\text{mm}} = \frac{\ell_{\text{px}}}{19.4}
-$$
-
-Τὰ μήκη ἐν χιλιοστοῖς γράφω ἵνα τις γνῷ πηλίκος ἦν ὁ ἰχθύς. Πρὸς δὲ τοὺς ἄλλους ἰχθῦς τοῖς τῶν μηκῶν λόγοις χρῶμαι· οὐδὲν οὖν δεῖ ἐνταῦθα τοῦ νομίσματος.
-
-<figure id="cy7-coin">
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="2570 1080 890 650" width="445" style="max-width: 100%; height: auto; display: block; margin-inline: auto" role="img" aria-labelledby="cy7-coin-title">
-    <title id="cy7-coin-title">Τὸ νόμισμα ἐπὶ τοῦ λίθου, μετὰ γραμμῆς ἀπὸ τοῦ ἑτέρου ἄκρου τοῦ νομίσματος μέχρι τοῦ ἑτέρου.</title>
-    <image href="/images/cy_collection/sample7/U7_2.jpg" width="4032" height="2268"/>
-    <defs><path id="cy7-coin-diameter" d="M2779 1410 H3276 M2779 1398 V1422 M3276 1398 V1422"/></defs>
-    <g fill="none">
-      <use href="#cy7-coin-diameter" stroke="#251e16" stroke-width="9"/>
-      <use href="#cy7-coin-diameter" stroke="white" stroke-width="4"/>
-    </g>
-  </svg>
-  <figcaption>Τὸ νόμισμα ἐν τῇ δευτέρᾳ φωτογραφίᾳ. Ἡ γραμμὴ δηλοῖ τὴν ὁριζοντίαν διάμετρον ᾗ πρὸς τὴν κλίμακα χρῶμαι.</figcaption>
-</figure>
 
 #### Τὰ σημεῖα
 
@@ -712,9 +688,62 @@ $$
 - Οἱ **Σπαρίδαι** ἴσως ἁρμόζουσι τῶν νώτων κάτω ὄντων, βαθμὸν δὲ 1.00 καθ᾽ ἑκατέραν θέσιν λαμβάνουσιν. Αἱ ἀναλογίαι αὐτῶν ἀνόμοιαι ταῖς τοῦ CY_7.
 - Τοὺς **Κεντρολοφίδας** ἐκ μὲν τῶν φανερῶν γνωρισμάτων ἀπέκρινα. Ἐκ δὲ τῶν μετρήσεων τρίτοι μέν εἰσιν ἐξ ἴσου τοῖς Γεμπυλίδαις εἰ τὰ νῶτα ἄνω ἐστίν, τρίτοι δὲ μόνοι εἰ κάτω.
 
+## Τὸ μέγεθος
+
+### Τὸ δίευρον ὡς μέτρον
+
+Πρὸς μὲν τὴν τῶν ἄλλων ἰχθύων σύγκρισιν τοῖς τῶν μηκῶν λόγοις μόνοις χρῶμαι, ὥστε οὐδὲν δεῖ μέτρου. Ἵνα δὲ εἴπω πηλίκος ἦν ὁ ἰχθύς, χιλιοστῶν δεῖ, καὶ διὰ τοῦτο ἐν τῇ δευτέρᾳ φωτογραφίᾳ δίευρον νόμισμα κεῖται. Ἡ διάμετρος αὐτοῦ 25.75 χιλιοστὰ τοῦ μέτρου ἐστίν ([ΕΚΤ](https://www.ecb.europa.eu/euro/coins/common/html/index.en.html)). Ἐν δὲ τῇ εἰκόνι ὁριζοντίως μὲν ὡς 500 εἰκονοστοιχεῖα ἀριθμῶ κατὰ διάμετρον, καθέτως δὲ 487, ὥστε τὰ ἐν χιλιοστοῖς μήκη σφάλμα ὡς 2–3% ἔχει. Τῇ ὁριζοντίᾳ διαμέτρῳ χρῶμαι· 19.4 εἰκονοστοιχεῖα ἑνὶ χιλιοστῷ ἴσα ἐστίν.
+
+$$
+\ell_{\text{mm}} = \frac{\ell_{\text{px}}}{19.4}
+$$
+
+<figure id="cy7-coin">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="2570 1080 890 650" width="445" style="max-width: 100%; height: auto; display: block; margin-inline: auto" role="img" aria-labelledby="cy7-coin-title">
+    <title id="cy7-coin-title">Τὸ νόμισμα ἐπὶ τοῦ λίθου, μετὰ γραμμῆς ἀπὸ τοῦ ἑτέρου ἄκρου τοῦ νομίσματος μέχρι τοῦ ἑτέρου.</title>
+    <image href="/images/cy_collection/sample7/U7_2.jpg" width="4032" height="2268"/>
+    <defs><path id="cy7-coin-diameter" d="M2779 1410 H3276 M2779 1398 V1422 M3276 1398 V1422"/></defs>
+    <g fill="none">
+      <use href="#cy7-coin-diameter" stroke="#251e16" stroke-width="9"/>
+      <use href="#cy7-coin-diameter" stroke="white" stroke-width="4"/>
+    </g>
+  </svg>
+  <figcaption>Τὸ νόμισμα ἐν τῇ δευτέρᾳ φωτογραφίᾳ. Ἡ γραμμὴ δηλοῖ τὴν διάμετρον ᾗ πρὸς τὴν κλίμακα χρῶμαι.</figcaption>
+</figure>
+
+### Ὅλος ὁ ἰχθύς
+
+<span id="cy7-size"></span>Τὸ σῳζόμενον τοῦ CY_7 μέρος ὡς 7.6 ἑκατοστὰ τοῦ μέτρου μῆκος ἔχει, ἀπὸ τοῦ πρώτου σπονδύλου ὃν ἐσήμανα μέχρι τοῦ ἄκρου τῆς οὐρᾶς. Ἐπεὶ δὲ ἡ κεφαλὴ καὶ τὸ πρόσθιον τοῦ σώματος ἀπόλωλεν, ἐκ τῶν γνωστῶν ἰχθύων ταῦτα εἴκασα. Ἐν ἑκάστῃ γὰρ ἀκτινογραφίᾳ τὸ ἄκρον τοῦ ῥύγχους ἐσήμανα (ὁ μὲν ὑπολογιστὴς πρῶτος εἴκασεν, ἐγὼ δὲ ἐξήτασα) καὶ τὸ ἀπὸ τοῦ ῥύγχους μέχρι τοῦ Τ μῆκος ἐμέτρησα. Ἔπειτα δὲ ἕκαστον μῆκος ὃ ἔν τε τῷ CY_7 καὶ ἐν ἐκείνῳ τῷ ἰχθύϊ ἐμέτρησα (τοὺς ἐσχάτους 15 σπονδύλους, τὸ ὕψος καὶ τὸ μῆκος τοῦ μίσχου, τὴν βάσιν τοῦ πτερυγίου, τὴν μακροτάτην ἀκτῖνα, τὸ ὕψος τοῦ οὐραίου πτερυγίου) δηλοῖ πηλίκον ἂν ἦν τὸ CY_7 τὰς ἐκείνου ἀναλογίας ἔχον. Τούτων δὲ καθ᾽ ἕκαστον ἰχθὺν τὸν μέσον ὅρον ἔλαβον.
+
+Τὰς μὲν τῶν Καραγγιδῶν ἀναλογίας ἔχον, ὡς 10 ἑκατοστὰ τὸ CY_7 ἔχει ἄνευ τοῦ οὐραίου πτερυγίου, σὺν αὐτῷ δὲ ὡς 12.5. Αἱ πλεῖσται τῶν ἄλλων οἰκογενειῶν σχεδὸν τὰ αὐτὰ διδόασιν, ἀπὸ 8 μέχρι 10.5 ἑκατοστῶν. Μόνοι δὲ οἱ Γεμπυλίδαι μείζονα ἰχθὺν ποιοῦσιν, ὡς 14 ἑκατοστῶν. Ὁποίας οὖν ἂν οἰκογενείας ᾖ, ὡς 10 ἑκατοστῶν ἦν ὁ ἰχθύς.
+
+<details class="cy7-notes">
+  <summary>Τὸ μῆκος τοῦ CY_7 καθ᾽ ἑκάστην οἰκογένειαν</summary>
+  <table class="cy7-measurements">
+    <thead><tr><th scope="col">Οἰκογένεια</th><th scope="col">Ἰχθύες</th><th scope="col">Ἄνευ τοῦ οὐραίου πτερυγίου (ἑκατοστά)</th><th scope="col">Σὺν τῷ οὐραίῳ πτερυγίῳ (ἑκατοστά)</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Ζεΐδαι</th><td>7</td><td>8.3 (6.9–12.4)</td><td>10.8 (9.4–14.9)</td></tr>
+      <tr><th scope="row">Σπαρίδαι</th><td>26</td><td>8.7 (7.7–11.7)</td><td>11.2 (10.2–14.2)</td></tr>
+      <tr><th scope="row">Κεντρολοφίδαι</th><td>16</td><td>9.0 (8.0–11.1)</td><td>11.5 (10.5–13.6)</td></tr>
+      <tr><th scope="row">Νομεΐδαι</th><td>11</td><td>9.6 (8.6–11.8)</td><td>12.1 (11.1–14.3)</td></tr>
+      <tr><th scope="row">Πωματομίδαι</th><td>5</td><td>9.8 (9.3–11.1)</td><td>12.3 (11.8–13.6)</td></tr>
+      <tr><th scope="row">Καραγγίδαι</th><td>18</td><td>9.9 (7.3–16.3)</td><td>12.4 (9.8–18.8)</td></tr>
+      <tr><th scope="row">Πολυμιξίδαι</th><td>5</td><td>9.9 (9.4–10.7)</td><td>12.4 (11.9–13.2)</td></tr>
+      <tr><th scope="row">Βραμίδαι</th><td>4</td><td>10.0 (9.1–11.9)</td><td>12.5 (11.6–14.4)</td></tr>
+      <tr><th scope="row">Στρωματεΐδαι</th><td>11</td><td>10.6 (7.2–14.2)</td><td>13.1 (9.7–16.7)</td></tr>
+      <tr><th scope="row">Γεμπυλίδαι</th><td>10</td><td>14.4 (12.3–29.1)</td><td>16.9 (14.8–31.6)</td></tr>
+    </tbody>
+  </table>
+  <p>Ἡ διάμεσος τιμὴ πάντων τῶν γνωστῶν ἰχθύων ἑκάστης οἰκογενείας, ἐν δὲ παρενθέσει ἡ ἐλαχίστη καὶ ἡ μεγίστη, τῶν νώτων ἄνω ὄντων. Τῶν δὲ νώτων κάτω ὄντων οὐδεμία οἰκογένεια πλέον ἢ 1.5 ἑκατοστὸν μεταβάλλει. Παρέλιπον δὲ ἕνα <i>Καραγγοειδῆ τὸν ὡπλισμένον</i>, ἐπεὶ ἡ κεφαλὴ καὶ ἡ οὐρὰ αὐτοῦ ἐν δυσὶ χωρὶς ἀκτινογραφίαις κεῖνται.</p>
+</details>
+
+Μικρὸς οὖν ὁ ἰχθύς. Πολλαὶ γὰρ τῶν ἐν τῇ τάξει οἰκογενειῶν πολλῷ μείζους γίγνονται ([FAO](https://www.fao.org/4/y4162e/y4162e05.pdf), [FAO](https://www.fao.org/4/y4162e/y4162e55.pdf), [FAO](https://www.fao.org/4/t0539e/t0539e05.pdf)), ἔνιαι δὲ καὶ εἴδη ἔχουσιν ὡς 15 ἑκατοστῶν, οἷον ὁ ἐκ τῶν Καραγγιδῶν *Δεκάπτερος ὁ στικτός* ([FAO](https://www.fao.org/4/y4162e/y4162e07.pdf), σ. 1446) καὶ ὁ ἐκ τῶν Γεμπυλιδῶν *Νεάλωτος ὁ τρίπους* ([FAO](https://www.fao.org/4/t0539e/t0539e06.pdf), σ. 32).
+
+Οἱ νέοι ἰχθύες πολλῷ πλεονάκις τῶν τελείων ἀποθνῄσκουσιν· ἐν γὰρ τοῖς πρώτοις τοῦ βίου χρόνοις ὁ τῶν θαλασσίων ἰχθύων ἀποθνῃσκόντων ἀριθμὸς ἀποτόμως ἐλαττοῦται αὐξανομένων αὐτῶν ([Houde ͵βηʹ](https://doi.org/10.2960/J.v41.m634), εἰκ. 5). Μικρὸν οὖν ἀπολίθωμα ἴσως νέου τινὸς ἰχθύος ἐστίν.
+
 ## Ἡ κατὰ τὸ Μειόκαινον θάλασσα
 
-Τὸ CY_7 ἐν τοῖς κατὰ τὴν Ἀλάσσαν τοῦ Σχηματισμοῦ Πάχνας στρώμασιν εὑρέθη. Κατὰ δὲ τὸ Μέσον Μειόκαινον ἀπετέθη τὰ στρώματα. Οἱ δὲ περὶ τοῦ τόπου γράφοντες τὰς τῆς ἀποθέσεως συνθήκας ὁρίζουσιν «ἀπὸ πελαγικῶν μέχρις ἡμιπελαγικῶν» ([Wallaard καὶ ἄλλοι ͵βκγʹ](https://www.palaeo-electronica.org/content/2023/3953-miocene-decapods-cyprus-anomura#:~:text=indicative%20of%20deposition%20in%20an%20open%2Dmarine%20to%20hemi%2Dpelagic%20environment)). Ἐν τούτοις τοῖς λίθοις λείψανα πελαγίων ζῴων εὕρηται, κοχλιῶν μὲν ὑπὸ τοῦ ῥεύματος φερομένων ([Janssen & Little ͵βιʹ](https://doi.org/10.1111/j.1475-4983.2010.00993.x)), ἀργοναύτου δὲ ἑνός ([Martill & Barker ͵βϛʹ](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf)). Ἐκ δὲ τῶν ὠτολίθων γιγνώσκομεν καὶ μικροὺς ἰχθῦς τοὺς ἐν βάθει ζῶντας, μάλιστα Μυκτοφίδας καὶ Βρεγμακεροτίδας ([Agathaggelou καὶ ἄλλοι ͵βιηʹ](https://ipc5.sciencesconf.org/data/IPC5_Abstract_Book.pdf#page=1028)). Κατηνέχθησαν δὲ εἰς τὸν αὐτὸν τόπον καὶ ἰχθύες ἐκ τῶν βραχέων. Ἐν γὰρ τῇ Ἀλάσσῃ σκελετοὶ Συγγναθιδῶν τε καὶ Κλουπεϊδῶν εὕρηνται, πρὸς δὲ τούτοις καὶ Τριχιουριδῶν ([Martill & Barker ͵βϛʹ](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf)). Οἱ μὲν Συγγναθίδαι «ὡς ἐπὶ τὸ πολὺ ἐν τοῖς βραχέσι μόνοις ζῶσιν» ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=258))· οἱ δὲ Κλουπεΐδαι τῶν ἰχθύων εἰσὶν οἳ «ὡς ἐπὶ τὸ πολὺ ἐν θαλάττῃ παρὰ τὰς ἀκτὰς ἀγεληδὸν νέουσιν» ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=43)). Ἐν τῇ τοῦ πυθμένος ἰλύϊ οὖν ἐτάφησαν ἰχθύες ἄλλοι ἐξ ἄλλου βάθους, καὶ οἱ πόρρω τοῦ πυθμένος ζῶντες καὶ οἱ πρὸς αὐτῷ.
+Τὸ CY_7 ἐν τοῖς κατὰ τὴν [Ἀλάσσαν](../localities/alassa) τοῦ Σχηματισμοῦ Πάχνας στρώμασιν εὑρέθη. Κατὰ δὲ τὸ Μέσον Μειόκαινον ἀπετέθη τὰ στρώματα. Οἱ δὲ περὶ τοῦ τόπου γράφοντες τὰς τῆς ἀποθέσεως συνθήκας ὁρίζουσιν «ἀπὸ πελαγικῶν μέχρις ἡμιπελαγικῶν» ([Wallaard καὶ ἄλλοι ͵βκγʹ](https://www.palaeo-electronica.org/content/2023/3953-miocene-decapods-cyprus-anomura#:~:text=indicative%20of%20deposition%20in%20an%20open%2Dmarine%20to%20hemi%2Dpelagic%20environment)). Ἐν τούτοις τοῖς λίθοις λείψανα πελαγίων ζῴων εὕρηται, κοχλιῶν μὲν πλαγκτονικῶν ([Janssen & Little ͵βιʹ](https://doi.org/10.1111/j.1475-4983.2010.00993.x)), ἀργοναύτου δὲ ἑνός ([Martill & Barker ͵βϛʹ](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf)). Ἐκ δὲ τῶν ὠτολίθων γιγνώσκομεν καὶ μικροὺς ἰχθῦς τοὺς ἐν βάθει ζῶντας, μάλιστα Μυκτοφίδας καὶ Βρεγμακεροτίδας ([Agathaggelou καὶ ἄλλοι ͵βιηʹ](https://ipc5.sciencesconf.org/data/IPC5_Abstract_Book.pdf#page=1028)). Κατηνέχθησαν δὲ εἰς τὸν αὐτὸν τόπον καὶ ἰχθύες ἐξ ἀβαθοτέρων ὑδάτων. Ἐν γὰρ τῇ Ἀλάσσῃ σκελετοὶ Συγγναθιδῶν τε καὶ σαρδινῶν εὕρηνται, πρὸς δὲ τούτοις καὶ Τριχιουριδῶν ([Martill & Barker ͵βϛʹ](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf)). Οἱ μὲν Συγγναθίδαι «ὡς ἐπὶ τὸ πολὺ ἐν τοῖς βραχέσι μόνοις ζῶσιν» ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=258))· αἱ δὲ Εὐρωπαϊκαὶ σαρδῖναι παρὰ τὰς ἀκτὰς ἀγεληδὸν νέουσιν ([FAO](https://www.fao.org/4/ac482e/AC482E11.pdf#page=6)). Ἐν τῇ τοῦ πυθμένος ἰλύϊ οὖν ἐτάφησαν ἰχθύες ἄλλοι ἐξ ἄλλου βάθους, καὶ οἱ πόρρω τοῦ πυθμένος ζῶντες καὶ οἱ πρὸς αὐτῷ.
 
 Μέχρι νῦν οὐδαμοῦ ἀνέγνων ὅτι Καραγγίδης ἐν τῇ Ἀλάσσῃ εὑρέθη. Οὐδὲν μέντοι κωλύει κἀκεῖ γενέσθαι τοιούτους ἰχθῦς. Οἱ γὰρ Καραγγίδαι «ταχέως νέοντες θηρεύουσιν ὑπὲρ τῶν ὑφάλων πετρῶν καὶ ἐν τῷ πελάγει» ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=314)). Εἰ οὖν τις αὐτῶν ὑπὲρ τοῦ κατωφεροῦς βυθοῦ ἀποθάνοι, εἰς τὴν αὐτὴν ἂν καταδύοιτο ἰλύν. Εὕρηνται δὲ Καραγγίδαι καὶ ἐν τοῖς τοῦ Μειοκαίνου στρώμασι τῆς Μεσογείου.[^pbdb]
 
