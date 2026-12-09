@@ -65,7 +65,7 @@ In November 2026 I started auditing the identifications in the collection, with 
 
 [^myfossil]: [myFOSSIL](https://web.archive.org/web/2025/https://myfossil.org/) was an online community for amateur and professional palaeontologists, run by the [Florida Museum of Natural History](https://www.floridamuseum.ufl.edu/fossilproject/blog/the-fossil-project-personal-reflections-recognition-and-thanks/). It started in 2014 with funding from the US [National Science Foundation (NSF)](https://archive.news.ufl.edu/articles/2014/02/uf-receives-197-million-nsf-grant-to-develop-paleontology-network.html). The funding ended in September 2019, and the museum planned to keep the site running until 2022. Today it no longer exists. A pity.
 
-## Where is the back?
+## Which way up?
 
 In a fossil fish without a head like this one, it is easy to mix up the back with the belly.
 
@@ -106,7 +106,7 @@ I started by setting what the fossil shows next to the fish already found at the
 
 These do not match what we see in the fossil very well:
 - Syngnathidae have hard scales and an elongated shape<sup><a href="#cy7-src-syngnathidae" aria-label="Sources for Syngnathidae">13</a></sup>.
-- Clupeidae do not have a separate dorsal or anal fin<sup><a href="#cy7-src-clupeidae" aria-label="Sources for Clupeidae">12</a></sup>.
+- Clupeidae have one dorsal fin and one anal fin<sup><a href="#cy7-src-clupeidae" aria-label="Sources for Clupeidae">12</a></sup>.
 - Trichiuridae have a very small tail or none at all<sup><a href="#cy7-src-trichiuridae" aria-label="Sources for Trichiuridae">16</a></sup>.
 
 <div class="cy7-family-photos">
@@ -458,7 +458,7 @@ I marked the joints of the vertebrae to work out the length of each vertebra, wh
 
 <span id="cy7-vertebrae">To see how their length changes along the body, I took vertebrae 2–6 and 8–15 separately. The split is there because the seventh vertebra is broken in the middle. I left out the first vertebra, because it is usually quite a bit shorter. In each group I put the lengths in order and took the middle one (the median). If there were two in the middle, I took their average.</span>
 
-### Working out the height of the tail
+### How I measured the height of the tail stalk
 
 One of the measures ichthyologists use to compare fish is the height of the tail stalk, that is the distance from its upper to its lower side. Since the height can change along the stalk, to make this measure well defined we take the smallest distance ([MorFishJ](https://mattiaghilardi.github.io/MorFishJ_manual/main_traits.html)).
 
@@ -691,21 +691,21 @@ The figure below shows a projection of the 11-D space, where the fish were compa
 
 Most of the Carangidae form their own group at the bottom of the map. The other families overlap more. CY_7 falls among Carangidae, near their average, whichever way up the fish lies. The three separate readings land close together.
 
-## How sure is this?
+## How certain is this?
 
 On the 73 known species, with one fin's ray count as on CY_7, the right family came first 60-61 times and in the top three 70-71 times ([test on known fish](#cy7-known-fish-test)). When the top family led the next one by 0.5 units or more, as the Carangidae do for CY_7, it was right ~97% of the time.
 
 There are two obvious limitations to the whole approach:
-- Small families are rough. I had only three species each of Bramidae and Zeidae, and the Pomatomidae family only has one living member (*Pomatomus saltatrix*).
+- With only a few species to represent a family, it is harder to judge how well CY_7 fits. I had only three species each of Bramidae and Zeidae, and Pomatomidae have just one living species (*Pomatomus saltatrix*).
 - Only the ten families that were in the dataset can be in the results; if CY_7 belongs to another family, one of the ten will still come first.
 
 # Discussion
 
 ## Comparison with the trait table
 
-In an [earlier table](#cy7-family-table) we investigated potential families based on visible traits alone. How do the quantitative results fit the qualitative fish family rule-out?
+In the [trait table](#cy7-family-table), I compared the families using only what I could see in the photos. How well do the measurements agree with that first assessment?
 
-- **Carangidae** fit the visible traits with the back up, and come first in the metrics in both orientations. The metrics alone sit a little closer with the back down (0.12 against 0.19), where the table says probably not. Together they point to a carangid lying **back up**.
+- The measurements put **Carangidae** first in both orientations, with a slightly closer fit when the back is down (0.12 versus 0.19). In that position, though, the fossil would have at least three separate spines in front of the anal fin. Carangids have at most two there, so the spines favour a carangid lying **back up**.
 - **Pomatomidae** also fit with the back up, but come a distant second (0.76).
 - **Gempylidae** fit with the back up, tying for third with Centrolophidae (0.90).
 - **Nomeidae** fit with the back up and maybe with the back down, but score 0.98 to 0.99. Their proportions are unlike CY_7's.
