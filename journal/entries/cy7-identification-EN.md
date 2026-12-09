@@ -723,7 +723,7 @@ I could not find any mention of a carangid found at Alassa so far, but that does
     <source srcset="media/cy7-identification/webp_dir/cy7-setting-jack.webp 1x" type="image/webp">
     <img src="media/cy7-identification/cy7-setting-jack.jpg" alt="Painting of a grey-green jack with a deeply forked tail, swimming in hazy blue-green water towards a few small silver fish.">
   </picture>
-  <figcaption>A jack hunting in a Miocene sea - how CY_7 may have looked in life. <small>AI-generated image.</small></figcaption>
+  <figcaption>A jack hunting in a Miocene sea - a possible depiction of CY_7. <small>AI-generated image.</small></figcaption>
 </figure>
 
 Of the families that follow in the ranking, Gempylidae and Centrolophidae live in deep water ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=414), [FAO](https://www.fao.org/4/y4162e/y4162e55.pdf)) and suit the setting a little better, while Pomatomidae are coastal ([FAO](https://www.fao.org/4/y4162e/y4162e05.pdf#page=2)). The setting does not decide between any of them.

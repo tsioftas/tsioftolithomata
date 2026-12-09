@@ -723,7 +723,7 @@ $$
     <source srcset="media/cy7-identification/webp_dir/cy7-setting-jack.webp 1x" type="image/webp">
     <img src="media/cy7-identification/cy7-setting-jack.jpg" alt="Γραφὴ Καραγγίδου φαιοχλώρου, οὐρὰν βαθέως διχαλὴν ἔχοντος, ἐν θολῷ γλαυκῷ ὕδατι πρὸς ὀλίγα μικρὰ ἀργυρᾶ ἰχθύδια νέοντος.">
   </picture>
-  <figcaption>Καραγγίδης θηρεύων ἐν τῇ κατὰ τὸ Μειόκαινον θαλάσσῃ - οἷον ἂν ἦν τὸ CY_7 ζῶν. <small>Εἰκὼν ὑπὸ τεχνητῆς νοημοσύνης γεγραμμένη.</small></figcaption>
+  <figcaption>Καραγγίδης θηρεύων ἐν τῇ κατὰ τὸ Μειόκαινον θαλάσσῃ - πιθανὴ τοῦ CY_7 ἀπεικασία. <small>Εἰκὼν ὑπὸ τεχνητῆς νοημοσύνης γεγραμμένη.</small></figcaption>
 </figure>
 
 Τῶν δὲ μετὰ τοὺς Καραγγίδας ταττομένων οἱ μὲν Γεμπυλίδαι καὶ οἱ Κεντρολοφίδαι ἐν βάθει ζῶσιν ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=414), [FAO](https://www.fao.org/4/y4162e/y4162e55.pdf)), οἱ δὲ Πωματομίδαι παρὰ τὰς ἀκτάς ([FAO](https://www.fao.org/4/y4162e/y4162e05.pdf#page=2)). Οἱ μὲν οὖν πρότεροι μικρῷ μᾶλλον τῷ τοῦ τόπου βάθει ἁρμόζουσιν· ἐκ μόνου δὲ τοῦ τόπου τὴν οἰκογένειαν διαγνῶναι οὐχ οἷόν τε.
