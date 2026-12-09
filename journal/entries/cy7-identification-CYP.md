@@ -783,7 +783,7 @@ $$
 
 [^pbdb]: Ευρήματα του Μειοτζ̌αίνου στην Βάσην Δεδομένων Παλαιοβιολογίας (Paleobiology Database) για [Καραντζ̌ίδες](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Carangidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29), [Γεμπυλίδες](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Gempylidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29), [Τζ̌εντρολοφίδες](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Centrolophidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29) τζ̌αι [Πωματομίδες](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Pomatomidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29), μέσα σε έναν πρόχειρον περίγραμμαν της Μεσογείου. Για τους Πωματομίδες εν έσ̌ει κανέναν, αλλά η βάση έσ̌ει μόνον [οκτώ ευρήματα](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Pomatomidae) της οικογένειας σε ούλλον τον κόσμον, οπότε τούτον εν λαλεί πολλά.
 
-# Συμπέρασμα
+# Συμπέρασμαν
 
 <aside class="cy7-verdict" aria-labelledby="cy7-verdict-name">
   <div class="cy7-verdict-head">
