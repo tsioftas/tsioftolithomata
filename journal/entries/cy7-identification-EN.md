@@ -55,7 +55,7 @@ CY_7 is a fish from [Alassa](../localities/alassa), where the sediments are date
 
 The body stays deep until well back, then narrows suddenly into the tail stalk. The dorsal and the anal fin are long and reach the tail stalk. The tail fin has a large fork. In front of one of the fins at least 3 smooth spines can be seen (there may be more on the missing piece), separate from the fin.
 
-On the tail there are also some things that look like plates or shields, but I am not sure. If they are scales, they would point to [Carangidae](../tree/animalia/chordata/osteichthyes/actinopterygii/carangidae/carangidae), which often have spiny plates along the lateral line of the tail ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Carangidae)).
+On the tail there are also some things that look like plates or shields, but I am not sure. If they are scales, they would point to [Carangidae](../tree/animalia/chordata/osteichthyes/actinopterygii/carangidae/carangidae), which often have spiny plates along the lateral line of the tail ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=314#:~:text=Scales%20along%20lateral%20line%20often%20modified%20into%20spiny%20scutes)).
 
 ## The first identification
 
@@ -63,13 +63,13 @@ I first posted it on myFOSSIL[^myfossil]. Someone there identified it as an [Act
 
 In November 2026 I started auditing the identifications in the collection, with the help of artificial intelligence for gathering data and for emotional support (lol). When I got to CY_7, I decided to make the most of how well the fossil was preserved.
 
-[^myfossil]: [myFOSSIL](https://web.archive.org/web/2025/https://myfossil.org/) was an online community for amateur and professional palaeontologists, run by the [Florida Museum of Natural History](https://www.floridamuseum.ufl.edu/fossilproject/blog/the-fossil-project-personal-reflections-recognition-and-thanks/). It started in 2014 with funding from the US [National Science Foundation (NSF)](https://archive.news.ufl.edu/articles/2014/02/uf-receives-197-million-nsf-grant-to-develop-paleontology-network.html). The funding ended in September 2019, and the museum planned to keep the site running until 2022. Today it no longer exists. A pity.
+[^myfossil]: [myFOSSIL](https://web.archive.org/web/2025/https://myfossil.org/) was an online community for amateur and professional palaeontologists, run by the [Florida Museum of Natural History](https://www.floridamuseum.ufl.edu/fossilproject/blog/the-fossil-project-personal-reflections-recognition-and-thanks/#:~:text=The%20funding%20from%20NSF%20officially%20came%20to%20an%20end%20on%2030%20September%202019&text=supported%20until%20at%20least%202022). It started in 2014 with funding from the US [National Science Foundation (NSF)](https://archive.news.ufl.edu/articles/2014/02/uf-receives-197-million-nsf-grant-to-develop-paleontology-network.html#:~:text=National%20Science%20Foundation%20grant%20to%20create%20a%20nationwide%20network%20of%20amateur%20and%20professional%20paleontologists). The funding ended in September 2019, and the museum planned to keep the site running until 2022. Today it no longer exists. A pity.
 
 ## Which way up?
 
 In a fossil fish without a head like this one, it is easy to mix up the back with the belly.
 
-One way to tell is the tip of the backbone. In teleosts the tip turns up towards the back, and the hypural bones sit under it ([Cumplido et al. 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7268543), fig. 2). On CY_7 the two faces show opposite things, so we cannot tell where the back is.
+One way to tell is the tip of the backbone. In teleosts the tip turns up towards the back, and the hypural bones sit under it ([Cumplido et al. 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7268543#:~:text=The%20terminal%20compound%20centrum%20has%20a%20half%20hourglass%20shape,the%20base%20of%20the%20hypural%201), fig. 2). On CY_7 the two faces show opposite things, so we cannot tell where the back is.
 
 In photo 4 the tip of the backbone *seems* to turn upwards, so the back would be on top:
 
@@ -102,7 +102,7 @@ I started by setting what the fossil shows next to the fish already found at the
 
 **1. What the photos show.** A tail with a deep fork. One fin on each side that reaches the tail. One is not preserved whole, but as far as can be seen it looks symmetrical with the other. A quick count gives about 22 rays on the fin that is preserved whole, which are branched and possibly segmented. In front of the whole fin, separately, 3-4 spines/rays can be seen.
 
-**2. Which fish are found at Alassa.** From what I found at first, the most common fish at Alassa are pipefish (Syngnathidae), and less often sardines (Alosidae) and cutlassfish (Trichiuridae) ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf), p. 1036).
+**2. Which fish are found at Alassa.** From what I found at first, the most common fish at Alassa are pipefish (Syngnathidae), and less often sardines (Alosidae) and cutlassfish (Trichiuridae) ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf#page=2), p. 1036).
 
 These do not match what we see in the fossil very well:
 - Syngnathidae have hard scales and an elongated shape<sup><a href="#cy7-src-syngnathidae" aria-label="Sources for Syngnathidae">13</a></sup>.
@@ -170,7 +170,7 @@ Since I am not an expert, I turned to Claude to do research and find the familie
     </tr>
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Pomatomus.svg" alt="" width="72"><span title="Pomatomidae">Pomatomidae</span><sup><a href="#cy7-src-pomatomidae" aria-label="Sources for Pomatomidae">4</a></sup><span class="cy7-xray" title="Compared using measurements"><span aria-hidden="true">●</span><span class="cy7-sr">Compared using measurements</span></span></th>
-      <td><span class="cy7-case">Back up · dorsal</span><b aria-label="Fits">✓</b> A separate first dorsal fin with hard spines. The second has one spine and 12-27 soft rays. The tail is forked.</td>
+      <td><span class="cy7-case">Back up · dorsal</span><b aria-label="Fits">✓</b> A separate first dorsal fin with hard spines. The second has one spine and 13-28 soft rays. The tail is forked.</td>
       <td><span class="cy7-case">Back down · anal</span><b aria-label="Ruled out">✗</b> They do not have a second, separate anal fin.</td>
     </tr>
     <tr>
@@ -254,25 +254,25 @@ Since I am not an expert, I turned to Claude to do research and find the familie
   <summary>Sources for the traits</summary>
   <p>For each family, the sources are its FishBase description and the matching FAO guide.</p>
   <ol>
-    <li id="cy7-src-carangidae"><b>Carangidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=314">FishBase</a> · <a href="https://www.fao.org/4/x2400e/x2400e51.pdf">FAO</a>.</li>
-    <li id="cy7-src-gempylidae"><b>Gempylidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=414">FishBase</a> · <a href="https://www.fao.org/4/t0539e/t0539e05.pdf">FAO</a>.</li>
-    <li id="cy7-src-nomeidae"><b>Nomeidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=422">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e55.pdf#page=3">FAO</a>.</li>
-    <li id="cy7-src-pomatomidae"><b>Pomatomidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=311">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e05.pdf">FAO</a>.</li>
-    <li id="cy7-src-sparidae"><b>Sparidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=330">FishBase</a> · <a href="https://www.fao.org/4/e9163e/e9163e4h.pdf">FAO</a>.</li>
-    <li id="cy7-src-tetragonuridae"><b>Tetragonuridae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=424">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e56.pdf">FAO</a>.</li>
-    <li id="cy7-src-stromateidae"><b>Stromateidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=425">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e56.pdf#page=2">FAO</a>.</li>
-    <li id="cy7-src-centrolophidae"><b>Centrolophidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=421">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e55.pdf">FAO</a>.</li>
-    <li id="cy7-src-bramidae"><b>Bramidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=319">FishBase</a> · <a href="https://www.fao.org/4/y0770e/y0770e05.pdf">FAO</a>.</li>
-    <li id="cy7-src-polymixiidae"><b>Polymixiidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=238">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e24.pdf#page=9">FAO</a>.</li>
-    <li id="cy7-src-coryphaenidae"><b>Coryphaenidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=315">FishBase</a> · <a href="https://www.fao.org/4/x2400e/x2400e50.pdf#page=8">FAO</a>.</li>
-    <li id="cy7-src-alosidae"><b>Alosidae</b> · <a href="https://biogeodb.stri.si.edu/sftep/en/thefishes/taxon/5973/on">Shorefishes of the Eastern Pacific family diagnosis</a>.</li>
-    <li id="cy7-src-syngnathidae"><b>Syngnathidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=258">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e42.pdf">FAO</a>.</li>
-    <li id="cy7-src-lampridae"><b>Lampridae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=222">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e24.pdf">FAO</a>.</li>
-    <li id="cy7-src-menidae"><b>Menidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=317">FishBase</a> · <a href="https://www.fao.org/4/y0770e/y0770e02.pdf">FAO</a>.</li>
-    <li id="cy7-src-trichiuridae"><b>Trichiuridae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=415">FishBase</a> · <a href="https://www.fao.org/4/y0870e/y0870e35.pdf#page=1">FAO</a>.</li>
-    <li id="cy7-src-zeidae"><b>Zeidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=249">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e41.pdf#page=5">FAO</a>.</li>
-    <li id="cy7-src-caproidae"><b>Caproidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=252">FishBase</a> · <a href="https://www.fao.org/4/t0438f/T0438F04.pdf#page=6">FAO</a>.</li>
-    <li id="cy7-src-scombridae"><b>Scombridae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=416">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e52.pdf">FAO</a>.</li>
+    <li id="cy7-src-carangidae"><b>Carangidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=314#:~:text=Large%20juveniles%20and%20adults%20with%202%20dorsal%20fins,Widely%20forked%20caudal%20fin">FishBase</a> · <a href="https://www.fao.org/4/x2400e/x2400e51.pdf">FAO</a>.</li>
+    <li id="cy7-src-gempylidae"><b>Gempylidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=414#:~:text=Body%20elongate%3B%20compressed,Caudal%20fin%20present">FishBase</a> · <a href="https://www.fao.org/4/t0539e/t0539e05.pdf">FAO</a>.</li>
+    <li id="cy7-src-nomeidae"><b>Nomeidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=422#:~:text=First%20dorsal%20fin%20with%209%2D12%20slender%20spines,soft%20rays%2014%2D30">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e55.pdf#page=3">FAO</a>.</li>
+    <li id="cy7-src-pomatomidae"><b>Pomatomidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=311#:~:text=Dorsal%20fins%202%3B%20D1%207%2D8%20spines,13%2D28%20soft%20rays">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e05.pdf">FAO</a>.</li>
+    <li id="cy7-src-sparidae"><b>Sparidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=330#:~:text=Dorsal%20fin%20usually%20having%2010%2D13%20spines,soft%20rays%208%2D14">FishBase</a> · <a href="https://www.fao.org/4/e9163e/e9163e4h.pdf">FAO</a>.</li>
+    <li id="cy7-src-tetragonuridae"><b>Tetragonuridae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=424#:~:text=Spinous%20dorsal%20fin%20with%2010%2D20%20short%20spines,soft%20rays%2010%2D16">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e56.pdf">FAO</a>.</li>
+    <li id="cy7-src-stromateidae"><b>Stromateidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=425#:~:text=Continuous%20dorsal%20fin,soft%20rays%2030%2D50">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e56.pdf#page=2">FAO</a>.</li>
+    <li id="cy7-src-centrolophidae"><b>Centrolophidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=421#:~:text=Continuous%20dorsal%20fin,usually%203%20of%20which%20are%20spines">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e55.pdf">FAO</a>.</li>
+    <li id="cy7-src-bramidae"><b>Bramidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=319#:~:text=Dorsal%20fin%20extending%20over%20length%20of%20body%20in%20some,anal%20spines%20lost">FishBase</a> · <a href="https://www.fao.org/4/y0770e/y0770e05.pdf">FAO</a>.</li>
+    <li id="cy7-src-polymixiidae"><b>Polymixiidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=238#:~:text=Continuous%20dorsal%20fin%3B%204%2D6%20spines,13%2D17%20soft%20rays">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e24.pdf#page=9">FAO</a>.</li>
+    <li id="cy7-src-coryphaenidae"><b>Coryphaenidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=315#:~:text=The%20single%20dorsal%20fin%20originates%20on%20the%20head,Deeply%20forked%20caudal%20fin">FishBase</a> · <a href="https://www.fao.org/4/x2400e/x2400e50.pdf#page=8">FAO</a>.</li>
+    <li id="cy7-src-alosidae"><b>Alosidae</b> · <a href="https://biogeodb.stri.si.edu/sftep/en/thefishes/taxon/5973/on#:~:text=dorsal%20fin%20single%2C%20over%20the%20middle%20of%20the%20body,its%20origin%20well%20behind%20dorsal%20fin%20base">Shorefishes of the Eastern Pacific family diagnosis</a>.</li>
+    <li id="cy7-src-syngnathidae"><b>Syngnathidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=258#:~:text=A%20series%20of%20bony%20rings%20encloses%20elongate%20body,Some%20without%20caudal%20fin">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e42.pdf">FAO</a>.</li>
+    <li id="cy7-src-lampridae"><b>Lampridae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=222#:~:text=Dorsal%20fin%20long%2C%20usually%20with%2050%2D55%20rays,Pelvic%20fin%20with%2015%2D17%20rays">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e24.pdf">FAO</a>.</li>
+    <li id="cy7-src-menidae"><b>Menidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=317#:~:text=Disclike%20body,First%20pelvic%20fin%20ray%20in%20adult%20very%20elongated">FishBase</a> · <a href="https://www.fao.org/4/y0770e/y0770e02.pdf">FAO</a>.</li>
+    <li id="cy7-src-trichiuridae"><b>Trichiuridae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=415#:~:text=Dorsal%20fin%20very%20long,Caudal%20fin%20small%2C%20if%20present">FishBase</a> · <a href="https://www.fao.org/4/y0870e/y0870e35.pdf#page=1">FAO</a>.</li>
+    <li id="cy7-src-zeidae"><b>Zeidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=249#:~:text=Dorsal%20fins%202%3B%20D1%207%2D10%20spines,20%2D39%20soft%20rays">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e41.pdf#page=5">FAO</a>.</li>
+    <li id="cy7-src-caproidae"><b>Caproidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=252#:~:text=Rounded%20caudal%20fin">FishBase</a> · <a href="https://www.fao.org/4/t0438f/T0438F04.pdf#page=6">FAO</a>.</li>
+    <li id="cy7-src-scombridae"><b>Scombridae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=416#:~:text=The%202%20dorsal%20fins%20separate,finlets%20behind%20second%20dorsal%20and%20anal%20fins">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e52.pdf">FAO</a>.</li>
   </ol>
 </details>
 
@@ -290,7 +290,7 @@ In the images the dot is the average of the three repeats and the cloud around i
 <div class="cy7-metric cy7-marks">
 <div>
 
-**Backbone.** **T** is where the last vertebra seems to end and the hypural bones begin, the flat bones that open like a fan ([Cumplido et al. 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7268543), fig. 2). Moving from T towards the head, I put a mark on every joint I could make out.
+**Backbone.** **T** is where the last vertebra seems to end and the hypural bones begin, the flat bones that open like a fan ([Cumplido et al. 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7268543#:~:text=The%20terminal%20compound%20centrum%20has%20a%20half%20hourglass%20shape,the%20base%20of%20the%20hypural%201), fig. 2). Moving from T towards the head, I put a mark on every joint I could make out.
 
 </div>
 <figure><img src="media/cy7-identification/cy7-marks-backbone.svg" width="640" height="394" alt="The joints of the backbone of CY_7 in photo 2 on two pieces, with white dots and clouds around them, and T at its end. An enlarged view shows T and the first two joints."><figcaption>The joints of the backbone and T.</figcaption></figure>
@@ -436,7 +436,7 @@ I marked the joints of the vertebrae to work out the length of each vertebra, wh
 
 ### How I measured the height of the tail stalk
 
-One of the measures ichthyologists use to compare fish is the height of the tail stalk, that is the distance from its upper to its lower side. Since the height can change along the stalk, to make this measure well defined we take the smallest distance ([MorFishJ](https://mattiaghilardi.github.io/MorFishJ_manual/main_traits.html)).
+One of the measures ichthyologists use to compare fish is the height of the tail stalk, that is the distance from its upper to its lower side. Since the height can change along the stalk, to make this measure well defined we take the smallest distance ([MorFishJ](https://mattiaghilardi.github.io/MorFishJ_manual/main_traits.html#:~:text=narrowest%20point%20of%20the%20caudal%20peduncle)).
 
 The narrowest point of the stalk is hard to find by eye. So I put several marks along the two sides of the stalk and joined the marks on each side with straight lines. The computer measured the distance from one side to the other at about 400 places.
 
@@ -451,7 +451,7 @@ There were other measures affected by the choice of axis, so I did the same ther
 
 ### The comparison metrics
 
-To compare fish of different sizes, I need a common unit. CY_7 has no head, so I could not use body length as is usually done. So I divided the lengths by the height of the tail stalk (h) for each fish. Ichthyologists also use ratios with the stalk height, such as the height of the tail fin over the height of the stalk ([Myers et al. 2021](https://doi.org/10.1002/ece3.7871)) or the height of the stalk over its length ([Lv et al. 2026](https://doi.org/10.3897/zookeys.1268.173139)). Making it the common unit for all lengths, though, is my own idea.
+To compare fish of different sizes, I need a common unit. CY_7 has no head, so I could not use body length as is usually done. So I divided the lengths by the height of the tail stalk (h) for each fish. Ichthyologists also use ratios with the stalk height, such as the height of the tail fin over the height of the stalk ([Myers et al. 2021](https://onlinelibrary.wiley.com/doi/10.1002/ece3.7871#:~:text=CFd%2FCPd,reduction%20of%20drag)) or the height of the stalk over its length ([Lv et al. 2026](https://zookeys.pensoft.net/article/173139/#:~:text=Caudal%2Dpeduncle%20depth%20%28%25%20caudal%2Dpeduncle%20of%20length%29)). Making it the common unit for all lengths, though, is my own idea.
 
 <div class="cy7-metric" id="cy7-m-stalk-length">
 <div>
@@ -498,7 +498,7 @@ To compare fish of different sizes, I need a common unit. CY_7 has no head, so I
 <div class="cy7-metric" id="cy7-m-tail-height">
 <div>
 
-**The height of the tail fin.** I measured it from the top to the bottom end of the outline, at right angles to the axis. I divided it by the height of the stalk ([fin height over stalk height, Myers et al. 2021, table 1](https://doi.org/10.1002/ece3.7871)).
+**The height of the tail fin.** I measured it from the top to the bottom end of the outline, at right angles to the axis. I divided it by the height of the stalk ([fin height over stalk height, Myers et al. 2021, table 1](https://onlinelibrary.wiley.com/doi/10.1002/ece3.7871#:~:text=CFd%2FCPd,reduction%20of%20drag)).
 
 <div class="cy7-formula"><math display="block"><mrow><mfrac><mi>H</mi><mi>h</mi></mfrac></mrow></math></div>
 
@@ -603,7 +603,7 @@ For CY_7 the error comes from the three separate markings. For the X-rays, I pic
   </table>
 </details>
 
-[^tem]: This is called the technical error of measurement ([Perini et al. 2005](https://doi.org/10.1590/S1517-86922005000100009)). The "divide by two" is because each difference contains the error of both markings. What remains is the error of a single marking, in the same unit as the measure.
+[^tem]: This is called the technical error of measurement ([Perini et al. 2005](https://www.scielo.br/j/rbme/a/QvRGJGxRTYJKhSPNMxRk7KQ/?lang=en#:~:text=technical%20error%20of%20measurement%20%28TEM%29)). The "divide by two" is because each difference contains the error of both markings. What remains is the error of a single marking, in the same unit as the measure.
 
 [^log]: The difference of two logarithms is almost the difference in % ([Törnqvist et al. 1985](https://doi.org/10.1080/00031305.1985.10479385)): 0.050 is about 5%, and that is how I write it in the tables (this holds best for small errors. For the largest error in the table (18%), the real range is about +19% / -16%). The logarithm is also consistent if a ratio is written the other way round (a/b instead of b/a); the difference stays the same, only the sign changes.
 
@@ -616,7 +616,7 @@ The differences in each metric do not all count the same. A difference counts fo
 - the fish of the same species differ a lot,
 - or the metric itself has a large error.
 
-Some measurements affect several metrics. For example, all the lengths I divided by the height of the stalk depend on that same height. This means that in a species with a slender stalk, all these ratios come out large together. If I counted each metric separately, I would be counting the same difference many times. For this reason the calculation includes the covariance (how much the metrics change together) within the families, so that shared differences are not counted more than once. This is <span id="cy7-mahalanobis">the Mahalanobis distance</span> ([Wikipedia](https://en.wikipedia.org/wiki/Mahalanobis_distance), [Mahalanobis 1936](https://insa.nic.in/writereaddata/UpLoadedFiles/PINSA/Vol02_1936_1_Art05.pdf)).
+Some measurements affect several metrics. For example, all the lengths I divided by the height of the stalk depend on that same height. This means that in a species with a slender stalk, all these ratios come out large together. If I counted each metric separately, I would be counting the same difference many times. For this reason the calculation includes the covariance (how much the metrics change together) within the families, so that shared differences are not counted more than once. This is <span id="cy7-mahalanobis">the Mahalanobis distance</span> ([Wikipedia](https://en.wikipedia.org/wiki/Mahalanobis_distance#:~:text=The%20Mahalanobis%20distance%20is%20a%20measure,probability%20distribution%20D), [Mahalanobis 1936](https://insa.nic.in/writereaddata/UpLoadedFiles/PINSA/Vol02_1936_1_Art05.pdf)).
 
 Where a metric was missing on an X-ray (for example the tail fin was folded, or I found no ray count), that metric was left out of the average for its species. If a metric was missing for a whole species, the species was left out of the average of its family for that metric. No metric was missing for a whole family.
 
@@ -654,11 +654,11 @@ I also tried hiding whole families of fish. Most of the time, the fish did not c
 
 Carangidae come first in both orientations: 0.19 with the back up, 0.12 with the back down. Next come Pomatomidae at 0.76 and 0.65, then Centrolophidae at 0.90 and 0.81 and Gempylidae at 0.90 and 0.90. The other six families sit at 0.97 or more. The score is not a probability; it says how unusual CY_7 would be as a member of each family.[^score]
 
-[^score]: The score is the share of a family's fish expected to sit closer to the family's average than CY_7 does. It comes from the family's average and how much its species vary ([chi-square distribution](https://en.wikipedia.org/wiki/Chi-squared_distribution)). So 0.90 means about 9 in 10 of the family's fish should look more typical than CY_7, and 1 means practically all of them.
+[^score]: The score is the share of a family's fish expected to sit closer to the family's average than CY_7 does. It comes from the family's average and how much its species vary ([chi-square distribution](https://en.wikipedia.org/wiki/Chi-squared_distribution#:~:text=is%20distributed%20according%20to%20the%20chi%2Dsquared%20distribution%20with%20k%20degrees%20of%20freedom)). So 0.90 means about 9 in 10 of the family's fish should look more typical than CY_7, and 1 means practically all of them.
 
 ## Projected on a map
 
-The figure below shows a projection of the 11-D space, where the fish were compared, onto a 2-D plane. It puts the 74 reference species and CY_7 into one picture, using principal component analysis ([PCA](https://en.wikipedia.org/wiki/Principal_component_analysis)). Each dot is the average of one species. The metrics are scaled as in the ranking ([the Mahalanobis distance above](#cy7-mahalanobis)), so an equal distance on the map means an equally large difference. To produce the map, missing values were filled with their family's average.
+The figure below shows a projection of the 11-D space, where the fish were compared, onto a 2-D plane. It puts the 74 reference species and CY_7 into one picture, using principal component analysis ([PCA](https://en.wikipedia.org/wiki/Principal_component_analysis#:~:text=Principal%20component%20analysis%20%28PCA%29%20is%20a%20linear%20dimensionality%20reduction%20technique)). Each dot is the average of one species. The metrics are scaled as in the ranking ([the Mahalanobis distance above](#cy7-mahalanobis)), so an equal distance on the map means an equally large difference. To produce the map, missing values were filled with their family's average.
 
 <figure id="cy7-pca">
   <img src="media/cy7-identification/cy7-pca-en.svg" width="760" height="450" alt="Two scatter plots, back up and back down, of 74 fish species coloured by family. Most Carangidae sit together at the bottom, the other families overlap above them. CY_7 lies among Carangidae, near their average, in both plots, and the three days' readings fall close together.">
@@ -692,7 +692,7 @@ In the [trait table](#cy7-family-table), I compared the families using only what
 
 ### The 2-euro coin for scale
 
-The comparison with the other fish uses only ratios, so it needs no scale. To say how big CY_7 was, though, I need millimetres, and for that there is the 2-euro coin in photo 2. The coin is 25.75 mm across ([ECB](https://www.ecb.europa.eu/euro/coins/common/html/index.en.html)). In the photo it spans about 500 pixels from side to side and 487 from top to bottom, so the millimetres can be off by 2-3%. I use the first: 1 mm is 19.4 pixels.
+The comparison with the other fish uses only ratios, so it needs no scale. To say how big CY_7 was, though, I need millimetres, and for that there is the 2-euro coin in photo 2. The coin is 25.75 mm across ([ECB](https://www.ecb.europa.eu/euro/coins/common/html/index.en.html#:~:text=Diameter%20%28mm%29%3A%2025.75)). In the photo it spans about 500 pixels from side to side and 487 from top to bottom, so the millimetres can be off by 2-3%. I use the first: 1 mm is 19.4 pixels.
 
 $$
 \ell_{\text{mm}} = \frac{\ell_{\text{px}}}{19.4}
@@ -762,15 +762,15 @@ With the proportions of a carangid, CY_7 comes out at about 10 cm without the ta
   <p>The middle value of all the known fish of each family, with the smallest and largest in brackets, with the back up. With the back down, no family changes by more than 1.5 cm. One <i>Carangoides armatus</i> was left out, because its head and tail are on two separate X-ray films.</p>
 </details>
 
-That is small. Many of the families in the ranking grow much larger ([FAO](https://www.fao.org/4/y4162e/y4162e05.pdf), [FAO](https://www.fao.org/4/y4162e/y4162e55.pdf), [FAO](https://www.fao.org/4/t0539e/t0539e05.pdf)), though some also have species of about 15 cm, such as the round scad ([FAO](https://www.fao.org/4/y4162e/y4162e07.pdf), p. 1446) and the black snake mackerel ([FAO](https://www.fao.org/4/t0539e/t0539e06.pdf), p. 32).
+That is small. Many of the families in the ranking grow much larger ([FAO](https://www.fao.org/4/y4162e/y4162e05.pdf#page=2), [FAO](https://www.fao.org/4/y4162e/y4162e55.pdf)), though some also have species of about 15 cm, such as the round scad ([FAO](https://www.fao.org/4/y4162e/y4162e07.pdf#page=6), p. 1446) and the black snake mackerel ([FAO](https://www.fao.org/4/t0539e/t0539e06.pdf#page=9), p. 32).
 
-Young fish die far more often than adults: in the early stages of life, the death rate of marine fish falls steeply as they grow ([Houde 2008](https://doi.org/10.2960/J.v41.m634), fig. 5). A small fossil may simply be a young fish.
+Young fish die far more often than adults: in the early stages of life, the death rate of marine fish falls steeply as they grow ([Houde 2008](https://journal.nafo.int/Portals/0/2008-2009/5-houde.pdf#page=7), fig. 5). A small fossil may simply be a young fish.
 
 ## The setting
 
-CY_7 comes from the Pakhna Formation at [Alassa](../localities/alassa), laid down in the Middle Miocene in "open-marine to hemi-pelagic" conditions ([Wallaard et al. 2023](https://www.palaeo-electronica.org/content/2023/3953-miocene-decapods-cyprus-anomura#:~:text=indicative%20of%20deposition%20in%20an%20open%2Dmarine%20to%20hemi%2Dpelagic%20environment)). The rock holds animals of the open water: drifting sea snails ([Janssen & Little 2010](https://doi.org/10.1111/j.1475-4983.2010.00993.x)), a paper nautilus ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf)) and small deep-water fish, mostly lanternfish and codlets, known from their otoliths ([Agathaggelou et al. 2018](https://ipc5.sciencesconf.org/data/IPC5_Abstract_Book.pdf#page=1028)). Fish from shallow water ended up there too. Skeletons of pipefish and sardines have been found at Alassa, along with cutlassfish ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf)). Pipefish are "usually limited to shallow water" ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=258)) and European sardines form schools in coastal waters ([FAO](https://www.fao.org/4/ac482e/AC482E11.pdf#page=6)). So the mud collected fish from many depths, not only those living near the seabed.
+CY_7 comes from the Pakhna Formation at [Alassa](../localities/alassa), laid down in the Middle Miocene in "open-marine to hemi-pelagic" conditions ([Wallaard et al. 2023](https://www.palaeo-electronica.org/content/2023/3953-miocene-decapods-cyprus-anomura#:~:text=indicative%20of%20deposition%20in%20an%20open%2Dmarine%20to%20hemi%2Dpelagic%20environment)). The rock holds animals of the open water: drifting sea snails ([Janssen & Little 2010](https://doi.org/10.1111/j.1475-4983.2010.00993.x)), a paper nautilus ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf)) and small deep-water fish, mostly lanternfish and codlets, known from their otoliths ([Agathaggelou et al. 2018](https://ipc5.sciencesconf.org/data/IPC5_Abstract_Book.pdf#page=1035)). Fish from shallow water ended up there too. Skeletons of pipefish and sardines have been found at Alassa, along with cutlassfish ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf#page=2)). Pipefish are "usually limited to shallow water" ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=258#:~:text=Usually%20limited%20to%20shallow%20water)) and European sardines form schools in coastal waters ([FAO](https://www.fao.org/4/ac482e/AC482E11.pdf#page=6)). So the mud collected fish from many depths, not only those living near the seabed.
 
-I could not find any mention of a carangid found at Alassa so far, but that does not rule them out. [Carangidae](../tree/animalia/chordata/osteichthyes/actinopterygii/carangidae/carangidae) are "fast swimming predators of the waters above the reef and in the open sea" ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=314)), and one that died above the slope would sink into the same mud. They have also been reported from the Miocene of the Mediterranean.[^pbdb]
+I could not find any mention of a carangid found at Alassa so far, but that does not rule them out. [Carangidae](../tree/animalia/chordata/osteichthyes/actinopterygii/carangidae/carangidae) are "fast swimming predators of the waters above the reef and in the open sea" ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=314#:~:text=Fast%20swimming%20predators%20of%20the%20waters%20above%20the%20reef%20and%20in%20the%20open%20sea)), and one that died above the slope would sink into the same mud. They have also been reported from the Miocene of the Mediterranean.[^pbdb]
 
 <figure>
   <picture>
@@ -780,7 +780,7 @@ I could not find any mention of a carangid found at Alassa so far, but that does
   <figcaption>A jack hunting in a Miocene sea - a possible depiction of CY_7. <small>AI-generated image.</small></figcaption>
 </figure>
 
-Of the families that follow in the ranking, Gempylidae and Centrolophidae live in deep water ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=414), [FAO](https://www.fao.org/4/y4162e/y4162e55.pdf)) and suit the setting a little better, while Pomatomidae are coastal ([FAO](https://www.fao.org/4/y4162e/y4162e05.pdf#page=2)). The setting does not decide between any of them.
+Of the families that follow in the ranking, Gempylidae and Centrolophidae live in deep water ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=414#:~:text=Usually%20found%20in%20very%20deep%20waters), [FAO](https://www.fao.org/4/y4162e/y4162e55.pdf)) and suit the setting a little better, while Pomatomidae are coastal ([FAO](https://www.fao.org/4/y4162e/y4162e05.pdf#page=2)). The setting does not decide between any of them.
 
 [^pbdb]: Miocene records in the Paleobiology Database for [Carangidae](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Carangidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29), [Gempylidae](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Gempylidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29), [Centrolophidae](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Centrolophidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29) and [Pomatomidae](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Pomatomidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29), within a rough outline of the Mediterranean. Pomatomidae have none, but the database holds only [eight records](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Pomatomidae) of the family worldwide, so the gap says little.
 

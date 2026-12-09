@@ -55,7 +55,7 @@ slug: cy7-identification-el
 
 Το σώμα διατηρεί μεγάλο ύψος σχεδόν ως την ουρά και στενεύει απότομα εκεί όπου αρχίζει ο μίσχος της. Το ραχιαίο και το εδρικό πτερύγιο φτάνουν ως τον μίσχο της ουράς. Το ουραίο πτερύγιο είναι βαθιά διχαλωτό. Μπροστά από το ένα πτερύγιο διακρίνονται τουλάχιστον 3 λεία αγκάθια, χωριστά από το ίδιο το πτερύγιο. Ίσως υπήρχαν κι άλλα στο τμήμα που λείπει.
 
-Στην ουρά διακρίνω κάτι που μοιάζει με μικρές πλάκες σε σχήμα ασπίδας. Δεν είμαι σίγουρος ότι πρόκειται για λέπια. Αν είναι, αυτό συνηγορεί υπέρ των [Καραγγιδών](../tree/animalia/chordata/osteichthyes/actinopterygii/carangidae/carangidae), που συχνά φέρουν αγκαθωτές πλάκες κατά μήκος της πλευρικής γραμμής στην περιοχή της ουράς ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Carangidae)).
+Στην ουρά διακρίνω κάτι που μοιάζει με μικρές πλάκες σε σχήμα ασπίδας. Δεν είμαι σίγουρος ότι πρόκειται για λέπια. Αν είναι, αυτό συνηγορεί υπέρ των [Καραγγιδών](../tree/animalia/chordata/osteichthyes/actinopterygii/carangidae/carangidae), που συχνά φέρουν αγκαθωτές πλάκες κατά μήκος της πλευρικής γραμμής στην περιοχή της ουράς ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=314#:~:text=Scales%20along%20lateral%20line%20often%20modified%20into%20spiny%20scutes)).
 
 ## Η πρώτη ταυτοποίηση
 
@@ -63,13 +63,13 @@ slug: cy7-identification-el
 
 Τον Νοέμβριο του 2026 άρχισα να ελέγχω τις ταυτοποιήσεις της συλλογής, με τη βοήθεια τεχνητής νοημοσύνης για συλλογή δεδομένων και ψυχολογική υποστήριξη (χαχα). Φτάνοντας στο CY_7, αποφάσισα να αξιοποιήσω στο έπακρο το πόσο καλά διατηρήθηκε το απολίθωμα.
 
-[^myfossil]: Το [myFOSSIL](https://web.archive.org/web/2025/https://myfossil.org/) ήταν μια διαδικτυακή κοινότητα ερασιτεχνών και επαγγελματιών παλαιοντολόγων, την οποία συντόνιζε το [Μουσείο Φυσικής Ιστορίας της Φλόριντα](https://www.floridamuseum.ufl.edu/fossilproject/blog/the-fossil-project-personal-reflections-recognition-and-thanks/). Ξεκίνησε το 2014 με χρηματοδότηση από το [Εθνικό Ίδρυμα Επιστημών (NSF)](https://archive.news.ufl.edu/articles/2014/02/uf-receives-197-million-nsf-grant-to-develop-paleontology-network.html) των ΗΠΑ. Η χρηματοδότηση έληξε τον Σεπτέμβριο του 2019. Το μουσείο σκόπευε να διατηρήσει τον ιστότοπο σε λειτουργία ως το 2022. Σήμερα δεν υπάρχει πια. Κρίμα.
+[^myfossil]: Το [myFOSSIL](https://web.archive.org/web/2025/https://myfossil.org/) ήταν μια διαδικτυακή κοινότητα ερασιτεχνών και επαγγελματιών παλαιοντολόγων, την οποία συντόνιζε το [Μουσείο Φυσικής Ιστορίας της Φλόριντα](https://www.floridamuseum.ufl.edu/fossilproject/blog/the-fossil-project-personal-reflections-recognition-and-thanks/#:~:text=The%20funding%20from%20NSF%20officially%20came%20to%20an%20end%20on%2030%20September%202019&text=supported%20until%20at%20least%202022). Ξεκίνησε το 2014 με χρηματοδότηση από το [Εθνικό Ίδρυμα Επιστημών (NSF)](https://archive.news.ufl.edu/articles/2014/02/uf-receives-197-million-nsf-grant-to-develop-paleontology-network.html#:~:text=National%20Science%20Foundation%20grant%20to%20create%20a%20nationwide%20network%20of%20amateur%20and%20professional%20paleontologists) των ΗΠΑ. Η χρηματοδότηση έληξε τον Σεπτέμβριο του 2019. Το μουσείο σκόπευε να διατηρήσει τον ιστότοπο σε λειτουργία ως το 2022. Σήμερα δεν υπάρχει πια. Κρίμα.
 
 ## Πού είναι η ράχη;
 
 Σε ένα απολιθωμένο ψάρι χωρίς κεφάλι όπως αυτό, είναι εύκολο να μπερδέψεις τη ράχη με την κοιλιά.
 
-Ένας τρόπος να το βρεις είναι η άκρη της σπονδυλικής στήλης. Στους Τελεόστεους κάμπτεται προς τη ράχη, ενώ τα υπουραία οστά βρίσκονται από κάτω της ([Cumplido κ.ά. 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7268543), εικ. 2). Στο CY_7, όμως, οι δύο όψεις οδηγούν σε αντίθετα συμπεράσματα.
+Ένας τρόπος να το βρεις είναι η άκρη της σπονδυλικής στήλης. Στους Τελεόστεους κάμπτεται προς τη ράχη, ενώ τα υπουραία οστά βρίσκονται από κάτω της ([Cumplido κ.ά. 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7268543#:~:text=The%20terminal%20compound%20centrum%20has%20a%20half%20hourglass%20shape,the%20base%20of%20the%20hypural%201), εικ. 2). Στο CY_7, όμως, οι δύο όψεις οδηγούν σε αντίθετα συμπεράσματα.
 
 Στη φωτογραφία 4 το άκρο της σπονδυλικής στήλης *μοιάζει* να κάμπτεται προς τα πάνω. Αν όντως κάμπτεται έτσι, βλέπουμε τη ράχη πάνω.
 
@@ -102,7 +102,7 @@ slug: cy7-identification-el
 
 **1. Τι φαίνεται στις φωτογραφίες.** Η ουρά είναι βαθιά διχαλωτή. Πάνω και κάτω από τη σπονδυλική στήλη διακρίνεται από ένα πτερύγιο που φτάνει ως την ουρά. Από το ένα λείπει ένα τμήμα, αλλά όσο σώζεται δείχνει συμμετρικό με το απέναντι πτερύγιο. Στο ακέραιο πτερύγιο μετρώ πρόχειρα γύρω στις 22 ακτίνες. Διακλαδίζονται και πιθανώς αποτελούνται από επιμέρους τμήματα. Λίγο πιο μπροστά διακρίνονται χωριστά τρία ή τέσσερα αγκάθια ή ακτίνες.
 
-**2. Ποια ψάρια έχουν βρεθεί στην Αλάσσα.** Στις πρώτες δημοσιεύσεις που βρήκα αναφέρονται κυρίως σακοράφες (Συγγναθίδες) και σπανιότερα σαρδέλες (Αλοσίδες) και σπαθόψαρα (Τριχιουρίδες) ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf), σ. 1036).
+**2. Ποια ψάρια έχουν βρεθεί στην Αλάσσα.** Στις πρώτες δημοσιεύσεις που βρήκα αναφέρονται κυρίως σακοράφες (Συγγναθίδες) και σπανιότερα σαρδέλες (Αλοσίδες) και σπαθόψαρα (Τριχιουρίδες) ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf#page=2), σ. 1036).
 
 Οι οικογένειες αυτές δεν ταιριάζουν όλες εξίσου με το CY_7:
 - Οι Συγγναθίδες έχουν σκληρά λέπια και επίμηκες σχήμα<sup><a href="#cy7-src-syngnathidae" aria-label="Πηγές για Συγγναθίδες">13</a></sup>.
@@ -170,7 +170,7 @@ slug: cy7-identification-el
     </tr>
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Pomatomus.svg" alt="" width="72"><span title="Πωματομίδες">Πωματομίδες</span><sup><a href="#cy7-src-pomatomidae" aria-label="Πηγές για Πωματομίδες">4</a></sup><span class="cy7-xray" title="Συμπεριλήφθηκε στην ποσοτική σύγκριση"><span aria-hidden="true">●</span><span class="cy7-sr">Συμπεριλήφθηκε στην ποσοτική σύγκριση</span></span></th>
-      <td><span class="cy7-case">Ράχη πάνω · ραχιαίο</span><b aria-label="Ταιριάζει">✓</b> Χωριστό πρώτο ραχιαίο πτερύγιο με σκληρά αγκάθια. Το δεύτερο με ένα αγκάθι και 12-27 μαλακές ακτίνες. Η ουρά διχαλωτή.</td>
+      <td><span class="cy7-case">Ράχη πάνω · ραχιαίο</span><b aria-label="Ταιριάζει">✓</b> Χωριστό πρώτο ραχιαίο πτερύγιο με σκληρά αγκάθια. Το δεύτερο με ένα αγκάθι και 13-28 μαλακές ακτίνες. Η ουρά διχαλωτή.</td>
       <td><span class="cy7-case">Ράχη κάτω · εδρικό</span><b aria-label="Αποκλείεται">✗</b> Δεν έχουν δεύτερο, χωριστό εδρικό πτερύγιο.</td>
     </tr>
     <tr>
@@ -254,25 +254,25 @@ slug: cy7-identification-el
   <summary>Πηγές για τα γνωρίσματα</summary>
   <p>Για τα γνωρίσματα κάθε οικογένειας συμβουλεύτηκα την περιγραφή της στο FishBase και τον αντίστοιχο οδηγό του FAO.</p>
   <ol>
-    <li id="cy7-src-carangidae"><b>Καραγγίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=314">FishBase</a> · <a href="https://www.fao.org/4/x2400e/x2400e51.pdf">FAO</a>.</li>
-    <li id="cy7-src-gempylidae"><b>Γεμπυλίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=414">FishBase</a> · <a href="https://www.fao.org/4/t0539e/t0539e05.pdf">FAO</a>.</li>
-    <li id="cy7-src-nomeidae"><b>Νομεΐδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=422">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e55.pdf#page=3">FAO</a>.</li>
-    <li id="cy7-src-pomatomidae"><b>Πωματομίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=311">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e05.pdf">FAO</a>.</li>
-    <li id="cy7-src-sparidae"><b>Σπαρίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=330">FishBase</a> · <a href="https://www.fao.org/4/e9163e/e9163e4h.pdf">FAO</a>.</li>
-    <li id="cy7-src-tetragonuridae"><b>Τετραγωνουρίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=424">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e56.pdf">FAO</a>.</li>
-    <li id="cy7-src-stromateidae"><b>Στρωματεΐδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=425">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e56.pdf#page=2">FAO</a>.</li>
-    <li id="cy7-src-centrolophidae"><b>Κεντρολοφίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=421">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e55.pdf">FAO</a>.</li>
-    <li id="cy7-src-bramidae"><b>Βραμίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=319">FishBase</a> · <a href="https://www.fao.org/4/y0770e/y0770e05.pdf">FAO</a>.</li>
-    <li id="cy7-src-polymixiidae"><b>Πολυμιξίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=238">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e24.pdf#page=9">FAO</a>.</li>
-    <li id="cy7-src-coryphaenidae"><b>Κορυφαινίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=315">FishBase</a> · <a href="https://www.fao.org/4/x2400e/x2400e50.pdf#page=8">FAO</a>.</li>
-    <li id="cy7-src-alosidae"><b>Αλοσίδες</b> · <a href="https://biogeodb.stri.si.edu/sftep/en/thefishes/taxon/5973/on">Shorefishes of the Eastern Pacific, family diagnosis</a>.</li>
-    <li id="cy7-src-syngnathidae"><b>Συγγναθίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=258">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e42.pdf">FAO</a>.</li>
-    <li id="cy7-src-lampridae"><b>Λαμπρίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=222">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e24.pdf">FAO</a>.</li>
-    <li id="cy7-src-menidae"><b>Μηνίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=317">FishBase</a> · <a href="https://www.fao.org/4/y0770e/y0770e02.pdf">FAO</a>.</li>
-    <li id="cy7-src-trichiuridae"><b>Τριχιουρίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=415">FishBase</a> · <a href="https://www.fao.org/4/y0870e/y0870e35.pdf#page=1">FAO</a>.</li>
-    <li id="cy7-src-zeidae"><b>Ζεΐδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=249">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e41.pdf#page=5">FAO</a>.</li>
-    <li id="cy7-src-caproidae"><b>Καπροΐδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=252">FishBase</a> · <a href="https://www.fao.org/4/t0438f/T0438F04.pdf#page=6">FAO</a>.</li>
-    <li id="cy7-src-scombridae"><b>Σκομβρίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=416">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e52.pdf">FAO</a>.</li>
+    <li id="cy7-src-carangidae"><b>Καραγγίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=314#:~:text=Large%20juveniles%20and%20adults%20with%202%20dorsal%20fins,Widely%20forked%20caudal%20fin">FishBase</a> · <a href="https://www.fao.org/4/x2400e/x2400e51.pdf">FAO</a>.</li>
+    <li id="cy7-src-gempylidae"><b>Γεμπυλίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=414#:~:text=Body%20elongate%3B%20compressed,Caudal%20fin%20present">FishBase</a> · <a href="https://www.fao.org/4/t0539e/t0539e05.pdf">FAO</a>.</li>
+    <li id="cy7-src-nomeidae"><b>Νομεΐδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=422#:~:text=First%20dorsal%20fin%20with%209%2D12%20slender%20spines,soft%20rays%2014%2D30">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e55.pdf#page=3">FAO</a>.</li>
+    <li id="cy7-src-pomatomidae"><b>Πωματομίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=311#:~:text=Dorsal%20fins%202%3B%20D1%207%2D8%20spines,13%2D28%20soft%20rays">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e05.pdf">FAO</a>.</li>
+    <li id="cy7-src-sparidae"><b>Σπαρίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=330#:~:text=Dorsal%20fin%20usually%20having%2010%2D13%20spines,soft%20rays%208%2D14">FishBase</a> · <a href="https://www.fao.org/4/e9163e/e9163e4h.pdf">FAO</a>.</li>
+    <li id="cy7-src-tetragonuridae"><b>Τετραγωνουρίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=424#:~:text=Spinous%20dorsal%20fin%20with%2010%2D20%20short%20spines,soft%20rays%2010%2D16">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e56.pdf">FAO</a>.</li>
+    <li id="cy7-src-stromateidae"><b>Στρωματεΐδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=425#:~:text=Continuous%20dorsal%20fin,soft%20rays%2030%2D50">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e56.pdf#page=2">FAO</a>.</li>
+    <li id="cy7-src-centrolophidae"><b>Κεντρολοφίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=421#:~:text=Continuous%20dorsal%20fin,usually%203%20of%20which%20are%20spines">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e55.pdf">FAO</a>.</li>
+    <li id="cy7-src-bramidae"><b>Βραμίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=319#:~:text=Dorsal%20fin%20extending%20over%20length%20of%20body%20in%20some,anal%20spines%20lost">FishBase</a> · <a href="https://www.fao.org/4/y0770e/y0770e05.pdf">FAO</a>.</li>
+    <li id="cy7-src-polymixiidae"><b>Πολυμιξίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=238#:~:text=Continuous%20dorsal%20fin%3B%204%2D6%20spines,13%2D17%20soft%20rays">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e24.pdf#page=9">FAO</a>.</li>
+    <li id="cy7-src-coryphaenidae"><b>Κορυφαινίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=315#:~:text=The%20single%20dorsal%20fin%20originates%20on%20the%20head,Deeply%20forked%20caudal%20fin">FishBase</a> · <a href="https://www.fao.org/4/x2400e/x2400e50.pdf#page=8">FAO</a>.</li>
+    <li id="cy7-src-alosidae"><b>Αλοσίδες</b> · <a href="https://biogeodb.stri.si.edu/sftep/en/thefishes/taxon/5973/on#:~:text=dorsal%20fin%20single%2C%20over%20the%20middle%20of%20the%20body,its%20origin%20well%20behind%20dorsal%20fin%20base">Shorefishes of the Eastern Pacific, family diagnosis</a>.</li>
+    <li id="cy7-src-syngnathidae"><b>Συγγναθίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=258#:~:text=A%20series%20of%20bony%20rings%20encloses%20elongate%20body,Some%20without%20caudal%20fin">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e42.pdf">FAO</a>.</li>
+    <li id="cy7-src-lampridae"><b>Λαμπρίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=222#:~:text=Dorsal%20fin%20long%2C%20usually%20with%2050%2D55%20rays,Pelvic%20fin%20with%2015%2D17%20rays">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e24.pdf">FAO</a>.</li>
+    <li id="cy7-src-menidae"><b>Μηνίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=317#:~:text=Disclike%20body,First%20pelvic%20fin%20ray%20in%20adult%20very%20elongated">FishBase</a> · <a href="https://www.fao.org/4/y0770e/y0770e02.pdf">FAO</a>.</li>
+    <li id="cy7-src-trichiuridae"><b>Τριχιουρίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=415#:~:text=Dorsal%20fin%20very%20long,Caudal%20fin%20small%2C%20if%20present">FishBase</a> · <a href="https://www.fao.org/4/y0870e/y0870e35.pdf#page=1">FAO</a>.</li>
+    <li id="cy7-src-zeidae"><b>Ζεΐδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=249#:~:text=Dorsal%20fins%202%3B%20D1%207%2D10%20spines,20%2D39%20soft%20rays">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e41.pdf#page=5">FAO</a>.</li>
+    <li id="cy7-src-caproidae"><b>Καπροΐδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=252#:~:text=Rounded%20caudal%20fin">FishBase</a> · <a href="https://www.fao.org/4/t0438f/T0438F04.pdf#page=6">FAO</a>.</li>
+    <li id="cy7-src-scombridae"><b>Σκομβρίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=416#:~:text=The%202%20dorsal%20fins%20separate,finlets%20behind%20second%20dorsal%20and%20anal%20fins">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e52.pdf">FAO</a>.</li>
   </ol>
 </details>
 
@@ -290,7 +290,7 @@ slug: cy7-identification-el
 <div class="cy7-metric cy7-marks">
 <div>
 
-**Σπονδυλική στήλη.** Το **Τ** είναι εκεί που μοιάζει να τελειώνει ο τελευταίος σπόνδυλος και αρχίζουν τα υπουραία οστά, τα πλατιά κόκαλα που ανοίγουν σαν βεντάλια ([Cumplido κ.ά. 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7268543), εικ. 2). Από το Τ, προχωρώντας προς το κεφάλι, έβαλα ένα σημάδι σε κάθε άρθρωση που κατάφερα να ξεχωρίσω.
+**Σπονδυλική στήλη.** Το **Τ** είναι εκεί που μοιάζει να τελειώνει ο τελευταίος σπόνδυλος και αρχίζουν τα υπουραία οστά, τα πλατιά κόκαλα που ανοίγουν σαν βεντάλια ([Cumplido κ.ά. 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7268543#:~:text=The%20terminal%20compound%20centrum%20has%20a%20half%20hourglass%20shape,the%20base%20of%20the%20hypural%201), εικ. 2). Από το Τ, προχωρώντας προς το κεφάλι, έβαλα ένα σημάδι σε κάθε άρθρωση που κατάφερα να ξεχωρίσω.
 
 </div>
 <figure><img src="media/cy7-identification/cy7-marks-backbone.svg" width="640" height="394" alt="Λευκές τελείες δείχνουν τις αρθρώσεις των σπονδύλων στα δύο κομμάτια του CY_7. Η σκίαση γύρω τους δείχνει την αβεβαιότητα. Σε μεγέθυνση φαίνονται το άκρο Τ και οι δύο πρώτες αρθρώσεις."><figcaption>Οι αρθρώσεις της σπονδυλικής στήλης και το Τ.</figcaption></figure>
@@ -436,7 +436,7 @@ slug: cy7-identification-el
 
 ### Πώς μέτρησα το ύψος του μίσχου της ουράς
 
-Οι ιχθυολόγοι συγκρίνουν, μεταξύ άλλων, το ύψος του μίσχου της ουράς, δηλαδή την απόσταση ανάμεσα στην πάνω και την κάτω πλευρά του. Επειδή το ύψος μεταβάλλεται κατά μήκος του μίσχου, το μετρούν στο στενότερο σημείο ([MorFishJ](https://mattiaghilardi.github.io/MorFishJ_manual/main_traits.html)).
+Οι ιχθυολόγοι συγκρίνουν, μεταξύ άλλων, το ύψος του μίσχου της ουράς, δηλαδή την απόσταση ανάμεσα στην πάνω και την κάτω πλευρά του. Επειδή το ύψος μεταβάλλεται κατά μήκος του μίσχου, το μετρούν στο στενότερο σημείο ([MorFishJ](https://mattiaghilardi.github.io/MorFishJ_manual/main_traits.html#:~:text=narrowest%20point%20of%20the%20caudal%20peduncle)).
 
 Το στενότερο σημείο του μίσχου δύσκολα το βρίσκεις με το μάτι. Έβαλα λοιπόν αρκετά σημάδια κατά μήκος των δύο πλευρών του μίσχου και ένωσα τα σημάδια της καθεμιάς με ευθείες γραμμές. Ο υπολογιστής μέτρησε την απόσταση από τη μία πλευρά ως την άλλη σε περίπου 400 θέσεις.
 
@@ -451,7 +451,7 @@ slug: cy7-identification-el
 
 ### Ποια μεγέθη συνέκρινα
 
-Για να συγκρίνω ψάρια διαφορετικού μεγέθους, χρειάστηκα ένα κοινό μέτρο αναφοράς. Συνήθως χρησιμοποιείται το μήκος του σώματος, αλλά από το CY_7 λείπει το κεφάλι. Για κάθε ψάρι λοιπόν διαίρεσα τα μήκη με το ύψος του μίσχου της ουράς του (h). Οι ιχθυολόγοι χρησιμοποιούν ήδη το ύψος του μίσχου σε ορισμένες αναλογίες. Για παράδειγμα, διαιρούν το ύψος του ουραίου πτερυγίου με το ύψος του μίσχου ([Myers κ.ά. 2021](https://doi.org/10.1002/ece3.7871)) ή το ύψος του μίσχου με το μήκος του ([Lv κ.ά. 2026](https://doi.org/10.3897/zookeys.1268.173139)). Δική μου επιλογή ήταν να χρησιμοποιήσω το ύψος του μίσχου ως κοινή μονάδα για όλα τα μήκη.
+Για να συγκρίνω ψάρια διαφορετικού μεγέθους, χρειάστηκα ένα κοινό μέτρο αναφοράς. Συνήθως χρησιμοποιείται το μήκος του σώματος, αλλά από το CY_7 λείπει το κεφάλι. Για κάθε ψάρι λοιπόν διαίρεσα τα μήκη με το ύψος του μίσχου της ουράς του (h). Οι ιχθυολόγοι χρησιμοποιούν ήδη το ύψος του μίσχου σε ορισμένες αναλογίες. Για παράδειγμα, διαιρούν το ύψος του ουραίου πτερυγίου με το ύψος του μίσχου ([Myers κ.ά. 2021](https://onlinelibrary.wiley.com/doi/10.1002/ece3.7871#:~:text=CFd%2FCPd,reduction%20of%20drag)) ή το ύψος του μίσχου με το μήκος του ([Lv κ.ά. 2026](https://zookeys.pensoft.net/article/173139/#:~:text=Caudal%2Dpeduncle%20depth%20%28%25%20caudal%2Dpeduncle%20of%20length%29)). Δική μου επιλογή ήταν να χρησιμοποιήσω το ύψος του μίσχου ως κοινή μονάδα για όλα τα μήκη.
 
 <div class="cy7-metric" id="cy7-m-stalk-length">
 <div>
@@ -498,7 +498,7 @@ slug: cy7-identification-el
 <div class="cy7-metric" id="cy7-m-tail-height">
 <div>
 
-**Το ύψος του ουραίου πτερυγίου.** Το μέτρησα από την πάνω ως την κάτω άκρη του περιγράμματος, κάθετα στον άξονα. Το διαίρεσα με το ύψος του μίσχου ([ύψος πτερυγίου προς ύψος μίσχου, Myers κ.ά. 2021, πίν. 1](https://doi.org/10.1002/ece3.7871)).
+**Το ύψος του ουραίου πτερυγίου.** Το μέτρησα από την πάνω ως την κάτω άκρη του περιγράμματος, κάθετα στον άξονα. Το διαίρεσα με το ύψος του μίσχου ([ύψος πτερυγίου προς ύψος μίσχου, Myers κ.ά. 2021, πίν. 1](https://onlinelibrary.wiley.com/doi/10.1002/ece3.7871#:~:text=CFd%2FCPd,reduction%20of%20drag)).
 
 <div class="cy7-formula"><math display="block"><mrow><mfrac><mi>H</mi><mi>h</mi></mfrac></mrow></math></div>
 
@@ -603,7 +603,7 @@ slug: cy7-identification-el
   </table>
 </details>
 
-[^tem]: Πρόκειται για το τεχνικό σφάλμα μέτρησης ([Perini κ.ά. 2005](https://doi.org/10.1590/S1517-86922005000100009)). Διαιρώ διά δύο επειδή στη διαφορά συμβάλλει το σφάλμα και των δύο μετρήσεων. Με την τετραγωνική ρίζα παίρνω την εκτίμηση του σφάλματος μίας μέτρησης, στην ίδια μονάδα με το μέγεθος που μέτρησα.
+[^tem]: Πρόκειται για το τεχνικό σφάλμα μέτρησης ([Perini κ.ά. 2005](https://www.scielo.br/j/rbme/a/QvRGJGxRTYJKhSPNMxRk7KQ/?lang=en#:~:text=technical%20error%20of%20measurement%20%28TEM%29)). Διαιρώ διά δύο επειδή στη διαφορά συμβάλλει το σφάλμα και των δύο μετρήσεων. Με την τετραγωνική ρίζα παίρνω την εκτίμηση του σφάλματος μίας μέτρησης, στην ίδια μονάδα με το μέγεθος που μέτρησα.
 
 [^log]: Η διαφορά των φυσικών λογαρίθμων προσεγγίζει τη σχετική διαφορά των τιμών ([Törnqvist κ.ά. 1985](https://doi.org/10.1080/00031305.1985.10479385)). Για παράδειγμα, το 0.050 αντιστοιχεί περίπου σε 5%. Έτσι εκφράζω τα σφάλματα στους πίνακες. Η προσέγγιση είναι ακριβέστερη για μικρά σφάλματα. Στο μεγαλύτερο σφάλμα του πίνακα (18%) το πραγματικό εύρος είναι περίπου από −16% έως +19%. Αν αντιστρέψω τους λόγους (β/α αντί α/β), η διαφορά των λογαρίθμων αλλάζει μόνο πρόσημο.
 
@@ -616,7 +616,7 @@ slug: cy7-identification-el
 - υπάρχει μεγάλη διακύμανση ακόμη και ανάμεσα σε ψάρια του ίδιου είδους ή
 - η ίδια η μέτρηση έχει μεγάλο σφάλμα.
 
-Επιπλέον, μια μέτρηση μπορεί να επηρεάζει πολλές αναλογίες. Για παράδειγμα, σε ένα ψάρι με λεπτό μίσχο, όλα τα μήκη που διαιρώ με το ύψος του μίσχου δίνουν μεγάλους λόγους, επειδή ο παρονομαστής είναι μικρός. Αν αντιμετώπιζα κάθε λόγο ως ανεξάρτητη ένδειξη, θα υπολόγιζα την ίδια διαφορά πολλές φορές. Γι’ αυτό λαμβάνω υπόψη τη συνδιακύμανση μέσα στις οικογένειες, δηλαδή το πόσο τείνουν να μεταβάλλονται μαζί τα επιμέρους μεγέθη. Έτσι υπολογίζεται <span id="cy7-mahalanobis">η απόσταση Mahalanobis</span> ([Wikipedia](https://en.wikipedia.org/wiki/Mahalanobis_distance), [Mahalanobis 1936](https://insa.nic.in/writereaddata/UpLoadedFiles/PINSA/Vol02_1936_1_Art05.pdf)).
+Επιπλέον, μια μέτρηση μπορεί να επηρεάζει πολλές αναλογίες. Για παράδειγμα, σε ένα ψάρι με λεπτό μίσχο, όλα τα μήκη που διαιρώ με το ύψος του μίσχου δίνουν μεγάλους λόγους, επειδή ο παρονομαστής είναι μικρός. Αν αντιμετώπιζα κάθε λόγο ως ανεξάρτητη ένδειξη, θα υπολόγιζα την ίδια διαφορά πολλές φορές. Γι’ αυτό λαμβάνω υπόψη τη συνδιακύμανση μέσα στις οικογένειες, δηλαδή το πόσο τείνουν να μεταβάλλονται μαζί τα επιμέρους μεγέθη. Έτσι υπολογίζεται <span id="cy7-mahalanobis">η απόσταση Mahalanobis</span> ([Wikipedia](https://en.wikipedia.org/wiki/Mahalanobis_distance#:~:text=The%20Mahalanobis%20distance%20is%20a%20measure,probability%20distribution%20D), [Mahalanobis 1936](https://insa.nic.in/writereaddata/UpLoadedFiles/PINSA/Vol02_1936_1_Art05.pdf)).
 
 Όταν έλειπε μια τιμή για κάποιο ψάρι (π.χ. είχε διπλωμένη ουρά ή δεν βρήκα στοιχεία για τον αριθμό των ακτίνων), υπολόγιζα τον μέσο όρο του είδους για το συγκεκριμένο μέγεθος από τις διαθέσιμες τιμές. Αν έλειπαν οι τιμές για ολόκληρο το είδος, υπολόγιζα τον αντίστοιχο μέσο όρο της οικογένειας από τα υπόλοιπα είδη. Για κάθε μέγεθος είχα τουλάχιστον μία τιμή από κάθε οικογένεια.
 
@@ -654,11 +654,11 @@ slug: cy7-identification-el
 
 Οι Καραγγίδες έρχονται πρώτοι και στους δύο προσανατολισμούς, με δείκτη 0.19 όταν η ράχη είναι πάνω και 0.12 όταν είναι κάτω. Ακολουθούν οι Πωματομίδες (0.76 και 0.65), οι Κεντρολοφίδες (0.90 και 0.81) και οι Γεμπυλίδες (0.90 και στις δύο θέσεις). Για τις άλλες έξι οικογένειες ο δείκτης είναι τουλάχιστον 0.97. Ο δείκτης εκφράζει πόσο ασυνήθιστες θα ήταν οι αναλογίες του CY_7 για κάθε οικογένεια. Δεν δίνει την πιθανότητα να ανήκει σε αυτήν.[^score]
 
-[^score]: Ο δείκτης είναι το κλάσμα των ψαριών μιας οικογένειας που αναμένεται να βρίσκονται πιο κοντά στον μέσο όρο της από ό,τι το CY_7. Για τον υπολογισμό του λαμβάνω υπόψη τον μέσο όρο και τη διακύμανση μεταξύ των ειδών της οικογένειας ([κατανομή χ²](https://en.wikipedia.org/wiki/Chi-squared_distribution)). Τιμή 0.90 σημαίνει λοιπόν ότι περίπου εννέα στα δέκα ψάρια της οικογένειας θα είχαν αναλογίες πιο κοντά στον μέσο όρο της. Τιμή 1 σημαίνει σχεδόν όλα.
+[^score]: Ο δείκτης είναι το κλάσμα των ψαριών μιας οικογένειας που αναμένεται να βρίσκονται πιο κοντά στον μέσο όρο της από ό,τι το CY_7. Για τον υπολογισμό του λαμβάνω υπόψη τον μέσο όρο και τη διακύμανση μεταξύ των ειδών της οικογένειας ([κατανομή χ²](https://en.wikipedia.org/wiki/Chi-squared_distribution#:~:text=is%20distributed%20according%20to%20the%20chi%2Dsquared%20distribution%20with%20k%20degrees%20of%20freedom)). Τιμή 0.90 σημαίνει λοιπόν ότι περίπου εννέα στα δέκα ψάρια της οικογένειας θα είχαν αναλογίες πιο κοντά στον μέσο όρο της. Τιμή 1 σημαίνει σχεδόν όλα.
 
 ## Οι αναλογίες των ψαριών σε ένα διάγραμμα
 
-Με την ανάλυση κύριων συνιστωσών ([PCA](https://en.wikipedia.org/wiki/Principal_component_analysis)) μπορώ να απεικονίσω σε δύο διαστάσεις τη σύγκριση που έκανα με 11 μεγέθη. Κάθε κουκκίδα αντιστοιχεί στον μέσο όρο ενός από τα 74 είδη αναφοράς. Στο ίδιο διάγραμμα φαίνεται και το CY_7. Χρησιμοποίησα την ίδια κλίμακα για κάθε μέγεθος όπως και στον [υπολογισμό της απόστασης Mahalanobis](#cy7-mahalanobis). Έτσι, ίσες αποστάσεις στο διάγραμμα αντιστοιχούν σε εξίσου μεγάλες διαφορές στις δύο διαστάσεις που απεικονίζονται. Μόνο για τις ανάγκες του διαγράμματος συμπλήρωσα κάθε τιμή που έλειπε με τον αντίστοιχο μέσο όρο της οικογένειας.
+Με την ανάλυση κύριων συνιστωσών ([PCA](https://en.wikipedia.org/wiki/Principal_component_analysis#:~:text=Principal%20component%20analysis%20%28PCA%29%20is%20a%20linear%20dimensionality%20reduction%20technique)) μπορώ να απεικονίσω σε δύο διαστάσεις τη σύγκριση που έκανα με 11 μεγέθη. Κάθε κουκκίδα αντιστοιχεί στον μέσο όρο ενός από τα 74 είδη αναφοράς. Στο ίδιο διάγραμμα φαίνεται και το CY_7. Χρησιμοποίησα την ίδια κλίμακα για κάθε μέγεθος όπως και στον [υπολογισμό της απόστασης Mahalanobis](#cy7-mahalanobis). Έτσι, ίσες αποστάσεις στο διάγραμμα αντιστοιχούν σε εξίσου μεγάλες διαφορές στις δύο διαστάσεις που απεικονίζονται. Μόνο για τις ανάγκες του διαγράμματος συμπλήρωσα κάθε τιμή που έλειπε με τον αντίστοιχο μέσο όρο της οικογένειας.
 
 <figure id="cy7-pca">
   <img src="media/cy7-identification/cy7-pca-el.svg" width="760" height="450" alt="Δύο διαγράμματα για τους δύο πιθανούς προσανατολισμούς. Τα 74 είδη διακρίνονται ανά οικογένεια με διαφορετικά χρώματα. Οι περισσότεροι Καραγγίδες συγκεντρώνονται χαμηλά, ενώ πιο πάνω τα σημεία των άλλων οικογενειών αναμειγνύονται. Και στις δύο θέσεις οι τρεις μετρήσεις του CY_7 βρίσκονται κοντά μεταξύ τους και κοντά στον μέσο όρο των Καραγγιδών.">
@@ -692,7 +692,7 @@ slug: cy7-identification-el
 
 ### Κέρμα 2€ για κλίμακα
 
-Για τη σύγκριση με τα άλλα ψάρια χρησιμοποιώ μόνο αναλογίες, οπότε δεν χρειάζομαι κλίμακα. Για να εκτιμήσω όμως πόσο μεγάλο ήταν το CY_7 χρειάζομαι χιλιοστά, και γι’ αυτό υπάρχει το κέρμα της φωτογραφίας 2. Η διάμετρός του είναι 25.75 mm ([ΕΚΤ](https://www.ecb.europa.eu/euro/coins/common/html/index.en.html)). Στη φωτογραφία μετρώ περίπου 500 εικονοστοιχεία οριζόντια και 487 κατακόρυφα, άρα οι διαστάσεις σε χιλιοστά έχουν αβεβαιότητα περίπου 2–3%. Χρησιμοποιώ την οριζόντια διάμετρο: σε κάθε χιλιοστό αντιστοιχούν 19.4 εικονοστοιχεία.
+Για τη σύγκριση με τα άλλα ψάρια χρησιμοποιώ μόνο αναλογίες, οπότε δεν χρειάζομαι κλίμακα. Για να εκτιμήσω όμως πόσο μεγάλο ήταν το CY_7 χρειάζομαι χιλιοστά, και γι’ αυτό υπάρχει το κέρμα της φωτογραφίας 2. Η διάμετρός του είναι 25.75 mm ([ΕΚΤ](https://www.ecb.europa.eu/euro/coins/common/html/index.en.html#:~:text=Diameter%20%28mm%29%3A%2025.75)). Στη φωτογραφία μετρώ περίπου 500 εικονοστοιχεία οριζόντια και 487 κατακόρυφα, άρα οι διαστάσεις σε χιλιοστά έχουν αβεβαιότητα περίπου 2–3%. Χρησιμοποιώ την οριζόντια διάμετρο: σε κάθε χιλιοστό αντιστοιχούν 19.4 εικονοστοιχεία.
 
 $$
 \ell_{\text{mm}} = \frac{\ell_{\text{px}}}{19.4}
@@ -762,15 +762,15 @@ $$
   <p>Η διάμεσος όλων των γνωστών ψαριών κάθε οικογένειας, με τη μικρότερη και τη μεγαλύτερη τιμή σε παρένθεση, με τη ράχη πάνω. Με τη ράχη κάτω καμία οικογένεια δεν αλλάζει περισσότερο από 1.5 cm. Άφησα έξω έναν <i>Καραγγοειδή τον οπλισμένο</i>, γιατί το κεφάλι και η ουρά του βρίσκονται σε δύο χωριστά φιλμ ακτινογραφίας.</p>
 </details>
 
-Είναι μικρό ψάρι. Πολλές από τις οικογένειες της κατάταξης φτάνουν σε πολύ μεγαλύτερα μεγέθη ([FAO](https://www.fao.org/4/y4162e/y4162e05.pdf), [FAO](https://www.fao.org/4/y4162e/y4162e55.pdf), [FAO](https://www.fao.org/4/t0539e/t0539e05.pdf)), μερικές όμως έχουν και είδη γύρω στα 15 cm, όπως ο Καραγγίδης *Δεκάπτερος ο στικτός* ([FAO](https://www.fao.org/4/y4162e/y4162e07.pdf), σ. 1446) και ο Γεμπυλίδης *Νεάλωτος ο τρίπους* ([FAO](https://www.fao.org/4/t0539e/t0539e06.pdf), σ. 32).
+Είναι μικρό ψάρι. Πολλές από τις οικογένειες της κατάταξης φτάνουν σε πολύ μεγαλύτερα μεγέθη ([FAO](https://www.fao.org/4/y4162e/y4162e05.pdf#page=2), [FAO](https://www.fao.org/4/y4162e/y4162e55.pdf)), μερικές όμως έχουν και είδη γύρω στα 15 cm, όπως ο Καραγγίδης *Δεκάπτερος ο στικτός* ([FAO](https://www.fao.org/4/y4162e/y4162e07.pdf#page=6), σ. 1446) και ο Γεμπυλίδης *Νεάλωτος ο τρίπους* ([FAO](https://www.fao.org/4/t0539e/t0539e06.pdf#page=9), σ. 32).
 
-Τα νεαρά ψάρια πεθαίνουν πολύ συχνότερα από τα ενήλικα: στα πρώτα στάδια της ζωής τους, ο ρυθμός θνησιμότητας των θαλάσσιων ψαριών πέφτει απότομα όσο μεγαλώνουν ([Houde 2008](https://doi.org/10.2960/J.v41.m634), εικ. 5). Ένα μικρό απολίθωμα μπορεί απλώς να είναι νεαρό ψάρι.
+Τα νεαρά ψάρια πεθαίνουν πολύ συχνότερα από τα ενήλικα: στα πρώτα στάδια της ζωής τους, ο ρυθμός θνησιμότητας των θαλάσσιων ψαριών πέφτει απότομα όσο μεγαλώνουν ([Houde 2008](https://journal.nafo.int/Portals/0/2008-2009/5-houde.pdf#page=7), εικ. 5). Ένα μικρό απολίθωμα μπορεί απλώς να είναι νεαρό ψάρι.
 
 ## Το περιβάλλον
 
-Το CY_7 προέρχεται από τον Σχηματισμό Πάχνας στην [Αλάσσα](../localities/alassa). Τα στρώματά του αποτέθηκαν κατά το Μέσο Μειόκαινο σε θαλάσσιο περιβάλλον που οι ερευνητές περιγράφουν ως «πελαγικό έως ημιπελαγικό» ([Wallaard κ.ά. 2023](https://www.palaeo-electronica.org/content/2023/3953-miocene-decapods-cyprus-anomura#:~:text=indicative%20of%20deposition%20in%20an%20open%2Dmarine%20to%20hemi%2Dpelagic%20environment)). Στα πετρώματα αυτά έχουν βρεθεί απολιθώματα ζώων της ανοιχτής θάλασσας, ανάμεσά τους πλαγκτονικά θαλάσσια σαλιγκάρια ([Janssen & Little 2010](https://doi.org/10.1111/j.1475-4983.2010.00993.x)) και ένας αργοναύτης ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf)). Από τους ωτολίθους τους γνωρίζουμε ότι υπήρχαν και μικρά ψάρια που ζούσαν σε μεγάλο βάθος, κυρίως Μυκτοφίδες και Βρεγμακεροτίδες ([Agathaggelou κ.ά. 2018](https://ipc5.sciencesconf.org/data/IPC5_Abstract_Book.pdf#page=1028)). Στην ίδια θέση κατέληξαν και ψάρια από τα ρηχά. Στην Αλάσσα έχουν βρεθεί σκελετοί από σακοράφες και σαρδέλες, καθώς και από σπαθόψαρα ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf)). Οι σακοράφες «ζουν συνήθως μόνο σε ρηχά νερά» ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=258)), ενώ οι ευρωπαϊκές σαρδέλες σχηματίζουν κοπάδια σε παράκτια νερά ([FAO](https://www.fao.org/4/ac482e/AC482E11.pdf#page=6)). Στην ίδια λάσπη, λοιπόν, θάφτηκαν τόσο ψάρια που ζούσαν κοντά στον πυθμένα όσο και ψάρια που κολυμπούσαν σε άλλα βάθη.
+Το CY_7 προέρχεται από τον Σχηματισμό Πάχνας στην [Αλάσσα](../localities/alassa). Τα στρώματά του αποτέθηκαν κατά το Μέσο Μειόκαινο σε θαλάσσιο περιβάλλον που οι ερευνητές περιγράφουν ως «πελαγικό έως ημιπελαγικό» ([Wallaard κ.ά. 2023](https://www.palaeo-electronica.org/content/2023/3953-miocene-decapods-cyprus-anomura#:~:text=indicative%20of%20deposition%20in%20an%20open%2Dmarine%20to%20hemi%2Dpelagic%20environment)). Στα πετρώματα αυτά έχουν βρεθεί απολιθώματα ζώων της ανοιχτής θάλασσας, ανάμεσά τους πλαγκτονικά θαλάσσια σαλιγκάρια ([Janssen & Little 2010](https://doi.org/10.1111/j.1475-4983.2010.00993.x)) και ένας αργοναύτης ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf)). Από τους ωτολίθους τους γνωρίζουμε ότι υπήρχαν και μικρά ψάρια που ζούσαν σε μεγάλο βάθος, κυρίως Μυκτοφίδες και Βρεγμακεροτίδες ([Agathaggelou κ.ά. 2018](https://ipc5.sciencesconf.org/data/IPC5_Abstract_Book.pdf#page=1035)). Στην ίδια θέση κατέληξαν και ψάρια από τα ρηχά. Στην Αλάσσα έχουν βρεθεί σκελετοί από σακοράφες και σαρδέλες, καθώς και από σπαθόψαρα ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf#page=2)). Οι σακοράφες «ζουν συνήθως μόνο σε ρηχά νερά» ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=258#:~:text=Usually%20limited%20to%20shallow%20water)), ενώ οι ευρωπαϊκές σαρδέλες σχηματίζουν κοπάδια σε παράκτια νερά ([FAO](https://www.fao.org/4/ac482e/AC482E11.pdf#page=6)). Στην ίδια λάσπη, λοιπόν, θάφτηκαν τόσο ψάρια που ζούσαν κοντά στον πυθμένα όσο και ψάρια που κολυμπούσαν σε άλλα βάθη.
 
-Ως τώρα δεν βρήκα δημοσιευμένη αναφορά σε Καραγγίδη από την Αλάσσα. Η παρουσία τους όμως θα ήταν εύλογη. Οι [Καραγγίδες](../tree/animalia/chordata/osteichthyes/actinopterygii/carangidae/carangidae) είναι «θηρευτές που κολυμπούν γρήγορα στα νερά πάνω από τους υφάλους και στην ανοιχτή θάλασσα» ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=314)). Αν ένα τέτοιο ψάρι πέθαινε πάνω από την υποθαλάσσια πλαγιά, θα μπορούσε να βυθιστεί και να θαφτεί στην ίδια λάσπη. Απολιθώματα Καραγγιδών έχουν βρεθεί σε μειοκαινικά στρώματα της υπόλοιπης Μεσογείου.[^pbdb]
+Ως τώρα δεν βρήκα δημοσιευμένη αναφορά σε Καραγγίδη από την Αλάσσα. Η παρουσία τους όμως θα ήταν εύλογη. Οι [Καραγγίδες](../tree/animalia/chordata/osteichthyes/actinopterygii/carangidae/carangidae) είναι «θηρευτές που κολυμπούν γρήγορα στα νερά πάνω από τους υφάλους και στην ανοιχτή θάλασσα» ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=314#:~:text=Fast%20swimming%20predators%20of%20the%20waters%20above%20the%20reef%20and%20in%20the%20open%20sea)). Αν ένα τέτοιο ψάρι πέθαινε πάνω από την υποθαλάσσια πλαγιά, θα μπορούσε να βυθιστεί και να θαφτεί στην ίδια λάσπη. Απολιθώματα Καραγγιδών έχουν βρεθεί σε μειοκαινικά στρώματα της υπόλοιπης Μεσογείου.[^pbdb]
 
 <figure>
   <picture>
@@ -780,7 +780,7 @@ $$
   <figcaption>Καραγγίδης σε κυνήγι στη θάλασσα του Μειοκαίνου - πιθανή απεικόνιση του CY_7. <small>Εικόνα από τεχνητή νοημοσύνη.</small></figcaption>
 </figure>
 
-Από τις επόμενες οικογένειες στην κατάταξη, οι Γεμπυλίδες και οι Κεντρολοφίδες ζουν σε βαθιά νερά ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=414), [FAO](https://www.fao.org/4/y4162e/y4162e55.pdf)), ενώ οι Πωματομίδες ζουν κοντά στις ακτές ([FAO](https://www.fao.org/4/y4162e/y4162e05.pdf#page=2)). Οι δύο πρώτες ταιριάζουν κάπως καλύτερα με το βάθος της λεκάνης, αλλά το περιβάλλον από μόνο του δεν αρκεί για να ξεχωρίσουμε τις υποψήφιες οικογένειες.
+Από τις επόμενες οικογένειες στην κατάταξη, οι Γεμπυλίδες και οι Κεντρολοφίδες ζουν σε βαθιά νερά ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=414#:~:text=Usually%20found%20in%20very%20deep%20waters), [FAO](https://www.fao.org/4/y4162e/y4162e55.pdf)), ενώ οι Πωματομίδες ζουν κοντά στις ακτές ([FAO](https://www.fao.org/4/y4162e/y4162e05.pdf#page=2)). Οι δύο πρώτες ταιριάζουν κάπως καλύτερα με το βάθος της λεκάνης, αλλά το περιβάλλον από μόνο του δεν αρκεί για να ξεχωρίσουμε τις υποψήφιες οικογένειες.
 
 [^pbdb]: Στη Βάση Δεδομένων Παλαιοβιολογίας (Paleobiology Database) αναζήτησα ευρήματα του Μειόκαινου για [Καραγγίδες](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Carangidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29), [Γεμπυλίδες](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Gempylidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29), [Κεντρολοφίδες](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Centrolophidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29) και [Πωματομίδες](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Pomatomidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29), ορίζοντας κατά προσέγγιση τα όρια της Μεσογείου. Για τους Πωματομίδες δεν βρήκα καταχώριση στην περιοχή. Η βάση όμως περιλαμβάνει μόλις [οκτώ καταχωρίσεις](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Pomatomidae) για την οικογένεια παγκοσμίως, οπότε δύσκολα βγαίνει συμπέρασμα από αυτή την απουσία.
 

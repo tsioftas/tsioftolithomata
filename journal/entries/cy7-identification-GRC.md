@@ -55,7 +55,7 @@ slug: cy7-identification-grc
 
 Τὸ σῶμα καὶ ἐγγὺς ἤδη τῆς οὐρᾶς ὑψηλόν ἐστιν, ἔπειτα δὲ ἐξαίφνης στενοῦται ἔνθα ἄρχεται ὁ τῆς οὐρᾶς μίσχος. Τὰ δὲ δύο μακρὰ πτερύγια, τό τε νωτιαῖον καὶ τὸ ἑδρικόν, μέχρι τοῦ μίσχου ἐξικνεῖται. Τὸ δ᾽ οὐραῖον πτερύγιον βαθὺν ἔχει τὸν μεταξὺ τῶν λοβῶν κόλπον. Πρὸ τοῦ ἑτέρου τῶν μακρῶν πτερυγίων τρεῖς γοῦν ἄκανθαι λεῖαι φαίνονται, χωρὶς τοῦ πτερυγίου. Ἴσως δὲ καὶ ἄλλαι ἦσαν ἐν τῷ νῦν ἐλλείποντι μέρει.
 
-Ἐπὶ δὲ τῆς οὐρᾶς ὁρῶ τινα πλακὶ μικρᾷ ἢ ἀσπιδίῳ ὅμοια· εἰ δὲ λεπίδες εἰσίν, οὐκ ἔχω σαφῶς εἰπεῖν. Εἰ γάρ εἰσι λεπίδες, σημεῖον τοῦτο ἂν εἴη Καραγγίδου· οἱ γὰρ [Καραγγίδαι](../tree/animalia/chordata/osteichthyes/actinopterygii/carangidae/carangidae) πολλάκις πλάκας ἀκανθώδεις ἔχουσι κατὰ τὴν πλαγίαν γραμμὴν τῆς οὐρᾶς ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Carangidae)).
+Ἐπὶ δὲ τῆς οὐρᾶς ὁρῶ τινα πλακὶ μικρᾷ ἢ ἀσπιδίῳ ὅμοια· εἰ δὲ λεπίδες εἰσίν, οὐκ ἔχω σαφῶς εἰπεῖν. Εἰ γάρ εἰσι λεπίδες, σημεῖον τοῦτο ἂν εἴη Καραγγίδου· οἱ γὰρ [Καραγγίδαι](../tree/animalia/chordata/osteichthyes/actinopterygii/carangidae/carangidae) πολλάκις πλάκας ἀκανθώδεις ἔχουσι κατὰ τὴν πλαγίαν γραμμὴν τῆς οὐρᾶς ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=314#:~:text=Scales%20along%20lateral%20line%20often%20modified%20into%20spiny%20scutes)).
 
 ## Ἡ πρώτη ταυτοποίησις
 
@@ -63,13 +63,13 @@ slug: cy7-identification-grc
 
 Τῷ δὲ Νοεμβρίῳ τοῦ ͵βκϛʹ ἔτους πάλιν ἐσκόπουν εἰ ἕκαστον τῶν ἐν τῇ συλλογῇ ὀρθῶς εἰς τὸ οἰκεῖον γένος τεταγμένον εἴη. Ὁ τεχνητὸς νοῦς συνηργεῖ μοι εἴς τε τὸ συλλέγειν τὰ μαρτύρια καὶ εἰς τὸ θαρρεῖν (ἵνα καὶ παίξω τι). Ὡς δ᾽ εἰς τὸ CY_7 ἦλθον, ἐπεθύμησα μαθεῖν ὅσα οἷόν τε εἴη ἐκ τῶν οὕτως εὖ σεσωσμένων.
 
-[^myfossil]: Ἐν τῷ [myFOSSIL](https://web.archive.org/web/2025/https://myfossil.org/) διὰ τοῦ διαδικτύου ἀλλήλοις διελέγοντο οἱ τὰ ἀπολιθώματα μελετῶντες, οἱ μὲν ἐρασταὶ τοῦ πράγματος, οἱ δὲ κατὰ τέχνην αὐτῷ χρώμενοι. Ἐπεμελεῖτο δὲ τοῦ ἔργου τὸ [Μουσεῖον Φυσικῆς Ἱστορίας τῆς Φλωρίδος](https://www.floridamuseum.ufl.edu/fossilproject/blog/the-fossil-project-personal-reflections-recognition-and-thanks/). Ἤρξατο τὸ ἔργον τῷ ͵βιδʹ ἔτει, τὰ χρήματα παρασχόντος τοῦ [Ἐθνικοῦ Ἱδρύματος Ἐπιστημῶν (NSF)](https://archive.news.ufl.edu/articles/2014/02/uf-receives-197-million-nsf-grant-to-develop-paleontology-network.html) τῶν Ἡνωμένων Πολιτειῶν. Τῷ δὲ Σεπτεμβρίῳ τοῦ ͵βιθʹ ἔπαυσε τὸ ἵδρυμα χρήματα παρέχον. Τὸ μουσεῖον διενοεῖτο μέχρι τοῦ ͵βκβʹ τὴν ἱστοσελίδα διατηρεῖν· νῦν δὲ οὐκέτι ἔστιν. Φεῦ.
+[^myfossil]: Ἐν τῷ [myFOSSIL](https://web.archive.org/web/2025/https://myfossil.org/) διὰ τοῦ διαδικτύου ἀλλήλοις διελέγοντο οἱ τὰ ἀπολιθώματα μελετῶντες, οἱ μὲν ἐρασταὶ τοῦ πράγματος, οἱ δὲ κατὰ τέχνην αὐτῷ χρώμενοι. Ἐπεμελεῖτο δὲ τοῦ ἔργου τὸ [Μουσεῖον Φυσικῆς Ἱστορίας τῆς Φλωρίδος](https://www.floridamuseum.ufl.edu/fossilproject/blog/the-fossil-project-personal-reflections-recognition-and-thanks/#:~:text=The%20funding%20from%20NSF%20officially%20came%20to%20an%20end%20on%2030%20September%202019&text=supported%20until%20at%20least%202022). Ἤρξατο τὸ ἔργον τῷ ͵βιδʹ ἔτει, τὰ χρήματα παρασχόντος τοῦ [Ἐθνικοῦ Ἱδρύματος Ἐπιστημῶν (NSF)](https://archive.news.ufl.edu/articles/2014/02/uf-receives-197-million-nsf-grant-to-develop-paleontology-network.html#:~:text=National%20Science%20Foundation%20grant%20to%20create%20a%20nationwide%20network%20of%20amateur%20and%20professional%20paleontologists) τῶν Ἡνωμένων Πολιτειῶν. Τῷ δὲ Σεπτεμβρίῳ τοῦ ͵βιθʹ ἔπαυσε τὸ ἵδρυμα χρήματα παρέχον. Τὸ μουσεῖον διενοεῖτο μέχρι τοῦ ͵βκβʹ τὴν ἱστοσελίδα διατηρεῖν· νῦν δὲ οὐκέτι ἔστιν. Φεῦ.
 
 ## Ποῦ τὰ νῶτα;
 
 Ἐν ἰχθύϊ ἀκεφάλῳ καὶ ἀπολελιθωμένῳ, οἷός ἐστιν οὗτος, ῥᾴδιον τὰ νῶτα γαστέρα νομίσαι.
 
-Σημεῖον παρέχει τὸ τῆς ῥάχεως ἄκρον. Ἐν γὰρ τοῖς Τελεοστέοις πρὸς τὰ νῶτα κάμπτεται, τὰ δ᾽ ὑπουραῖα ὀστᾶ ὑπ᾽ αὐτῷ κεῖται ([Cumplido καὶ ἄλλοι ͵βκʹ](https://pmc.ncbi.nlm.nih.gov/articles/PMC7268543), εἰκ. 2). Ἐν δὲ τῷ CY_7 ἄλλο μὲν δοκεῖ δηλοῦν ἡ ἑτέρα ὄψις, ἄλλο δὲ ἡ ἑτέρα· διὸ ἄδηλον ὅπῃ τέτραπται τὰ νῶτα.
+Σημεῖον παρέχει τὸ τῆς ῥάχεως ἄκρον. Ἐν γὰρ τοῖς Τελεοστέοις πρὸς τὰ νῶτα κάμπτεται, τὰ δ᾽ ὑπουραῖα ὀστᾶ ὑπ᾽ αὐτῷ κεῖται ([Cumplido καὶ ἄλλοι ͵βκʹ](https://pmc.ncbi.nlm.nih.gov/articles/PMC7268543#:~:text=The%20terminal%20compound%20centrum%20has%20a%20half%20hourglass%20shape,the%20base%20of%20the%20hypural%201), εἰκ. 2). Ἐν δὲ τῷ CY_7 ἄλλο μὲν δοκεῖ δηλοῦν ἡ ἑτέρα ὄψις, ἄλλο δὲ ἡ ἑτέρα· διὸ ἄδηλον ὅπῃ τέτραπται τὰ νῶτα.
 
 Ἐν μὲν τῇ τετάρτῃ φωτογραφίᾳ τὸ ἄκρον τῆς ῥάχεως *δοκεῖ* ἄνω ἐπιστρέφεσθαι, ὥστε τὰ νῶτα ἄνω ἂν εἴη:
 
@@ -102,7 +102,7 @@ slug: cy7-identification-grc
 
 **α. Τί φαίνεται ἐν ταῖς φωτογραφίαις.** Ἡ οὐρὰ εἰς δύο λοβοὺς ἐπὶ πολὺ διῄρηται. Τῶν δὲ πτερυγίων τῶν μέχρι τῆς οὐρᾶς ἐξικνουμένων τὸ μὲν ὑπὲρ τὴν ῥάχιν ἐστί, τὸ δ᾽ ὑπ᾽ αὐτήν. Τοῦ μὲν ἑτέρου μέρος ἐλλείπει, ὅσον δὲ σῴζεται τῷ ἀντικειμένῳ κατὰ τὸ σχῆμα ἔοικεν. Ἐν δὲ τῷ ἀκεραίῳ ὡς 22 ἀκτῖνας ἀριθμῶ· αὗται σχίζονται καὶ ἴσως ἐκ μικρῶν τμημάτων σύγκεινται. Πρὸ δὲ τούτου τοῦ πτερυγίου χωρὶς φαίνονται τρεῖς ἢ τέτταρες ἄκανθαι ἢ ἀκτῖνες.
 
-**β. Τίνες ἰχθύες ἐν τῇ Ἀλάσσῃ εὕρηνται.** Ἐξ ὧν πρῶτον ἀνέγνων, πλεῖστοι μὲν ἐν τῇ Ἀλάσσῃ εὕρηνται Συγγναθίδαι, σπανιώτεραι δὲ σαρδῖναι (Ἀλοσίδαι), σπανιώτεροι δὲ καὶ Τριχιουρίδαι ([Martill & Barker ͵βϛʹ](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf), σ. 1036).
+**β. Τίνες ἰχθύες ἐν τῇ Ἀλάσσῃ εὕρηνται.** Ἐξ ὧν πρῶτον ἀνέγνων, πλεῖστοι μὲν ἐν τῇ Ἀλάσσῃ εὕρηνται Συγγναθίδαι, σπανιώτεραι δὲ σαρδῖναι (Ἀλοσίδαι), σπανιώτεροι δὲ καὶ Τριχιουρίδαι ([Martill & Barker ͵βϛʹ](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf#page=2), σ. 1036).
 
 Οὗτοι δὲ οὐ πάνυ συμφωνοῦσι τοῖς ἐν τῷ ἀπολιθώματι ὁρωμένοις:
 - Οἱ Συγγναθίδαι λεπίδας σκληρὰς καὶ σχῆμα πρόμηκες ἔχουσιν<sup><a href="#cy7-src-syngnathidae" aria-label="Πηγαὶ περὶ Συγγναθιδῶν">13</a></sup>.
@@ -170,7 +170,7 @@ slug: cy7-identification-grc
     </tr>
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Pomatomus.svg" alt="" width="72"><span title="Πωματομίδαι">Πωματομίδαι</span><sup><a href="#cy7-src-pomatomidae" aria-label="Πηγαὶ περὶ Πωματομιδῶν">4</a></sup><span class="cy7-xray" title="Συνεκρίθη μετρήσεσιν"><span aria-hidden="true">●</span><span class="cy7-sr">Συνεκρίθη μετρήσεσιν</span></span></th>
-      <td><span class="cy7-case">Νῶτα ἄνω · νωτιαῖον</span><b aria-label="Ἁρμόζει">✓</b> Πρῶτον νωτιαῖον πτερύγιον χωριστὸν μετὰ σκληρῶν ἀκανθῶν. Τὸ δὲ δεύτερον μετὰ μιᾶς ἀκάνθης καὶ 12-27 μαλακῶν ἀκτίνων. Ἡ δὲ οὐρὰ δίκρα ἐστίν.</td>
+      <td><span class="cy7-case">Νῶτα ἄνω · νωτιαῖον</span><b aria-label="Ἁρμόζει">✓</b> Πρῶτον νωτιαῖον πτερύγιον χωριστὸν μετὰ σκληρῶν ἀκανθῶν. Τὸ δὲ δεύτερον μετὰ μιᾶς ἀκάνθης καὶ 13-28 μαλακῶν ἀκτίνων. Ἡ δὲ οὐρὰ δίκρα ἐστίν.</td>
       <td><span class="cy7-case">Νῶτα κάτω · ἑδρικόν</span><b aria-label="Ἀποκλείεται">✗</b> Οὐκ ἔχουσι δεύτερον ἑδρικὸν πτερύγιον χωριστόν.</td>
     </tr>
     <tr>
@@ -254,25 +254,25 @@ slug: cy7-identification-grc
   <summary>Πηγαὶ περὶ τῶν γνωρισμάτων</summary>
   <p>Περὶ τῶν ἑκάστης οἰκογενείας γνωρισμάτων ἐχρησάμην τῇ τε ἐν τῷ FishBase περιγραφῇ καὶ τῷ τοῦ FAO περὶ αὐτῆς συγγράμματι.</p>
   <ol>
-    <li id="cy7-src-carangidae"><b>Καραγγίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=314">FishBase</a> · <a href="https://www.fao.org/4/x2400e/x2400e51.pdf">FAO</a>.</li>
-    <li id="cy7-src-gempylidae"><b>Γεμπυλίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=414">FishBase</a> · <a href="https://www.fao.org/4/t0539e/t0539e05.pdf">FAO</a>.</li>
-    <li id="cy7-src-nomeidae"><b>Νομεΐδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=422">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e55.pdf#page=3">FAO</a>.</li>
-    <li id="cy7-src-pomatomidae"><b>Πωματομίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=311">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e05.pdf">FAO</a>.</li>
-    <li id="cy7-src-sparidae"><b>Σπαρίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=330">FishBase</a> · <a href="https://www.fao.org/4/e9163e/e9163e4h.pdf">FAO</a>.</li>
-    <li id="cy7-src-tetragonuridae"><b>Τετραγωνουρίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=424">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e56.pdf">FAO</a>.</li>
-    <li id="cy7-src-stromateidae"><b>Στρωματεΐδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=425">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e56.pdf#page=2">FAO</a>.</li>
-    <li id="cy7-src-centrolophidae"><b>Κεντρολοφίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=421">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e55.pdf">FAO</a>.</li>
-    <li id="cy7-src-bramidae"><b>Βραμίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=319">FishBase</a> · <a href="https://www.fao.org/4/y0770e/y0770e05.pdf">FAO</a>.</li>
-    <li id="cy7-src-polymixiidae"><b>Πολυμιξίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=238">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e24.pdf#page=9">FAO</a>.</li>
-    <li id="cy7-src-coryphaenidae"><b>Κορυφαινίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=315">FishBase</a> · <a href="https://www.fao.org/4/x2400e/x2400e50.pdf#page=8">FAO</a>.</li>
-    <li id="cy7-src-alosidae"><b>Ἀλοσίδαι</b> · <a href="https://biogeodb.stri.si.edu/sftep/en/thefishes/taxon/5973/on">Shorefishes of the Eastern Pacific, family diagnosis</a>.</li>
-    <li id="cy7-src-syngnathidae"><b>Συγγναθίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=258">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e42.pdf">FAO</a>.</li>
-    <li id="cy7-src-lampridae"><b>Λαμπρίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=222">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e24.pdf">FAO</a>.</li>
-    <li id="cy7-src-menidae"><b>Μηνίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=317">FishBase</a> · <a href="https://www.fao.org/4/y0770e/y0770e02.pdf">FAO</a>.</li>
-    <li id="cy7-src-trichiuridae"><b>Τριχιουρίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=415">FishBase</a> · <a href="https://www.fao.org/4/y0870e/y0870e35.pdf#page=1">FAO</a>.</li>
-    <li id="cy7-src-zeidae"><b>Ζεΐδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=249">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e41.pdf#page=5">FAO</a>.</li>
-    <li id="cy7-src-caproidae"><b>Καπροΐδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=252">FishBase</a> · <a href="https://www.fao.org/4/t0438f/T0438F04.pdf#page=6">FAO</a>.</li>
-    <li id="cy7-src-scombridae"><b>Σκομβρίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=416">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e52.pdf">FAO</a>.</li>
+    <li id="cy7-src-carangidae"><b>Καραγγίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=314#:~:text=Large%20juveniles%20and%20adults%20with%202%20dorsal%20fins,Widely%20forked%20caudal%20fin">FishBase</a> · <a href="https://www.fao.org/4/x2400e/x2400e51.pdf">FAO</a>.</li>
+    <li id="cy7-src-gempylidae"><b>Γεμπυλίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=414#:~:text=Body%20elongate%3B%20compressed,Caudal%20fin%20present">FishBase</a> · <a href="https://www.fao.org/4/t0539e/t0539e05.pdf">FAO</a>.</li>
+    <li id="cy7-src-nomeidae"><b>Νομεΐδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=422#:~:text=First%20dorsal%20fin%20with%209%2D12%20slender%20spines,soft%20rays%2014%2D30">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e55.pdf#page=3">FAO</a>.</li>
+    <li id="cy7-src-pomatomidae"><b>Πωματομίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=311#:~:text=Dorsal%20fins%202%3B%20D1%207%2D8%20spines,13%2D28%20soft%20rays">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e05.pdf">FAO</a>.</li>
+    <li id="cy7-src-sparidae"><b>Σπαρίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=330#:~:text=Dorsal%20fin%20usually%20having%2010%2D13%20spines,soft%20rays%208%2D14">FishBase</a> · <a href="https://www.fao.org/4/e9163e/e9163e4h.pdf">FAO</a>.</li>
+    <li id="cy7-src-tetragonuridae"><b>Τετραγωνουρίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=424#:~:text=Spinous%20dorsal%20fin%20with%2010%2D20%20short%20spines,soft%20rays%2010%2D16">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e56.pdf">FAO</a>.</li>
+    <li id="cy7-src-stromateidae"><b>Στρωματεΐδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=425#:~:text=Continuous%20dorsal%20fin,soft%20rays%2030%2D50">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e56.pdf#page=2">FAO</a>.</li>
+    <li id="cy7-src-centrolophidae"><b>Κεντρολοφίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=421#:~:text=Continuous%20dorsal%20fin,usually%203%20of%20which%20are%20spines">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e55.pdf">FAO</a>.</li>
+    <li id="cy7-src-bramidae"><b>Βραμίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=319#:~:text=Dorsal%20fin%20extending%20over%20length%20of%20body%20in%20some,anal%20spines%20lost">FishBase</a> · <a href="https://www.fao.org/4/y0770e/y0770e05.pdf">FAO</a>.</li>
+    <li id="cy7-src-polymixiidae"><b>Πολυμιξίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=238#:~:text=Continuous%20dorsal%20fin%3B%204%2D6%20spines,13%2D17%20soft%20rays">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e24.pdf#page=9">FAO</a>.</li>
+    <li id="cy7-src-coryphaenidae"><b>Κορυφαινίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=315#:~:text=The%20single%20dorsal%20fin%20originates%20on%20the%20head,Deeply%20forked%20caudal%20fin">FishBase</a> · <a href="https://www.fao.org/4/x2400e/x2400e50.pdf#page=8">FAO</a>.</li>
+    <li id="cy7-src-alosidae"><b>Ἀλοσίδαι</b> · <a href="https://biogeodb.stri.si.edu/sftep/en/thefishes/taxon/5973/on#:~:text=dorsal%20fin%20single%2C%20over%20the%20middle%20of%20the%20body,its%20origin%20well%20behind%20dorsal%20fin%20base">Shorefishes of the Eastern Pacific, family diagnosis</a>.</li>
+    <li id="cy7-src-syngnathidae"><b>Συγγναθίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=258#:~:text=A%20series%20of%20bony%20rings%20encloses%20elongate%20body,Some%20without%20caudal%20fin">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e42.pdf">FAO</a>.</li>
+    <li id="cy7-src-lampridae"><b>Λαμπρίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=222#:~:text=Dorsal%20fin%20long%2C%20usually%20with%2050%2D55%20rays,Pelvic%20fin%20with%2015%2D17%20rays">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e24.pdf">FAO</a>.</li>
+    <li id="cy7-src-menidae"><b>Μηνίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=317#:~:text=Disclike%20body,First%20pelvic%20fin%20ray%20in%20adult%20very%20elongated">FishBase</a> · <a href="https://www.fao.org/4/y0770e/y0770e02.pdf">FAO</a>.</li>
+    <li id="cy7-src-trichiuridae"><b>Τριχιουρίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=415#:~:text=Dorsal%20fin%20very%20long,Caudal%20fin%20small%2C%20if%20present">FishBase</a> · <a href="https://www.fao.org/4/y0870e/y0870e35.pdf#page=1">FAO</a>.</li>
+    <li id="cy7-src-zeidae"><b>Ζεΐδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=249#:~:text=Dorsal%20fins%202%3B%20D1%207%2D10%20spines,20%2D39%20soft%20rays">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e41.pdf#page=5">FAO</a>.</li>
+    <li id="cy7-src-caproidae"><b>Καπροΐδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=252#:~:text=Rounded%20caudal%20fin">FishBase</a> · <a href="https://www.fao.org/4/t0438f/T0438F04.pdf#page=6">FAO</a>.</li>
+    <li id="cy7-src-scombridae"><b>Σκομβρίδαι</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=416#:~:text=The%202%20dorsal%20fins%20separate,finlets%20behind%20second%20dorsal%20and%20anal%20fins">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e52.pdf">FAO</a>.</li>
   </ol>
 </details>
 
@@ -290,7 +290,7 @@ slug: cy7-identification-grc
 <div class="cy7-metric cy7-marks">
 <div>
 
-**Ἡ ῥάχις.** Τὸ **Τ** κεῖται ἔνθα ὁ ἔσχατος σπόνδυλος δοκεῖ τελευτᾶν καὶ τὰ ὑπουραῖα ὀστᾶ ἄρχεσθαι. Πλατέα δὲ ταῦτα καὶ ῥιπίδι ἀναπεπταμένῃ ὅμοια ([Cumplido καὶ ἄλλοι ͵βκʹ](https://pmc.ncbi.nlm.nih.gov/articles/PMC7268543), εἰκ. 2). Ἀπὸ τοῦ Τ πρὸς τὴν κεφαλὴν προϊὼν ἐσήμανα τὰ τῶν σπονδύλων ἄρθρα ὅσα διακρῖναι ἐδυνάμην.
+**Ἡ ῥάχις.** Τὸ **Τ** κεῖται ἔνθα ὁ ἔσχατος σπόνδυλος δοκεῖ τελευτᾶν καὶ τὰ ὑπουραῖα ὀστᾶ ἄρχεσθαι. Πλατέα δὲ ταῦτα καὶ ῥιπίδι ἀναπεπταμένῃ ὅμοια ([Cumplido καὶ ἄλλοι ͵βκʹ](https://pmc.ncbi.nlm.nih.gov/articles/PMC7268543#:~:text=The%20terminal%20compound%20centrum%20has%20a%20half%20hourglass%20shape,the%20base%20of%20the%20hypural%201), εἰκ. 2). Ἀπὸ τοῦ Τ πρὸς τὴν κεφαλὴν προϊὼν ἐσήμανα τὰ τῶν σπονδύλων ἄρθρα ὅσα διακρῖναι ἐδυνάμην.
 
 </div>
 <figure><img src="media/cy7-identification/cy7-marks-backbone.svg" width="640" height="394" alt="Στιγμαὶ λευκαὶ τὰ ἄρθρα τῆς ῥάχεως ἐν ἀμφοτέροις τοῖς τοῦ λίθου μέρεσι δηλοῦσιν. Σκιὰ περὶ ἑκάστην στιγμὴν δείκνυσι πόσον αἱ μετρήσεις διαφέρουσιν. Ἐν δὲ τῇ μείζονι εἰκόνι φαίνεται τό τε Τ καὶ τὰ δύο πρῶτα ἄρθρα."><figcaption>Αἱ ἀρθρώσεις τῆς ῥάχεως καὶ τὸ Τ.</figcaption></figure>
@@ -436,7 +436,7 @@ slug: cy7-identification-grc
 
 ### Πῶς τὸ ὕψος τοῦ μίσχου ἐμέτρησα
 
-Οἱ ἰχθυολόγοι καὶ τῷ ὕψει τοῦ μίσχου τῆς οὐρᾶς χρῶνται πρὸς τὴν τῶν ἰχθύων σύγκρισιν. Ὕψος δὲ λέγω τὸ μεταξὺ τῆς ἄνω καὶ τῆς κάτω πλευρᾶς διάστημα. Ἐπεὶ δὲ οὐ πανταχοῦ ἴσον ἐστίν, μετροῦμεν ᾗ στενώτατος ὁ μίσχος ([MorFishJ](https://mattiaghilardi.github.io/MorFishJ_manual/main_traits.html)).
+Οἱ ἰχθυολόγοι καὶ τῷ ὕψει τοῦ μίσχου τῆς οὐρᾶς χρῶνται πρὸς τὴν τῶν ἰχθύων σύγκρισιν. Ὕψος δὲ λέγω τὸ μεταξὺ τῆς ἄνω καὶ τῆς κάτω πλευρᾶς διάστημα. Ἐπεὶ δὲ οὐ πανταχοῦ ἴσον ἐστίν, μετροῦμεν ᾗ στενώτατος ὁ μίσχος ([MorFishJ](https://mattiaghilardi.github.io/MorFishJ_manual/main_traits.html#:~:text=narrowest%20point%20of%20the%20caudal%20peduncle)).
 
 Χαλεπὸν δὲ μόνῃ τῇ ὄψει εὑρεῖν ᾗ στενώτατός ἐστιν ὁ μίσχος. Διὸ καθ᾽ ἑκατέραν πλευρὰν πολλὰ σημεῖα θέμενος τὰ ἐφεξῆς εὐθείαις συνῆψα. Ὁ δὲ ὑπολογιστὴς τὸ μεταξὺ τῶν πλευρῶν διάστημα κατὰ τετρακοσίους μάλιστα τόπους ἐμέτρησεν.
 
@@ -451,7 +451,7 @@ slug: cy7-identification-grc
 
 ### Τὰ μέτρα τῆς συγκρίσεως
 
-Ἰχθῦς οὐκ ἴσους τὸ μέγεθος παραβάλλων ἐδεόμην κοινῆς μονάδος. Ἐν δὲ τῷ CY_7 ἡ κεφαλὴ οὐ σῴζεται, ὥστε οὐκ ἐδυνάμην τῷ μήκει τοῦ σώματος χρῆσθαι, ὥσπερ οἱ ἰχθυολόγοι εἰώθασιν. Διὸ διεῖλον τὰ μήκη τῷ ὕψει τοῦ μίσχου τῆς οὐρᾶς (h) ἑκάστου ἰχθύος. Λόγοις δὲ πρὸς τὸ ὕψος τοῦ μίσχου καὶ οἱ ἰχθυολόγοι χρῶνται, οἷον τῷ ὕψει τοῦ οὐραίου πτερυγίου πρὸς τὸ ὕψος τοῦ μίσχου ([Myers καὶ ἄλλοι ͵βκαʹ](https://doi.org/10.1002/ece3.7871)) ἢ τῷ ὕψει τοῦ μίσχου πρὸς τὸ μῆκος αὐτοῦ ([Lv καὶ ἄλλοι ͵βκϛʹ](https://doi.org/10.3897/zookeys.1268.173139)). Τὸ δὲ κοινὴν μονάδα αὐτὸ ποιῆσαι πάντων τῶν μηκῶν ἐμὴ ἐπίνοιά ἐστιν.
+Ἰχθῦς οὐκ ἴσους τὸ μέγεθος παραβάλλων ἐδεόμην κοινῆς μονάδος. Ἐν δὲ τῷ CY_7 ἡ κεφαλὴ οὐ σῴζεται, ὥστε οὐκ ἐδυνάμην τῷ μήκει τοῦ σώματος χρῆσθαι, ὥσπερ οἱ ἰχθυολόγοι εἰώθασιν. Διὸ διεῖλον τὰ μήκη τῷ ὕψει τοῦ μίσχου τῆς οὐρᾶς (h) ἑκάστου ἰχθύος. Λόγοις δὲ πρὸς τὸ ὕψος τοῦ μίσχου καὶ οἱ ἰχθυολόγοι χρῶνται, οἷον τῷ ὕψει τοῦ οὐραίου πτερυγίου πρὸς τὸ ὕψος τοῦ μίσχου ([Myers καὶ ἄλλοι ͵βκαʹ](https://onlinelibrary.wiley.com/doi/10.1002/ece3.7871#:~:text=CFd%2FCPd,reduction%20of%20drag)) ἢ τῷ ὕψει τοῦ μίσχου πρὸς τὸ μῆκος αὐτοῦ ([Lv καὶ ἄλλοι ͵βκϛʹ](https://zookeys.pensoft.net/article/173139/#:~:text=Caudal%2Dpeduncle%20depth%20%28%25%20caudal%2Dpeduncle%20of%20length%29)). Τὸ δὲ κοινὴν μονάδα αὐτὸ ποιῆσαι πάντων τῶν μηκῶν ἐμὴ ἐπίνοιά ἐστιν.
 
 <div class="cy7-metric" id="cy7-m-stalk-length">
 <div>
@@ -498,7 +498,7 @@ slug: cy7-identification-grc
 <div class="cy7-metric" id="cy7-m-tail-height">
 <div>
 
-**Τὸ ὕψος τοῦ οὐραίου πτερυγίου.** Ἐμέτρησα αὐτὸ ἀπὸ τοῦ ἄνω μέχρι τοῦ κάτω ἄκρου τοῦ περιγράμματος, καθέτως πρὸς τὸν ἄξονα. Διεῖλον δὲ αὐτὸ τῷ ὕψει τοῦ μίσχου ([ὕψος πτερυγίου πρὸς ὕψος μίσχου, Myers καὶ ἄλλοι ͵βκαʹ, πίν. 1](https://doi.org/10.1002/ece3.7871)).
+**Τὸ ὕψος τοῦ οὐραίου πτερυγίου.** Ἐμέτρησα αὐτὸ ἀπὸ τοῦ ἄνω μέχρι τοῦ κάτω ἄκρου τοῦ περιγράμματος, καθέτως πρὸς τὸν ἄξονα. Διεῖλον δὲ αὐτὸ τῷ ὕψει τοῦ μίσχου ([ὕψος πτερυγίου πρὸς ὕψος μίσχου, Myers καὶ ἄλλοι ͵βκαʹ, πίν. 1](https://onlinelibrary.wiley.com/doi/10.1002/ece3.7871#:~:text=CFd%2FCPd,reduction%20of%20drag)).
 
 <div class="cy7-formula"><math display="block"><mrow><mfrac><mi>H</mi><mi>h</mi></mfrac></mrow></math></div>
 
@@ -603,7 +603,7 @@ slug: cy7-identification-grc
   </table>
 </details>
 
-[^tem]: Τοῦτο τεχνικὸν σφάλμα μετρήσεως καλεῖται ([Perini καὶ ἄλλοι ͵βεʹ](https://doi.org/10.1590/S1517-86922005000100009)). Τὸ δὲ ἥμισυ τοῦ μέσου ὅρου λαμβάνω διότι ἑκατέρα τῶν δύο μετρήσεων συμβάλλεταί τι πρὸς τὴν διαφοράν. Οὕτω τὸ τῆς μιᾶς μετρήσεως σφάλμα λογίζομαι, τῇ αὐτῇ μονάδι χρώμενος ᾗ καὶ τὸ μέγεθος ἐμέτρησα.
+[^tem]: Τοῦτο τεχνικὸν σφάλμα μετρήσεως καλεῖται ([Perini καὶ ἄλλοι ͵βεʹ](https://www.scielo.br/j/rbme/a/QvRGJGxRTYJKhSPNMxRk7KQ/?lang=en#:~:text=technical%20error%20of%20measurement%20%28TEM%29)). Τὸ δὲ ἥμισυ τοῦ μέσου ὅρου λαμβάνω διότι ἑκατέρα τῶν δύο μετρήσεων συμβάλλεταί τι πρὸς τὴν διαφοράν. Οὕτω τὸ τῆς μιᾶς μετρήσεως σφάλμα λογίζομαι, τῇ αὐτῇ μονάδι χρώμενος ᾗ καὶ τὸ μέγεθος ἐμέτρησα.
 
 [^log]: Ἐκ τῆς τῶν λογαρίθμων διαφορᾶς ὡς ἔγγιστα γιγνώσκομεν πόσῳ ἐπὶ τοῖς ἑκατὸν ὁ εἷς ἀριθμὸς τοῦ ἑτέρου διαφέρει ([Törnqvist καὶ ἄλλοι ͵αϡπεʹ](https://doi.org/10.1080/00031305.1985.10479385)). Οἷον ἀντὶ τοῦ 0.050 γράφω 5% ἐν τοῖς πίναξιν. Ὅσῳ δ᾽ ἔλαττον τὸ σφάλμα, τοσούτῳ ἀκριβέστερον τοῦτο. Ἐπὶ γοῦν τοῦ μεγίστου τῶν ἐν τῷ πίνακι σφαλμάτων (18%) οἱ ἀληθεῖς ὅροι εἰσὶν ὡς −16% καὶ +19%. Ἐὰν δὲ τοὺς λόγους ἀντιστρέψω (β/α ἀντὶ α/β), τῆς τῶν λογαρίθμων διαφορᾶς τὸ μὲν μέγεθος μένει, τὸ δὲ πρόσημον μεταβάλλεται.
 
@@ -616,7 +616,7 @@ slug: cy7-identification-grc
 - ἢ ἐὰν καὶ οἱ τοῦ αὐτοῦ εἴδους ἰχθύες πολὺ διαφέρωσιν ἀλλήλων,
 - ἢ ἐὰν αὐτὴ ἡ μέτρησις μέγα σφάλμα ἔχῃ.
 
-Ἐξ ἑνὸς δὲ μέτρου πλείους ἐνίοτε λόγοι ἤρτηνται. Οἷον, εἰ λεπτὸς ὁ μίσχος, πάντες οἱ τῶν μηκῶν πρὸς τὸ ὕψος αὐτοῦ λόγοι μεγάλοι γίγνονται διὰ τὴν αὐτὴν αἰτίαν. Εἰ οὖν ἕκαστον λόγον χωρὶς ἐλογιζόμην, πολλάκις ἂν τὴν αὐτὴν διαφορὰν ἐλογιζόμην. Διὸ συνελογισάμην τὴν συνδιακύμανσιν, τουτέστι καθ᾽ ὅσον τὰ μέτρα ἐν ἑκάστῃ οἰκογενείᾳ ἅμα μεταβάλλεται. Οὕτω τὴν κοινὴν διαφορὰν ἅπαξ μόνον λογίζομαι. Τὸ δὲ τοιοῦτον διάστημα καλεῖται <span id="cy7-mahalanobis">διάστημα Mahalanobis</span> ([Wikipedia](https://en.wikipedia.org/wiki/Mahalanobis_distance), [Mahalanobis ͵αϡλϛʹ](https://insa.nic.in/writereaddata/UpLoadedFiles/PINSA/Vol02_1936_1_Art05.pdf)).
+Ἐξ ἑνὸς δὲ μέτρου πλείους ἐνίοτε λόγοι ἤρτηνται. Οἷον, εἰ λεπτὸς ὁ μίσχος, πάντες οἱ τῶν μηκῶν πρὸς τὸ ὕψος αὐτοῦ λόγοι μεγάλοι γίγνονται διὰ τὴν αὐτὴν αἰτίαν. Εἰ οὖν ἕκαστον λόγον χωρὶς ἐλογιζόμην, πολλάκις ἂν τὴν αὐτὴν διαφορὰν ἐλογιζόμην. Διὸ συνελογισάμην τὴν συνδιακύμανσιν, τουτέστι καθ᾽ ὅσον τὰ μέτρα ἐν ἑκάστῃ οἰκογενείᾳ ἅμα μεταβάλλεται. Οὕτω τὴν κοινὴν διαφορὰν ἅπαξ μόνον λογίζομαι. Τὸ δὲ τοιοῦτον διάστημα καλεῖται <span id="cy7-mahalanobis">διάστημα Mahalanobis</span> ([Wikipedia](https://en.wikipedia.org/wiki/Mahalanobis_distance#:~:text=The%20Mahalanobis%20distance%20is%20a%20measure,probability%20distribution%20D), [Mahalanobis ͵αϡλϛʹ](https://insa.nic.in/writereaddata/UpLoadedFiles/PINSA/Vol02_1936_1_Art05.pdf)).
 
 Εἴ τις τιμὴ καθ᾽ ἕνα ἰχθὺν ἔλειπεν, ὅτι τὸ οὐραῖον πτερύγιον συνεπτυγμένον ἦν ἢ τὸ πλῆθος τῶν ἀκτίνων οὐχ εὕρητο, τὸν τοῦ εἴδους μέσον ὅρον ἐκ τῶν λοιπῶν ἰχθύων ἐλάμβανον. Εἰ δὲ παρ᾽ ὅλῳ τῷ εἴδει τοῦτο τὸ μέτρον ἔλειπεν, ἐκ τῶν λοιπῶν εἰδῶν τὸν τῆς οἰκογενείας μέσον ὅρον τούτου τοῦ μέτρου ἐλογιζόμην. Οὐδὲν δὲ μέτρον καθ᾽ ὅλην οἰκογένειαν ἔλειπεν.
 
@@ -654,11 +654,11 @@ slug: cy7-identification-grc
 
 Καθ᾽ ἑκατέραν θέσιν ἐλάχιστον εὑρίσκω τὸ πρὸς τοὺς Καραγγίδας διάστημα. Ὁ βαθμὸς αὐτῶν ἐστι 0.19 μὲν εἰ τὰ νῶτα ἄνω ἐστίν, 0.12 δὲ εἰ κάτω. Δεύτεροι δ᾽ εἰσὶν οἱ Πωματομίδαι (0.76 καὶ 0.65)· ἔπειτα οἱ Κεντρολοφίδαι (0.90 καὶ 0.81) καὶ οἱ Γεμπυλίδαι (0.90 καθ᾽ ἑκατέραν θέσιν). Ἐπὶ δὲ τῶν λοιπῶν ἓξ ὁ βαθμὸς οὐκ ἐλάττων ἐστὶ τοῦ 0.97. Οὐ τὴν πιθανότητα τοῦ ἐκ τῆς οἰκογενείας εἶναι τὸν ἰχθὺν μετρῶ, ἀλλὰ τὸ πόσον αἱ τοῦ ἰχθύος ἀναλογίαι διαφέρουσι τῶν ἐν ἑκάστῃ οἰκογενείᾳ συνήθων.[^score]
 
-[^score]: Ὁ βαθμὸς δηλοῖ πόστον μέρος τῶν τῆς οἰκογενείας ἰχθύων εἰκὸς ἐγγύτερον εἶναι τοῦ μέσου ὅρου ἢ τὸ CY_7. Πρὸς τοῦτο λογίζομαι αὐτόν τε τὸν μέσον ὅρον καὶ ὅσον ἀλλήλων διαφέρει τὰ εἴδη ([κατανομὴ χ²](https://en.wikipedia.org/wiki/Chi-squared_distribution)). Ἐὰν μὲν οὖν ὁ βαθμὸς ᾖ 0.90, ἐννέα μάλιστα ἐκ τῶν δέκα ἰχθύων ἐγγύτερον ἂν εἶεν τοῦ μέσου ὅρου ἢ τὸ CY_7, ἐὰν δὲ 1, σχεδὸν πάντες.
+[^score]: Ὁ βαθμὸς δηλοῖ πόστον μέρος τῶν τῆς οἰκογενείας ἰχθύων εἰκὸς ἐγγύτερον εἶναι τοῦ μέσου ὅρου ἢ τὸ CY_7. Πρὸς τοῦτο λογίζομαι αὐτόν τε τὸν μέσον ὅρον καὶ ὅσον ἀλλήλων διαφέρει τὰ εἴδη ([κατανομὴ χ²](https://en.wikipedia.org/wiki/Chi-squared_distribution#:~:text=is%20distributed%20according%20to%20the%20chi%2Dsquared%20distribution%20with%20k%20degrees%20of%20freedom)). Ἐὰν μὲν οὖν ὁ βαθμὸς ᾖ 0.90, ἐννέα μάλιστα ἐκ τῶν δέκα ἰχθύων ἐγγύτερον ἂν εἶεν τοῦ μέσου ὅρου ἢ τὸ CY_7, ἐὰν δὲ 1, σχεδὸν πάντες.
 
 ## Τὰ εἴδη ἐν ἐπιπέδῳ
 
-Τὰ 74 εἴδη καὶ τὸ CY_7 κατὰ 11 μὲν διαστάσεις συνέκρινα, δείκνυμι δὲ ἐν ἑνὶ ἐπιπέδῳ διὰ τῆς ἀναλύσεως τῶν κυρίων συνιστωσῶν ([PCA](https://en.wikipedia.org/wiki/Principal_component_analysis)). Ἑκάστου εἴδους τὸν μέσον ὅρον μία στιγμὴ δηλοῖ. Τῇ αὐτῇ δὲ κλίμακι ἐχρησάμην ἐφ᾽ ἑκάστου μέτρου ᾗ καὶ ἐν τῷ [λογισμῷ τοῦ διαστήματος Mahalanobis](#cy7-mahalanobis), ὥστε ταῖς ἴσαις ἐν τῷ ἐπιπέδῳ ἀποστάσεσιν ἴσας διαφορὰς ἐν τῇ προβολῇ ἀντιστοιχεῖν. Τῆς δ᾽ εἰκόνος ἕνεκα ἀντὶ τῶν ἐλλειπουσῶν τιμῶν τοὺς τῶν οἰκείων οἰκογενειῶν μέσους ὅρους ἔθηκα.
+Τὰ 74 εἴδη καὶ τὸ CY_7 κατὰ 11 μὲν διαστάσεις συνέκρινα, δείκνυμι δὲ ἐν ἑνὶ ἐπιπέδῳ διὰ τῆς ἀναλύσεως τῶν κυρίων συνιστωσῶν ([PCA](https://en.wikipedia.org/wiki/Principal_component_analysis#:~:text=Principal%20component%20analysis%20%28PCA%29%20is%20a%20linear%20dimensionality%20reduction%20technique)). Ἑκάστου εἴδους τὸν μέσον ὅρον μία στιγμὴ δηλοῖ. Τῇ αὐτῇ δὲ κλίμακι ἐχρησάμην ἐφ᾽ ἑκάστου μέτρου ᾗ καὶ ἐν τῷ [λογισμῷ τοῦ διαστήματος Mahalanobis](#cy7-mahalanobis), ὥστε ταῖς ἴσαις ἐν τῷ ἐπιπέδῳ ἀποστάσεσιν ἴσας διαφορὰς ἐν τῇ προβολῇ ἀντιστοιχεῖν. Τῆς δ᾽ εἰκόνος ἕνεκα ἀντὶ τῶν ἐλλειπουσῶν τιμῶν τοὺς τῶν οἰκείων οἰκογενειῶν μέσους ὅρους ἔθηκα.
 
 <figure id="cy7-pca">
   <img src="media/cy7-identification/cy7-pca-grc.svg" width="760" height="450" alt="Δύο διαγράμματα τῶν 74 εἰδῶν, ἄλλῳ χρώματι ἑκάστης οἰκογενείας δηλουμένης. Τὰ νῶτα ἐν μὲν τῷ ἑτέρῳ ἄνω ὑπεθέμην εἶναι, ἐν δὲ τῷ ἑτέρῳ κάτω. Αἱ πλεῖσται τῶν Καραγγιδῶν στιγμαὶ ἀθρόαι κάτω κεῖνται, αἱ δὲ τῶν ἄλλων οἰκογενειῶν ἀνωτέρω ἀναμίξ. Ἀμφοτέρως αἱ τρεῖς τοῦ CY_7 μετρήσεις ἐγγὺς ἀλλήλων καὶ τοῦ τῶν Καραγγιδῶν μέσου ὅρου κεῖνται.">
@@ -692,7 +692,7 @@ slug: cy7-identification-grc
 
 ### Τὸ δίευρον ὡς μέτρον
 
-Πρὸς μὲν τὴν τῶν ἄλλων ἰχθύων σύγκρισιν τοῖς τῶν μηκῶν λόγοις μόνοις χρῶμαι, ὥστε οὐδὲν δεῖ μέτρου. Ἵνα δὲ εἴπω πηλίκος ἦν ὁ ἰχθύς, χιλιοστῶν δεῖ, καὶ διὰ τοῦτο ἐν τῇ δευτέρᾳ φωτογραφίᾳ δίευρον νόμισμα κεῖται. Ἡ διάμετρος αὐτοῦ 25.75 χιλιοστὰ τοῦ μέτρου ἐστίν ([ΕΚΤ](https://www.ecb.europa.eu/euro/coins/common/html/index.en.html)). Ἐν δὲ τῇ εἰκόνι ὁριζοντίως μὲν ὡς 500 εἰκονοστοιχεῖα ἀριθμῶ κατὰ διάμετρον, καθέτως δὲ 487, ὥστε τὰ ἐν χιλιοστοῖς μήκη σφάλμα ὡς 2–3% ἔχει. Τῇ ὁριζοντίᾳ διαμέτρῳ χρῶμαι· 19.4 εἰκονοστοιχεῖα ἑνὶ χιλιοστῷ ἴσα ἐστίν.
+Πρὸς μὲν τὴν τῶν ἄλλων ἰχθύων σύγκρισιν τοῖς τῶν μηκῶν λόγοις μόνοις χρῶμαι, ὥστε οὐδὲν δεῖ μέτρου. Ἵνα δὲ εἴπω πηλίκος ἦν ὁ ἰχθύς, χιλιοστῶν δεῖ, καὶ διὰ τοῦτο ἐν τῇ δευτέρᾳ φωτογραφίᾳ δίευρον νόμισμα κεῖται. Ἡ διάμετρος αὐτοῦ 25.75 χιλιοστὰ τοῦ μέτρου ἐστίν ([ΕΚΤ](https://www.ecb.europa.eu/euro/coins/common/html/index.en.html#:~:text=Diameter%20%28mm%29%3A%2025.75)). Ἐν δὲ τῇ εἰκόνι ὁριζοντίως μὲν ὡς 500 εἰκονοστοιχεῖα ἀριθμῶ κατὰ διάμετρον, καθέτως δὲ 487, ὥστε τὰ ἐν χιλιοστοῖς μήκη σφάλμα ὡς 2–3% ἔχει. Τῇ ὁριζοντίᾳ διαμέτρῳ χρῶμαι· 19.4 εἰκονοστοιχεῖα ἑνὶ χιλιοστῷ ἴσα ἐστίν.
 
 $$
 \ell_{\text{mm}} = \frac{\ell_{\text{px}}}{19.4}
@@ -762,15 +762,15 @@ $$
   <p>Ἡ διάμεσος τιμὴ πάντων τῶν γνωστῶν ἰχθύων ἑκάστης οἰκογενείας, ἐν δὲ παρενθέσει ἡ ἐλαχίστη καὶ ἡ μεγίστη, τῶν νώτων ἄνω ὄντων. Τῶν δὲ νώτων κάτω ὄντων οὐδεμία οἰκογένεια πλέον ἢ 1.5 ἑκατοστὸν μεταβάλλει. Παρέλιπον δὲ ἕνα <i>Καραγγοειδῆ τὸν ὡπλισμένον</i>, ἐπεὶ ἡ κεφαλὴ καὶ ἡ οὐρὰ αὐτοῦ ἐν δυσὶ χωρὶς ἀκτινογραφίαις κεῖνται.</p>
 </details>
 
-Μικρὸς οὖν ὁ ἰχθύς. Πολλαὶ γὰρ τῶν ἐν τῇ τάξει οἰκογενειῶν πολλῷ μείζους γίγνονται ([FAO](https://www.fao.org/4/y4162e/y4162e05.pdf), [FAO](https://www.fao.org/4/y4162e/y4162e55.pdf), [FAO](https://www.fao.org/4/t0539e/t0539e05.pdf)), ἔνιαι δὲ καὶ εἴδη ἔχουσιν ὡς 15 ἑκατοστῶν, οἷον ὁ ἐκ τῶν Καραγγιδῶν *Δεκάπτερος ὁ στικτός* ([FAO](https://www.fao.org/4/y4162e/y4162e07.pdf), σ. 1446) καὶ ὁ ἐκ τῶν Γεμπυλιδῶν *Νεάλωτος ὁ τρίπους* ([FAO](https://www.fao.org/4/t0539e/t0539e06.pdf), σ. 32).
+Μικρὸς οὖν ὁ ἰχθύς. Πολλαὶ γὰρ τῶν ἐν τῇ τάξει οἰκογενειῶν πολλῷ μείζους γίγνονται ([FAO](https://www.fao.org/4/y4162e/y4162e05.pdf#page=2), [FAO](https://www.fao.org/4/y4162e/y4162e55.pdf)), ἔνιαι δὲ καὶ εἴδη ἔχουσιν ὡς 15 ἑκατοστῶν, οἷον ὁ ἐκ τῶν Καραγγιδῶν *Δεκάπτερος ὁ στικτός* ([FAO](https://www.fao.org/4/y4162e/y4162e07.pdf#page=6), σ. 1446) καὶ ὁ ἐκ τῶν Γεμπυλιδῶν *Νεάλωτος ὁ τρίπους* ([FAO](https://www.fao.org/4/t0539e/t0539e06.pdf#page=9), σ. 32).
 
-Οἱ νέοι ἰχθύες πολλῷ πλεονάκις τῶν τελείων ἀποθνῄσκουσιν· ἐν γὰρ τοῖς πρώτοις τοῦ βίου χρόνοις ὁ τῶν θαλασσίων ἰχθύων ἀποθνῃσκόντων ἀριθμὸς ἀποτόμως ἐλαττοῦται αὐξανομένων αὐτῶν ([Houde ͵βηʹ](https://doi.org/10.2960/J.v41.m634), εἰκ. 5). Μικρὸν οὖν ἀπολίθωμα ἴσως νέου τινὸς ἰχθύος ἐστίν.
+Οἱ νέοι ἰχθύες πολλῷ πλεονάκις τῶν τελείων ἀποθνῄσκουσιν· ἐν γὰρ τοῖς πρώτοις τοῦ βίου χρόνοις ὁ τῶν θαλασσίων ἰχθύων ἀποθνῃσκόντων ἀριθμὸς ἀποτόμως ἐλαττοῦται αὐξανομένων αὐτῶν ([Houde ͵βηʹ](https://journal.nafo.int/Portals/0/2008-2009/5-houde.pdf#page=7), εἰκ. 5). Μικρὸν οὖν ἀπολίθωμα ἴσως νέου τινὸς ἰχθύος ἐστίν.
 
 ## Ἡ κατὰ τὸ Μειόκαινον θάλασσα
 
-Τὸ CY_7 ἐν τοῖς κατὰ τὴν [Ἀλάσσαν](../localities/alassa) τοῦ Σχηματισμοῦ Πάχνας στρώμασιν εὑρέθη. Κατὰ δὲ τὸ Μέσον Μειόκαινον ἀπετέθη τὰ στρώματα. Οἱ δὲ περὶ τοῦ τόπου γράφοντες τὰς τῆς ἀποθέσεως συνθήκας ὁρίζουσιν «ἀπὸ πελαγικῶν μέχρις ἡμιπελαγικῶν» ([Wallaard καὶ ἄλλοι ͵βκγʹ](https://www.palaeo-electronica.org/content/2023/3953-miocene-decapods-cyprus-anomura#:~:text=indicative%20of%20deposition%20in%20an%20open%2Dmarine%20to%20hemi%2Dpelagic%20environment)). Ἐν τούτοις τοῖς λίθοις λείψανα πελαγίων ζῴων εὕρηται, κοχλιῶν μὲν πλαγκτονικῶν ([Janssen & Little ͵βιʹ](https://doi.org/10.1111/j.1475-4983.2010.00993.x)), ἀργοναύτου δὲ ἑνός ([Martill & Barker ͵βϛʹ](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf)). Ἐκ δὲ τῶν ὠτολίθων γιγνώσκομεν καὶ μικροὺς ἰχθῦς τοὺς ἐν βάθει ζῶντας, μάλιστα Μυκτοφίδας καὶ Βρεγμακεροτίδας ([Agathaggelou καὶ ἄλλοι ͵βιηʹ](https://ipc5.sciencesconf.org/data/IPC5_Abstract_Book.pdf#page=1028)). Κατηνέχθησαν δὲ εἰς τὸν αὐτὸν τόπον καὶ ἰχθύες ἐξ ἀβαθοτέρων ὑδάτων. Ἐν γὰρ τῇ Ἀλάσσῃ σκελετοὶ Συγγναθιδῶν τε καὶ σαρδινῶν εὕρηνται, πρὸς δὲ τούτοις καὶ Τριχιουριδῶν ([Martill & Barker ͵βϛʹ](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf)). Οἱ μὲν Συγγναθίδαι «ὡς ἐπὶ τὸ πολὺ ἐν τοῖς βραχέσι μόνοις ζῶσιν» ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=258))· αἱ δὲ Εὐρωπαϊκαὶ σαρδῖναι παρὰ τὰς ἀκτὰς ἀγεληδὸν νέουσιν ([FAO](https://www.fao.org/4/ac482e/AC482E11.pdf#page=6)). Ἐν τῇ τοῦ πυθμένος ἰλύϊ οὖν ἐτάφησαν ἰχθύες ἄλλοι ἐξ ἄλλου βάθους, καὶ οἱ πόρρω τοῦ πυθμένος ζῶντες καὶ οἱ πρὸς αὐτῷ.
+Τὸ CY_7 ἐν τοῖς κατὰ τὴν [Ἀλάσσαν](../localities/alassa) τοῦ Σχηματισμοῦ Πάχνας στρώμασιν εὑρέθη. Κατὰ δὲ τὸ Μέσον Μειόκαινον ἀπετέθη τὰ στρώματα. Οἱ δὲ περὶ τοῦ τόπου γράφοντες τὰς τῆς ἀποθέσεως συνθήκας ὁρίζουσιν «ἀπὸ πελαγικῶν μέχρις ἡμιπελαγικῶν» ([Wallaard καὶ ἄλλοι ͵βκγʹ](https://www.palaeo-electronica.org/content/2023/3953-miocene-decapods-cyprus-anomura#:~:text=indicative%20of%20deposition%20in%20an%20open%2Dmarine%20to%20hemi%2Dpelagic%20environment)). Ἐν τούτοις τοῖς λίθοις λείψανα πελαγίων ζῴων εὕρηται, κοχλιῶν μὲν πλαγκτονικῶν ([Janssen & Little ͵βιʹ](https://doi.org/10.1111/j.1475-4983.2010.00993.x)), ἀργοναύτου δὲ ἑνός ([Martill & Barker ͵βϛʹ](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf)). Ἐκ δὲ τῶν ὠτολίθων γιγνώσκομεν καὶ μικροὺς ἰχθῦς τοὺς ἐν βάθει ζῶντας, μάλιστα Μυκτοφίδας καὶ Βρεγμακεροτίδας ([Agathaggelou καὶ ἄλλοι ͵βιηʹ](https://ipc5.sciencesconf.org/data/IPC5_Abstract_Book.pdf#page=1035)). Κατηνέχθησαν δὲ εἰς τὸν αὐτὸν τόπον καὶ ἰχθύες ἐξ ἀβαθοτέρων ὑδάτων. Ἐν γὰρ τῇ Ἀλάσσῃ σκελετοὶ Συγγναθιδῶν τε καὶ σαρδινῶν εὕρηνται, πρὸς δὲ τούτοις καὶ Τριχιουριδῶν ([Martill & Barker ͵βϛʹ](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf#page=2)). Οἱ μὲν Συγγναθίδαι «ὡς ἐπὶ τὸ πολὺ ἐν τοῖς βραχέσι μόνοις ζῶσιν» ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=258#:~:text=Usually%20limited%20to%20shallow%20water))· αἱ δὲ Εὐρωπαϊκαὶ σαρδῖναι παρὰ τὰς ἀκτὰς ἀγεληδὸν νέουσιν ([FAO](https://www.fao.org/4/ac482e/AC482E11.pdf#page=6)). Ἐν τῇ τοῦ πυθμένος ἰλύϊ οὖν ἐτάφησαν ἰχθύες ἄλλοι ἐξ ἄλλου βάθους, καὶ οἱ πόρρω τοῦ πυθμένος ζῶντες καὶ οἱ πρὸς αὐτῷ.
 
-Μέχρι νῦν οὐδαμοῦ ἀνέγνων ὅτι Καραγγίδης ἐν τῇ Ἀλάσσῃ εὑρέθη. Οὐδὲν μέντοι κωλύει κἀκεῖ γενέσθαι τοιούτους ἰχθῦς. Οἱ γὰρ [Καραγγίδαι](../tree/animalia/chordata/osteichthyes/actinopterygii/carangidae/carangidae) «ταχέως νέοντες θηρεύουσιν ὑπὲρ τῶν ὑφάλων πετρῶν καὶ ἐν τῷ πελάγει» ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=314)). Εἰ οὖν τις αὐτῶν ὑπὲρ τοῦ κατωφεροῦς βυθοῦ ἀποθάνοι, εἰς τὴν αὐτὴν ἂν καταδύοιτο ἰλύν. Εὕρηνται δὲ Καραγγίδαι καὶ ἐν τοῖς τοῦ Μειοκαίνου στρώμασι τῆς Μεσογείου.[^pbdb]
+Μέχρι νῦν οὐδαμοῦ ἀνέγνων ὅτι Καραγγίδης ἐν τῇ Ἀλάσσῃ εὑρέθη. Οὐδὲν μέντοι κωλύει κἀκεῖ γενέσθαι τοιούτους ἰχθῦς. Οἱ γὰρ [Καραγγίδαι](../tree/animalia/chordata/osteichthyes/actinopterygii/carangidae/carangidae) «ταχέως νέοντες θηρεύουσιν ὑπὲρ τῶν ὑφάλων πετρῶν καὶ ἐν τῷ πελάγει» ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=314#:~:text=Fast%20swimming%20predators%20of%20the%20waters%20above%20the%20reef%20and%20in%20the%20open%20sea)). Εἰ οὖν τις αὐτῶν ὑπὲρ τοῦ κατωφεροῦς βυθοῦ ἀποθάνοι, εἰς τὴν αὐτὴν ἂν καταδύοιτο ἰλύν. Εὕρηνται δὲ Καραγγίδαι καὶ ἐν τοῖς τοῦ Μειοκαίνου στρώμασι τῆς Μεσογείου.[^pbdb]
 
 <figure>
   <picture>
@@ -780,7 +780,7 @@ $$
   <figcaption>Καραγγίδης θηρεύων ἐν τῇ κατὰ τὸ Μειόκαινον θαλάσσῃ - πιθανὴ τοῦ CY_7 ἀπεικασία. <small>Εἰκὼν ὑπὸ τεχνητῆς νοημοσύνης γεγραμμένη.</small></figcaption>
 </figure>
 
-Τῶν δὲ μετὰ τοὺς Καραγγίδας ταττομένων οἱ μὲν Γεμπυλίδαι καὶ οἱ Κεντρολοφίδαι ἐν βάθει ζῶσιν ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=414), [FAO](https://www.fao.org/4/y4162e/y4162e55.pdf)), οἱ δὲ Πωματομίδαι παρὰ τὰς ἀκτάς ([FAO](https://www.fao.org/4/y4162e/y4162e05.pdf#page=2)). Οἱ μὲν οὖν πρότεροι μικρῷ μᾶλλον τῷ τοῦ τόπου βάθει ἁρμόζουσιν· ἐκ μόνου δὲ τοῦ τόπου τὴν οἰκογένειαν διαγνῶναι οὐχ οἷόν τε.
+Τῶν δὲ μετὰ τοὺς Καραγγίδας ταττομένων οἱ μὲν Γεμπυλίδαι καὶ οἱ Κεντρολοφίδαι ἐν βάθει ζῶσιν ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=414#:~:text=Usually%20found%20in%20very%20deep%20waters), [FAO](https://www.fao.org/4/y4162e/y4162e55.pdf)), οἱ δὲ Πωματομίδαι παρὰ τὰς ἀκτάς ([FAO](https://www.fao.org/4/y4162e/y4162e05.pdf#page=2)). Οἱ μὲν οὖν πρότεροι μικρῷ μᾶλλον τῷ τοῦ τόπου βάθει ἁρμόζουσιν· ἐκ μόνου δὲ τοῦ τόπου τὴν οἰκογένειαν διαγνῶναι οὐχ οἷόν τε.
 
 [^pbdb]: Ἐν τῇ Βάσει Δεδομένων Παλαιοβιολογίας (Paleobiology Database) ἐζήτησα τὰ ἐκ τοῦ Μειοκαίνου τῆς Μεσογείου λείψανα [Καραγγιδῶν](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Carangidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29), [Γεμπυλιδῶν](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Gempylidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29), [Κεντρολοφιδῶν](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Centrolophidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29) καὶ [Πωματομιδῶν](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Pomatomidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29), τὰ τῆς θαλάσσης ὅρια ὡς ἔγγιστα περιγράψας. Πωματομιδῶν μὲν οὐδεμίαν ἐνταῦθα ἀναγραφὴν εὗρον· [ὀκτὼ δὲ μόνας ἀναγραφὰς](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Pomatomidae) ταύτης τῆς οἰκογενείας καθ᾽ ὅλην τὴν γῆν εὑρίσκω, ὥστε μικρὸν τεκμήριον παρέχειν τὴν ἔλλειψιν.
 
