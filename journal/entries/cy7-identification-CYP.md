@@ -722,7 +722,7 @@ $$
     <source srcset="media/cy7-identification/webp_dir/cy7-setting-jack.webp 1x" type="image/webp">
     <img src="media/cy7-identification/cy7-setting-jack.jpg" alt="Ζωγραφιά ενός γκριζοπράσινου Καραντζ̌ίδη με διχαλωτόν νούρον, που κολυμπά σε θολά νερά προς λλία μιτσ̌ιά ασημένια ψάρκα.">
   </picture>
-  <figcaption>Καραντζ̌ίδης στο κυνήγιν, στη θάλασσαν του Μειοτζ̌αίνου - έτσι μπορεί να ήταν το CY_7 ζωντανόν. <small>Εικόνα που τεχνητήν νοημοσύνην.</small></figcaption>
+  <figcaption>Καραντζ̌ίδης στο τζ̌υνήιν, στη θάλασσαν του Μειοτζ̌αίνου - πιθανή απεικόνιση του CY_7. <small>Εικόνα που τεχνητήν νοημοσύνην.</small></figcaption>
 </figure>
 
 Που τες οικογένειες που ακολουθούν στην κατάταξην, οι Γεμπυλίδες τζ̌αι οι Τζ̌εντρολοφίδες ζ̌ιουν σε βαθκειά νερά ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=414), [FAO](https://www.fao.org/4/y4162e/y4162e55.pdf)) τζ̌αι τσ̌ιαττίζζουν νακκουρίν περίτου με τον τόπον, ενώ οι Πωματομίδες εν παράκτιοι ([FAO](https://www.fao.org/4/y4162e/y4162e05.pdf#page=2)). Ο τόπος εν ξεκαθαρίζει ανάμεσα σε καμιάν οικογένειαν.
