@@ -652,7 +652,7 @@ I also tried hiding whole families of fish. Most of the time, the fish did not c
   <figcaption>How far CY_7 sits from each family, using all metrics and their errors. 0: CY_7 looks like a typical member of the family. 1: CY_7 looks nothing like the family.</figcaption>
 </figure>
 
-Carangidae come first in both orientations: 0.19 with the back up, 0.12 with the back down. The next family is far behind: Pomatomidae at 0.76 and 0.65, then Centrolophidae at 0.90 and 0.81 and Gempylidae at 0.90 and 0.90. The other six families sit at 0.97 or more. The score is not a probability; it says how unusual CY_7 would be as a member of each family.[^score]
+Carangidae come first in both orientations: 0.19 with the back up, 0.12 with the back down. Next come Pomatomidae at 0.76 and 0.65, then Centrolophidae at 0.90 and 0.81 and Gempylidae at 0.90 and 0.90. The other six families sit at 0.97 or more. The score is not a probability; it says how unusual CY_7 would be as a member of each family.[^score]
 
 [^score]: The score is the share of a family's fish expected to sit closer to the family's average than CY_7 does. It comes from the family's average and how much its species vary ([chi-square distribution](https://en.wikipedia.org/wiki/Chi-squared_distribution)). So 0.90 means about 9 in 10 of the family's fish should look more typical than CY_7, and 1 means practically all of them.
 
@@ -682,7 +682,7 @@ There are two obvious limitations to the whole approach:
 In the [trait table](#cy7-family-table), I compared the families using only what I could see in the photos. How well do the measurements agree with that first assessment?
 
 - The measurements put **Carangidae** first in both orientations, with a slightly closer fit when the back is down (0.12 versus 0.19). In that position, though, the fossil would have at least three separate spines in front of the anal fin. Carangids have at most two there, so the spines favour a carangid lying **back up**.
-- **Pomatomidae** also fit with the back up, but come a distant second (0.76).
+- **Pomatomidae** also fit with the back up and come second (0.76).
 - **Gempylidae** fit with the back up, tying for third with Centrolophidae (0.90).
 - **Nomeidae** fit with the back up and maybe with the back down, but score 0.98 to 0.99. Their proportions are unlike CY_7's.
 - **Sparidae** may fit with the back down, but score 1.00 in both orientations. Their proportions are unlike CY_7's.
@@ -771,7 +771,7 @@ Of the families that follow in the ranking, Gempylidae and Centrolophidae live i
     </div>
   </div>
   <dl class="cy7-verdict-facts">
-    <div><dt>0.19</dt><dd>distance from Carangidae; the next family is at 0.76</dd></div>
+    <div><dt>0.19</dt><dd>distance from Carangidae, the closest of ten families</dd></div>
     <div><dt>~12.5 cm</dt><dd>with the tail fin; a small fish, maybe a young one</dd></div>
     <div><dt>1st?</dt><dd>no carangid reported from Alassa before</dd></div>
   </dl>
