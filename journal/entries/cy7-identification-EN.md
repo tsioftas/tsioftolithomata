@@ -292,7 +292,7 @@ The millimetres are only there to give an idea of size. The comparison with the 
       <use href="#cy7-coin-diameter" stroke="white" stroke-width="4"/>
     </g>
   </svg>
-  <figcaption>The 2-euro coin in U7_2. The line shows the horizontal diameter I use for the scale.</figcaption>
+  <figcaption>The 2-euro coin in photo 2. The line shows the horizontal diameter I use for the scale.</figcaption>
 </figure>
 
 #### The marks
@@ -308,7 +308,7 @@ In the images the dot is the average of the three repeats and the cloud around i
 **Backbone.** **T** is where the last vertebra seems to end and the hypural bones begin, the flat bones that open like a fan ([Cumplido et al. 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7268543), fig. 2). Moving from T towards the head, I put a mark on every joint I could make out.
 
 </div>
-<figure><img src="media/cy7-identification/cy7-marks-backbone.svg" width="640" height="394" alt="The joints of the backbone of CY_7 in U7_2 on two pieces, with white dots and clouds around them, and T at its end. An enlarged view shows T and the first two joints."><figcaption>The joints of the backbone and T.</figcaption></figure>
+<figure><img src="media/cy7-identification/cy7-marks-backbone.svg" width="640" height="394" alt="The joints of the backbone of CY_7 in photo 2 on two pieces, with white dots and clouds around them, and T at its end. An enlarged view shows T and the first two joints."><figcaption>The joints of the backbone and T.</figcaption></figure>
 </div>
 
 There is also a small piece, the "counterpart", which is the imprint of the tail on the opposite piece of the rock. I took these measurements using both pieces. On the computer I flipped the counterpart and laid it over the main piece so that they match exactly. I also added a slider to switch easily between the two "versions" of the fossil. This way I marked the vertebrae of the tail as well as I could.
@@ -460,8 +460,8 @@ These distances are measured at right angles to the backbone, so I also had to c
 There were other measures affected by the choice of axis, so I did the same there too. These were the length of the stalk, the height of the tail fin and the angles of the axis with the fins. How much they change between the different axes also went into the error of each measure, both for CY_7 and for the fish on the X-rays.
 
 <figure id="cy7-stalk">
-  <img src="media/cy7-identification/cy7-stalk.svg" width="560" height="511" alt="The stalk of CY_7 in U7_2 with the marks of the first reading. The two sides of the stalk are in purple. The white dots are the joints of the backbone, T its end and 4 the fourth joint. The white line through T and 4 is the axis. The faint white lines are some of the distances the computer measured at right angles to the axis. The line h shows the height at the narrowest point of the stalk.">
-  <figcaption>The tail stalk in U7_2, with the marks of the first reading. The two sides of the stalk are in purple. The white dots are the joints of the backbone and T its end. The axis is the line joining T with the fourth joint (4). The faint lines show some of the distances from one side to the other, at right angles to the axis. The line h shows the height at the narrowest point of the stalk.</figcaption>
+  <img src="media/cy7-identification/cy7-stalk.svg" width="560" height="511" alt="The stalk of CY_7 in photo 2 with the marks of the first reading. The two sides of the stalk are in purple. The white dots are the joints of the backbone, T its end and 4 the fourth joint. The white line through T and 4 is the axis. The faint white lines are some of the distances the computer measured at right angles to the axis. The line h shows the height at the narrowest point of the stalk.">
+  <figcaption>The tail stalk in photo 2, with the marks of the first reading. The two sides of the stalk are in purple. The white dots are the joints of the backbone and T its end. The axis is the line joining T with the fourth joint (4). The faint lines show some of the distances from one side to the other, at right angles to the axis. The line h shows the height at the narrowest point of the stalk.</figcaption>
 </figure>
 
 ### The comparison metrics
@@ -507,7 +507,7 @@ To compare fish of different sizes, I need a common unit. CY_7 has no head, so I
 **The soft rays.** Here I did not take measurements from the X-rays. Instead I used the published counts for each species, separately for the dorsal and the anal fin. Where the sources gave a range, I took its midpoint and counted the range into the uncertainty. For three species I found no count and left the measure blank.
 
 </div>
-<figure><a href="https://www.researchgate.net/figure/Rays-of-the-anal-fin-Note-In-this-image-we-can-see-three-spines-and-five-soft-rays-on_fig10_319275806" target="_blank" rel="noopener"><img src="https://www.researchgate.net/profile/Rebeca-Rodriguez-Mendoza-2/publication/319275806/figure/fig10/AS:667626678259720@1536186012485/Rays-of-the-anal-fin-Note-In-this-image-we-can-see-three-spines-and-five-soft-rays-on.png" alt="Rays of the anal fin. Note: In this image, we can see three spines and five soft rays on the anal fin. The last ray (in the oval) is bifurcated only at its tip, and it is counted as a single ray"/></a></figure>
+<figure><a href="https://www.researchgate.net/figure/Rays-of-the-anal-fin-Note-In-this-image-we-can-see-three-spines-and-five-soft-rays-on_fig10_319275806" target="_blank" rel="noopener"><img src="https://www.researchgate.net/profile/Rebeca-Rodriguez-Mendoza-2/publication/319275806/figure/fig10/AS:667626678259720@1536186012485/Rays-of-the-anal-fin-Note-In-this-image-we-can-see-three-spines-and-five-soft-rays-on.png" alt="Rays of the anal fin. Note: In this image, we can see three spines and five soft rays on the anal fin. The last ray (in the oval) is bifurcated only at its tip, and it is counted as a single ray"/></a><figcaption>Contrast between spines and soft rays - Rodríguez-Mendoza, 2013, <a href="https://www.researchgate.net/publication/319275806">Population structure of the bluemouth, <i>Helicolenus dactylopterus</i> (Teleostei: Sebastidae), in the Northeast Atlantic and Mediterranean using geometric morphometric techniques</a></figcaption></figure>
 </div>
 
 <div class="cy7-metric" id="cy7-m-tail-height">
@@ -596,7 +596,7 @@ For CY_7 the error comes from the three separate markings. For the X-rays, I pic
 </details>
 
 <details class="cy7-notes">
-  <summary>The metrics of CY_7</summary>
+  <summary>The error of each metric on CY_7</summary>
 
   The average of the three markings and their error. For the rays I give the whole range, counting also those that may have been lost in the break.
 
@@ -645,7 +645,7 @@ First I tested the model on fish from the X-rays whose family I already knew, fo
 1. I then ran the model on the species under test and looked at how close it fell to its own family compared with the others.[^dist01]
 1. On CY_7 only one fin is preserved whole, and I cannot count its rays exactly. So for the species under test I kept the rays of only the dorsal or only the anal fin, and changed their number at random, usually by up to one and a half rays, up or down. I did this 20 times and took the average.
 
-I did this for 73 of the 74 species. The Pomatomidae have only one species in all. Had I removed it, I would have had no other Pomatomidae to compare with.
+I did this for 73 of the 74 species. The family Pomatomidae has just one species. Had I removed it, I would have had no other Pomatomidae to compare with.
 
 <figure id="cy7-known-fish-test">
   <img src="media/cy7-identification/cy7-known-fish-test-en.svg" width="520" height="266" alt="How often the model found the right family for a &quot;hidden&quot; species, with the rays of only one fin as on CY_7. 60-61 times out of 73 it put the right family first, and 70-71 times the right family was in the top three.">
@@ -676,7 +676,7 @@ Carangidae come first in both orientations: 0.19 with the back up, 0.12 with the
 The figure below shows a projection of the 11-D space, where the fish were compared, onto a 2-D plane. It puts the 74 reference species and CY_7 into one picture, using principal component analysis ([PCA](https://en.wikipedia.org/wiki/Principal_component_analysis)). Each dot is the average of one species. The metrics are scaled as in the ranking ([the Mahalanobis distance above](#cy7-mahalanobis)), so an equal distance on the map means an equally large difference. To produce the map, missing values were filled with their family's average.
 
 <figure id="cy7-pca">
-  <img src="media/cy7-identification/cy7-pca-en.svg" width="760" height="470" alt="Two scatter plots, back up and back down, of 74 fish species coloured by family. Most Carangidae sit together at the bottom, the other families overlap above them. CY_7 lies among Carangidae, near their average, in both plots, and the three days' readings fall close together.">
+  <img src="media/cy7-identification/cy7-pca-en.svg" width="760" height="450" alt="Two scatter plots, back up and back down, of 74 fish species coloured by family. Most Carangidae sit together at the bottom, the other families overlap above them. CY_7 lies among Carangidae, near their average, in both plots, and the three days' readings fall close together.">
   <figcaption>CY_7 among the 74 reference species, with the fish back up and back down. Rings are family averages. The hollow diamonds show where the three individual measurements of CY_7 fall, the solid diamond shows their average.</figcaption>
 </figure>
 

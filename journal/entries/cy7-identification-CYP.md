@@ -292,7 +292,7 @@ $$
       <use href="#cy7-coin-diameter" stroke="white" stroke-width="4"/>
     </g>
   </svg>
-  <figcaption>Το δίευρον στην U7_2. Η γραμμή δείχνει την οριζόντια διάμετρον που χρησιμοποιώ για την κλίμακαν.</figcaption>
+  <figcaption>Το δίευρον στην φωτογραφίαν 2. Η γραμμή δείχνει την οριζόντια διάμετρον που χρησιμοποιώ για την κλίμακαν.</figcaption>
 </figure>
 
 #### Τα σημάθκια
@@ -308,7 +308,7 @@ $$
 **Σπονδυλική στήλη.** Το **Τ** εν τζ̌αμαί που φατσάρει να τελ̌ειώννει ο τελευταίος σπόνδυλος τζ̌αι αρκεύκουν τα υπουραία οστά, τα πλαθκειά κόκκαλα που αννοίουν σαν βεντάλ̌ια ([Cumplido κ.ά. 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7268543), εικ. 2). Που το Τ προχωρώντας προς την κκελλέν έβαλα έναν σημάδιν σε κάθε άρθρωσην που εκατάφερα να ξεχωρίσω.
 
 </div>
-<figure><img src="media/cy7-identification/cy7-marks-backbone.svg" width="640" height="394" alt="Οι αρθρώσεις της σπονδυλικής στήλης του CY_7 στην U7_2 σε θκυο κομμάθκια, με άσπρες τελειούες τζ̌αι σύννεφα γυρόν τους, τζ̌αι το Τ στο τέλος της. Μια μεγεθυμένη εικόνα δείχνει το Τ τζ̌αι τες θκυο πρώτες αρθρώσεις."><figcaption>Οι αρθρώσεις της σπονδυλικής στήλης τζ̌αι το Τ.</figcaption></figure>
+<figure><img src="media/cy7-identification/cy7-marks-backbone.svg" width="640" height="394" alt="Οι αρθρώσεις της σπονδυλικής στήλης του CY_7 στην φωτογραφίαν 2 σε θκυο κομμάθκια, με άσπρες τελειούες τζ̌αι σύννεφα γυρόν τους, τζ̌αι το Τ στο τέλος της. Μια μεγεθυμένη εικόνα δείχνει το Τ τζ̌αι τες θκυο πρώτες αρθρώσεις."><figcaption>Οι αρθρώσεις της σπονδυλικής στήλης τζ̌αι το Τ.</figcaption></figure>
 </div>
 
 Έσ̌ει τζ̌ι έναν κομματούιν, το «αρνητικόν», που εν η αποτύπωση του νούρου πας στο αντικρινόν κομμάτιν του ρότσου. Τούντες μετρήσεις επήρα τες χρησιμοποιώντας τζ̌αι τα θκυο κομμάθκια. Αντίστρεψα στον υπολογιστήν το αρνητικόν τζ̌ι έβαλα το που πάνω που το κυρίως κομμάτιν, να τσ̌αττίζζουν απόλυτα. Έβαλα τζ̌ι έναν σύρτην να μπορώ να αλλάσσω εύκολα μεταξύν των θκυο «εκδοχών» του απολιθώματος. Με τούντον τρόπον εσημάθκιασα τους σπονδύλους του νούρου όσον καλλύτερα εμπόρηα.
@@ -460,8 +460,8 @@ $$
 Είσ̌εν τζ̌ι άλλα μέτρα που επηρεάζζουνταν που την επιλογήν του άξονα, οπότε έκαμα το ίδιον τζ̌αι τζ̌αμαί. Τούτα ήτουν το μάκρος του μίσχου, το ύψος του πτερυγίου του νούρου τζ̌αι οι γωνιές του άξονα με τα πτερύγια. Το πόσον αλλάσσουν ανάμεσα στους διαφορετικούς άξονες εμπήκεν τζ̌αι τούτον στο σφάλμαν του κάθε μέτρου, τζ̌αι για το CY_7 τζ̌αι για τα ψάρκα στες ακτινογραφίες.
 
 <figure id="cy7-stalk">
-  <img src="media/cy7-identification/cy7-stalk.svg" width="560" height="511" alt="Ο μίσχος του CY_7 στην U7_2 με τα σημάθκια της πρώτης μέτρησης. Με μοβ οι θκυο πάντες του μίσχου. Οι άσπρες τελειούες εν οι αρθρώσεις της σπονδυλικής στήλης, το Τ το τέλος της τζ̌αι το 4 η τέταρτη άρθρωση. Η άσπρη γραμμή που περνά που το Τ τζ̌αι το 4 εν ο άξονας. Οι αχνές άσπρες γραμμούες εν μερικές που τες αποστάσεις που εμέτρησεν ο υπολογιστής κάθετα στον άξοναν. Η γραμμή h δείχνει το ύψος στο πιο στενόν σημείον του μίσχου.">
-  <figcaption>Ο μίσχος του νούρου στην U7_2, με τα σημάθκια της πρώτης μέτρησης. Με μοβ οι θκυο πάντες του μίσχου. Οι άσπρες τελειούες εν οι αρθρώσεις της σπονδυλικής στήλης τζ̌αι το Τ το τέλος της. Ο άξονας εν η γραμμή που ενώννει το Τ με την τέταρτην άρθρωσην (4). Οι αχνές γραμμούες δείχνουν μερικές που τες αποστάσεις που τη μιαν πάνταν ως την άλλην, κάθετα στον άξοναν. Η γραμμή h δείχνει το ύψος στο πιο στενόν σημείον του μίσχου.</figcaption>
+  <img src="media/cy7-identification/cy7-stalk.svg" width="560" height="511" alt="Ο μίσχος του CY_7 στην φωτογραφίαν 2 με τα σημάθκια της πρώτης μέτρησης. Με μοβ οι θκυο πάντες του μίσχου. Οι άσπρες τελειούες εν οι αρθρώσεις της σπονδυλικής στήλης, το Τ το τέλος της τζ̌αι το 4 η τέταρτη άρθρωση. Η άσπρη γραμμή που περνά που το Τ τζ̌αι το 4 εν ο άξονας. Οι αχνές άσπρες γραμμούες εν μερικές που τες αποστάσεις που εμέτρησεν ο υπολογιστής κάθετα στον άξοναν. Η γραμμή h δείχνει το ύψος στο πιο στενόν σημείον του μίσχου.">
+  <figcaption>Ο μίσχος του νούρου στην φωτογραφίαν 2, με τα σημάθκια της πρώτης μέτρησης. Με μοβ οι θκυο πάντες του μίσχου. Οι άσπρες τελειούες εν οι αρθρώσεις της σπονδυλικής στήλης τζ̌αι το Τ το τέλος της. Ο άξονας εν η γραμμή που ενώννει το Τ με την τέταρτην άρθρωσην (4). Οι αχνές γραμμούες δείχνουν μερικές που τες αποστάσεις που τη μιαν πάνταν ως την άλλην, κάθετα στον άξοναν. Η γραμμή h δείχνει το ύψος στο πιο στενόν σημείον του μίσχου.</figcaption>
 </figure>
 
 ### Τα μέτρα σύγκρισης
@@ -507,7 +507,7 @@ $$
 **Οι μαλαχτές ακτίνες.** Δαμαί εν επήρα μετρήσεις που τες ακτινογραφίες. Αντί τούτου εχρησιμοποίησα τα δημοσιευμένα μετρήματα του κάθε είδους, χώρκα για το ραχιαίον τζ̌αι το εδρικόν πτερύγιον. Αν οι πηγές εδιούσαν εύρος, επίαα τη μέσην του τζ̌αι ελοάρκασα το εύρος στην αβεβαιότητα. Για τρία είδη εν ηύρα αριθμόν τζ̌αι άηκα το μέτρον κενόν.
 
 </div>
-<figure><a href="https://www.researchgate.net/figure/Rays-of-the-anal-fin-Note-In-this-image-we-can-see-three-spines-and-five-soft-rays-on_fig10_319275806" target="_blank" rel="noopener"><img src="https://www.researchgate.net/profile/Rebeca-Rodriguez-Mendoza-2/publication/319275806/figure/fig10/AS:667626678259720@1536186012485/Rays-of-the-anal-fin-Note-In-this-image-we-can-see-three-spines-and-five-soft-rays-on.png" alt="Rays of the anal fin. Note: In this image, we can see three spines and five soft rays on the anal fin. The last ray (in the oval) is bifurcated only at its tip, and it is counted as a single ray"/></a></figure>
+<figure><a href="https://www.researchgate.net/figure/Rays-of-the-anal-fin-Note-In-this-image-we-can-see-three-spines-and-five-soft-rays-on_fig10_319275806" target="_blank" rel="noopener"><img src="https://www.researchgate.net/profile/Rebeca-Rodriguez-Mendoza-2/publication/319275806/figure/fig10/AS:667626678259720@1536186012485/Rays-of-the-anal-fin-Note-In-this-image-we-can-see-three-spines-and-five-soft-rays-on.png" alt="Rays of the anal fin. Note: In this image, we can see three spines and five soft rays on the anal fin. The last ray (in the oval) is bifurcated only at its tip, and it is counted as a single ray"/></a><figcaption>Αντίθεση αγκαθκιών τζ̌αι μαλαχτών ακτινών - Rodríguez-Mendoza, 2013, <a href="https://www.researchgate.net/publication/319275806">Population structure of the bluemouth, <i>Helicolenus dactylopterus</i> (Teleostei: Sebastidae), in the Northeast Atlantic and Mediterranean using geometric morphometric techniques</a></figcaption></figure>
 </div>
 
 <div class="cy7-metric" id="cy7-m-tail-height">
@@ -596,7 +596,7 @@ $$
 </details>
 
 <details class="cy7-notes">
-  <summary>Τα μέτρα σύγκρισης του CY_7</summary>
+  <summary>Το σφάλμαν του κάθε μέτρου σύγκρισης στο CY_7</summary>
 
   Ο μέσος όρος των τριών σημαθκιασμάτων τζ̌αι το σφάλμαν τους. Για τες ακτίνες γράφω ούλλον το εύρος, λοαρκάζζοντας τζ̌αι τζ̌είνες που μπορεί να εχαθήκαν στο σπάσιμον.
 
@@ -677,7 +677,7 @@ Carangidae come first in both orientations: 0.19 with the back up, 0.12 with the
 The figure below shows a projection, from the 11-D space, where the fish were compared, onto a 2-D plane. It shows the 74 reference species and CY_7 into one picture, using principal component analysis ([PCA](https://en.wikipedia.org/wiki/Principal_component_analysis)). Each dot is the average of one species. The metrics are scaled as in the ranking ([the Mahalanobis distance above](#cy7-mahalanobis)), so an equal distance on the map means an equally large difference. To produce the map, missing values were filled with their family's average.
 
 <figure id="cy7-pca">
-  <img src="media/cy7-identification/cy7-pca-en.svg" width="760" height="470" alt="Two scatter plots, back up and back down, of 74 fish species coloured by family. Most Carangidae sit together at the bottom, the other families overlap above them. CY_7 lies among Carangidae, near their average, in both plots, and the three days' readings fall close together.">
+  <img src="media/cy7-identification/cy7-pca-en.svg" width="760" height="450" alt="Two scatter plots, back up and back down, of 74 fish species coloured by family. Most Carangidae sit together at the bottom, the other families overlap above them. CY_7 lies among Carangidae, near their average, in both plots, and the three days' readings fall close together.">
   <figcaption>CY_7 among the 74 reference species, with the fish back up and back down. Rings are family averages. The hollow diamonds show where the three individual measurements of CY_7 fall, the solid diamond shows their average.</figcaption>
 </figure>
 
