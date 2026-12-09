@@ -39,13 +39,17 @@
 
         const items = [];
         const svgs = [];  // [item, svg]: src rebuilt on open, so a theme switch shows
-        content.querySelectorAll('figure').forEach(function (figure) {
-            const img = figure.querySelector('img, svg.fig-svg');
+        // Figures, plus images in a table caption (e.g. the CY_7 table key).
+        content.querySelectorAll('figure, table > caption').forEach(function (box) {
+            const img = box.querySelector('img, svg.fig-svg');
             // An image wrapped in a link (e.g. an embedded figure from another site) opens its link, not the lightbox.
             if (!img || img.closest('a')) {
                 return;
             }
-            const caption = figure.querySelector('figcaption');
+            const caption = box.tagName === 'FIGURE' ? box.querySelector('figcaption') : box.cloneNode(true);
+            if (caption && caption.tagName === 'CAPTION') {
+                caption.querySelectorAll('img, svg').forEach(function (el) { el.remove(); });
+            }
             const index = items.length;
             const src = img.tagName === 'IMG' ? img.getAttribute('src') : svgSrc(img);
             items.push({

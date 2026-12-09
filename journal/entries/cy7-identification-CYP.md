@@ -22,7 +22,7 @@ slug: cy7-identification-cyp
 
 ## Περιγραφή
 
-Το CY_7 εν έναν ψάριν που την [Αλάσσαν](../localities/alassa), που τα στρώματα του Μέσου Μειοτζ̌αίνου. Το απολίθωμαν εν πολλά καλοδιατηρημένον, με λεπτομέρειες όπως τα κόκκαλα ούλλα, τα πτερύγια, το σώμαν, την μικροδομήν των πτερυγίων, πιθανά λέπια κ.ά. Ο ρότσος εν σπασμένος σε θκυο κομμάθκια, έναν με τον νούρον που σώζεται ολόκληρος τζ̌αι έναν με το σώμα του ψαρκού. Σώζουνται τζ̌αι κομμάτούθκια που το αρνητικόν του. Λείπει η κκελλέ τζ̌αι μέρος του σώματος (είτε κομμάτιν της ράσ̌ης είτε της τζ̌οιλ̌ιάς).
+Το CY_7 εν έναν ψάριν που την [Αλάσσαν](../localities/alassa), που τα στρώματα του Μέσου Μειοτζ̌αίνου. Το απολίθωμαν εν πολλά καλοδιατηρημένον, με λεπτομέρειες όπως τα κόκκαλα ούλλα, τα πτερύγια, το σώμαν, την μικροδομήν των πτερυγίων, πιθανά λέπια κ.ά. Ο ρότσος εν σπασμένος σε θκυο κομμάθκια, έναν με τον νούρον που σώζεται ολόκληρος τζ̌αι έναν με το σώμα του ψαρκού. Σώζουνται τζ̌αι κομμάτούθκια που το αρνητικόν του. Λείπει η κκελλέ τζ̌αι μέρος του σώματος.
 
 <figure>
   <img src="/images/cy_collection/sample7/U7_2.jpg" alt="Το CY_7: απολιθωμένον ψάριν χωρίς κκελλέν πάνω σε ασπρον ρότσον, με κέρμαν των 2 ευρώ δίπλα.">
@@ -91,7 +91,7 @@ slug: cy7-identification-cyp
 Αφού εξέτασα το απολίθωμαν, άρκεψα την έρευνάν μου γυρεύκοντας πρώτα είντα ψάρκα ευρεθήκαν προηγουμένως στον ίδδιον τόπον:
 
 
-**1. Είνταμπου φαίνεται στες φωτογραφίες.** Νούρος με βαθκειάν διχάλαν. Έναν πτερύγιον σε κάθε πάνταν που φτάννει ως τον νούρον. Το έναν εν σώζζεται ολόκληρον αλλά φατσάρει συμμετρικόν με το άλλον, όσον φαίνεται. Το πτερύγιον που σώζζεται ολόκληρον αριθμά γύρω στες 22 ακτίνες, οι οποίες παρουσιάζουν διακλαδώσεις τζ̌αι πιθανώς τμηματοποίησην. Ομπρός που το ολόκληρον πτερύγιον, χωριστά, φαίνουνται 3-4 αγκάθκια/ακτίνες.
+**1. Είνταμπου φαίνεται στες φωτογραφίες.** Νούρος με βαθκειάν διχάλαν. Έναν πτερύγιον σε κάθε πάνταν που φτάννει ως τον νούρον. Το έναν εν σώζζεται ολόκληρον αλλά φατσάρει συμμετρικόν με το άλλον, όσον φαίνεται. Μετρώντας αδρά, το πτερύγιον που σώζζεται ολόκληρον αριθμά γύρω στες 22 ακτίνες, οι οποίες παρουσιάζουν διακλαδώσεις τζ̌αι πιθανώς τμηματοποίησην. Ομπρός που το ολόκληρον πτερύγιον, χωριστά, φαίνουνται 3-4 αγκάθκια/ακτίνες.
 
 **2. Είντα ψάρκα έσ̌ει στην Αλάσσαν.** Απ' όσον ηύρα αρχικά, τα πιο συνηθισμένα ψάρκα της Αλάσσας εν πιθκιαύλια (Συγγναθίδες), τζ̌αι πιο σπάνια σαρτέλλες (Κλουπεΐδες) τζ̌αι σπαθόψαρκα (Τριχιουρίδες) ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf), σ. 1036).
 
@@ -131,7 +131,7 @@ slug: cy7-identification-cyp
 
 <table class="cy7-screen" id="cy7-family-table">
   <caption>
-    <img class="cy7-screen-key" src="media/cy7-identification/cy7-table-key.svg" alt="Σχέδιον με το χώρκα ραχιαίον, τα χώρκα αγκάθκια ομπρός που το εδρικόν, τες μαλαχτές ακτίνες του κάθε πτερυγίου, την διχάλαν του νούρου τζ̌αι πτερυγιούθκια.">
+    <img class="cy7-screen-key" src="media/cy7-identification/cy7-table-key-cyp.svg" alt="Σχέδιον με το χώρκα ραχιαίον, τα χώρκα αγκάθκια ομπρός που το εδρικόν, τες μαλαχτές ακτίνες του κάθε πτερυγίου, την διχάλαν του νούρου τζ̌αι πτερυγιούθκια.">
     <strong>Ποια οικογένεια έσ̌ει τούτα τα γνωρίσματα μαζίν;</strong>
     Στο CY_7 φαίνουνται χώρκα αγκάθκια ή ακτίνες ομπρός που το εδρικόν ή ραχιαίον πτερύγιον, βαθκειά διχάλα στον νούρον τζ̌αι συνεχόμενες ακτίνες ως πίσω τζ̌αι στο ραχιαίον τζ̌αι στο εδρικόν, δίχως πτερυγιούθκια.
   </caption>
@@ -476,7 +476,7 @@ $$
 <div class="cy7-formula"><math display="block"><mrow><mfrac><msub><mi>ℓ</mi><mi>ρ</mi></msub><mi>h</mi></mfrac><mo separator="true">,</mo><mspace width="1.5em"/><mfrac><msub><mi>ℓ</mi><mi>ε</mi></msub><mi>h</mi></mfrac></mrow></math></div>
 
 </div>
-<figure><img src="media/cy7-identification/cy7-metric-stalk-length.svg" width="480" height="340" alt="Θκυο μέτρα σύγκρισης του μίσχου με βέλη: που το τέλος του ραχιαίου τζ̌αι που το τέλος του εδρικού ως το Β, κατά μήκος του άξονα."></figure>
+<figure><img src="media/cy7-identification/cy7-metric-stalk-length-cyp.svg" width="480" height="408" alt="Θκυο μέτρα σύγκρισης του μίσχου με βέλη: που το τέλος του ραχιαίου τζ̌αι που το τέλος του εδρικού ως το Β, κατά μήκος του άξονα."></figure>
 </div>
 
 <div class="cy7-metric" id="cy7-m-fin-angle">
@@ -487,7 +487,7 @@ $$
 <div class="cy7-formula"><math display="block"><mrow><msub><mi>θ</mi><mi>ρ</mi></msub><mo separator="true">,</mo><mspace width="1.5em"/><msub><mi>θ</mi><mi>ε</mi></msub></mrow></math></div>
 
 </div>
-<figure><img src="media/cy7-identification/cy7-metric-fin-angle.svg" width="280" height="260" alt="Που το Τ θκυο γραμμές ως το τέλος του ραχιαίου τζ̌αι του εδρικού, με τη γωνίαν τους με τον άξοναν σημαθκιασμένην."></figure>
+<figure><img src="media/cy7-identification/cy7-metric-fin-angle-cyp.svg" width="280" height="260" alt="Που το Τ θκυο γραμμές ως το τέλος του ραχιαίου τζ̌αι του εδρικού, με τη γωνίαν τους με τον άξοναν σημαθκιασμένην."></figure>
 </div>
 
 <div class="cy7-metric" id="cy7-m-fin-base">
@@ -498,7 +498,7 @@ $$
 <div class="cy7-formula"><math display="block"><mrow><mfrac><mi>b</mi><mi>h</mi></mfrac></mrow></math></div>
 
 </div>
-<figure><img src="media/cy7-identification/cy7-metric-fin-base.svg" width="480" height="260" alt="Οι βάσεις του ραχιαίου τζ̌αι του εδρικού πτερυγίου σημαθκιασμένες."></figure>
+<figure><img src="media/cy7-identification/cy7-metric-fin-base-cyp.svg" width="480" height="278" alt="Οι βάσεις του ραχιαίου τζ̌αι του εδρικού πτερυγίου σημαθκιασμένες."></figure>
 </div>
 
 <div class="cy7-metric" id="cy7-m-soft-rays">
@@ -518,7 +518,7 @@ $$
 <div class="cy7-formula"><math display="block"><mrow><mfrac><mi>H</mi><mi>h</mi></mfrac></mrow></math></div>
 
 </div>
-<figure><img src="media/cy7-identification/cy7-metric-tail-height.svg" width="400" height="215" alt="Το ύψος του πτερυγίου του νούρου, κάθετα στον άξοναν."></figure>
+<figure><img src="media/cy7-identification/cy7-metric-tail-height-cyp.svg" width="400" height="245" alt="Το ύψος του πτερυγίου του νούρου, κάθετα στον άξοναν."></figure>
 </div>
 
 <div class="cy7-metric" id="cy7-m-longest-ray">
@@ -529,7 +529,7 @@ $$
 <div class="cy7-formula"><math display="block"><mrow><mfrac><mi>r</mi><mi>h</mi></mfrac></mrow></math></div>
 
 </div>
-<figure><img src="media/cy7-identification/cy7-metric-longest-ray.svg" width="400" height="215" alt="Η μακρύττερη ακτίνα του νουριαίου πτερυγίου σημαθκιασμένη που τη ρίζαν ως την άκραν της."></figure>
+<figure><img src="media/cy7-identification/cy7-metric-longest-ray-cyp.svg" width="400" height="245" alt="Η μακρύττερη ακτίνα του νουριαίου πτερυγίου σημαθκιασμένη που τη ρίζαν ως την άκραν της."></figure>
 </div>
 
 <div class="cy7-metric" id="cy7-m-tail-aspect">
@@ -540,7 +540,7 @@ $$
 <div class="cy7-formula"><math display="block"><mrow><mfrac><msup><mi>H</mi><mn>2</mn></msup><mi>A</mi></mfrac></mrow></math></div>
 
 </div>
-<figure><img src="media/cy7-identification/cy7-metric-tail-aspect.svg" width="400" height="215" alt="Η επιφάνεια του πτερυγίου του νούρου χρωματισμένη τζ̌αι το ύψος του, με τον λόγον ύψος² διά επιφάνεια."></figure>
+<figure><img src="media/cy7-identification/cy7-metric-tail-aspect-cyp.svg" width="400" height="275" alt="Η επιφάνεια του πτερυγίου του νούρου χρωματισμένη τζ̌αι το ύψος του, με τον λόγον ύψος² διά επιφάνεια."></figure>
 </div>
 
 <div class="cy7-metric" id="cy7-m-depth-vertebra">
@@ -551,7 +551,7 @@ $$
 <div class="cy7-formula"><math display="block"><mrow><mfrac><mi>h</mi><mi>v</mi></mfrac><mo separator="true">,</mo><mspace width="1.5em"/><mi>v</mi><mo>=</mo><mi mathvariant="normal">διάμεσος</mi><mo>(</mo><msub><mi>λ</mi><mn>2</mn></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>λ</mi><mn>6</mn></msub><mo>)</mo></mrow></math></div>
 
 </div>
-<figure><img src="media/cy7-identification/cy7-metric-depth-vertebra.svg" width="330" height="225" alt="Ο μίσχος με το πιο στενόν ύψος του τζ̌αι τους σπονδύλους 2–6."></figure>
+<figure><img src="media/cy7-identification/cy7-metric-depth-vertebra-cyp.svg" width="330" height="258" alt="Ο μίσχος με το πιο στενόν ύψος του τζ̌αι τους σπονδύλους 2–6."></figure>
 </div>
 
 <div class="cy7-metric" id="cy7-m-taper">
@@ -562,7 +562,7 @@ $$
 <div class="cy7-formula"><math display="block"><mrow><mfrac><mrow><mi mathvariant="normal">διάμεσος</mi><mo>(</mo><msub><mi>λ</mi><mn>8</mn></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>λ</mi><mn>15</mn></msub><mo>)</mo></mrow><mrow><mi mathvariant="normal">διάμεσος</mi><mo>(</mo><msub><mi>λ</mi><mn>2</mn></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>λ</mi><mn>6</mn></msub><mo>)</mo></mrow></mfrac></mrow></math></div>
 
 </div>
-<figure><img src="media/cy7-identification/cy7-metric-taper.svg" width="480" height="270" alt="Οι σπόνδυλοι 1–15 που τον νούρον προς την κκελλέν· οι 2–6 τζ̌αι οι 8–15 με άλλον χρώμαν, ο 1 τζ̌αι ο 7 έξω."></figure>
+<figure><img src="media/cy7-identification/cy7-metric-taper-cyp.svg" width="480" height="296" alt="Οι σπόνδυλοι 1–15 που τον νούρον προς την κκελλέν· οι 2–6 τζ̌αι οι 8–15 με άλλον χρώμαν, ο 1 τζ̌αι ο 7 έξω."></figure>
 </div>
 
 
@@ -647,7 +647,7 @@ $$
  Τούτον έκαμα το για 73 που τα 74 είδη. Οι Πωματομίδες έχουν έναν είδος ούλλον τζ̌ι ούλλον. Άμαν το έφκαλλα, εν θα είχα άλλες Πωματομίδες για σύγκρισην.
 
 <figure id="cy7-known-fish-test">
-  <img src="media/cy7-identification/cy7-known-fish-test.svg" width="520" height="266" alt="Πόσον συχνά το μοντέλλον ηύρεν την σωστήν οικογένειαν για έναν «χωσμένον» είδος, με τες ακτίνες ενός μόνον πτερυγίου όπως στο CY_7. 60-61 στες 73 βολές έφκαλεν την σωστήν οικογένειαν πρώτην, τζ̌αι 70-71 βολές η σωστή οικογένεια ήτουν μες στες τρεις πρώτες.">
+  <img src="media/cy7-identification/cy7-known-fish-test-cyp.svg" width="520" height="266" alt="Πόσον συχνά το μοντέλλον ηύρεν την σωστήν οικογένειαν για έναν «χωσμένον» είδος, με τες ακτίνες ενός μόνον πτερυγίου όπως στο CY_7. 60-61 στες 73 βολές έφκαλεν την σωστήν οικογένειαν πρώτην, τζ̌αι 70-71 βολές η σωστή οικογένεια ήτουν μες στες τρεις πρώτες.">
   <figcaption>Πόσον συχνά το μοντέλλον ηύρεν την σωστήν οικογένειαν για έναν «χωσμένον» είδος, με τες ακτίνες ενός μόνον πτερυγίου όπως στο CY_7. 60-61 στες 73 βολές έφκαλεν την σωστήν οικογένειαν πρώτην, τζ̌αι 70-71 βολές η σωστή οικογένεια ήτουν μες στες τρεις πρώτες.</figcaption>
 </figure>
 
@@ -664,7 +664,7 @@ $$
 ## Με ποιους μοιάζει το CY_7;
 
 <figure id="cy7-ranking">
-  <img src="media/cy7-identification/cy7-ranking.svg" width="640" height="434" alt="Dot plot of the distance score from CY_7 to ten families. Carangidae 0.19 back up and 0.12 back down; Pomatomidae 0.76 and 0.65; Gempylidae 0.90 and 0.90; Centrolophidae 0.90 and 0.81; the other six 0.97 to 1.00.">
+  <img src="media/cy7-identification/cy7-ranking-en.svg" width="640" height="434" alt="Dot plot of the distance score from CY_7 to ten families. Carangidae 0.19 back up and 0.12 back down; Pomatomidae 0.76 and 0.65; Gempylidae 0.90 and 0.90; Centrolophidae 0.90 and 0.81; the other six 0.97 to 1.00.">
   <figcaption>How far CY_7 sits from each family, using all metrics and their errors. 0: CY_7 looks like a typical member of the family. 1: CY_7 looks nothing like the family.</figcaption>
 </figure>
 
@@ -677,7 +677,7 @@ Carangidae come first in both orientations: 0.19 with the back up, 0.12 with the
 The figure below shows a projection, from the 11-D space, where the fish were compared, onto a 2-D plane. It shows the 74 reference species and CY_7 into one picture, using principal component analysis ([PCA](https://en.wikipedia.org/wiki/Principal_component_analysis)). Each dot is the average of one species. The metrics are scaled as in the ranking ([the Mahalanobis distance above](#cy7-mahalanobis)), so an equal distance on the map means an equally large difference. To produce the map, missing values were filled with their family's average.
 
 <figure id="cy7-pca">
-  <img src="media/cy7-identification/cy7-pca.svg" width="760" height="470" alt="Two scatter plots, back up and back down, of 74 fish species coloured by family. Most Carangidae sit together at the bottom, the other families overlap above them. CY_7 lies among Carangidae, near their average, in both plots, and the three days' readings fall close together.">
+  <img src="media/cy7-identification/cy7-pca-en.svg" width="760" height="470" alt="Two scatter plots, back up and back down, of 74 fish species coloured by family. Most Carangidae sit together at the bottom, the other families overlap above them. CY_7 lies among Carangidae, near their average, in both plots, and the three days' readings fall close together.">
   <figcaption>CY_7 among the 74 reference species, with the fish back up and back down. Rings are family averages. The hollow diamonds show where the three individual measurements of CY_7 fall, the solid diamond shows their average.</figcaption>
 </figure>
 

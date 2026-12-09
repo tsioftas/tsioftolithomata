@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 660" width="1080" height="660" role="img" aria-labelledby="title desc">
-  <title id="title">Τα πτερύγια τζ̌αι ο νούρος</title>
-  <desc id="desc">Σχέδιον του πίσω μέρους ενός Καραντζ̌ίδη, με την ράσ̌ην πάνω. Φαίνουνται τα πτερύγια με τες μαλαχτές ακτίνες, τα χώρκα αγκάθκια ομπρός που το εδρικόν τζ̌αι η διχάλα του νούρου. Το μιτσίν σχέδιον δείχνει πού εν τα πτερυγιούθκια.</desc>
+  <title id="title">Τὰ πτερύγια καὶ ἡ οὐρά</title>
+  <desc id="desc">Διάγραμμα τοῦ ὄπισθεν μέρους Καραγγίδου τινός, τῶν νώτων ἄνω ὄντων. Φαίνεται τά τε πτερύγια μετὰ τῶν μαλακῶν ἀκτίνων καὶ αἱ χωρισταὶ ἄκανθαι πρὸ τοῦ ἑδρικοῦ καὶ ἡ σχίσις τῆς οὐρᾶς. Τὸ δὲ μικρὸν διάγραμμα δηλοῖ ὅπου τὰ πτερυγίδια.</desc>
   <metadata>Original schematic. Anatomical references: W. F. Smith-Vaniz, Carangidae, https://www.fao.org/4/x2400e/x2400e51.pdf (pp. 2659–2660); B. B. Collette, Scombridae, https://www.fao.org/4/y4162e/y4162e52.pdf (family, p. 1836; Scomber colias, p. 1848). Rays are schematic.</metadata>
   <defs>
     <linearGradient id="flank" x1="0" y1="0" x2=".12" y2="1" gradientUnits="objectBoundingBox">
@@ -22,12 +22,12 @@
       .outline { stroke:#304542; stroke-width:3.1; stroke-linecap:round; stroke-linejoin:round }
       .ray { fill:none; stroke:#496662; stroke-width:2.1; stroke-linecap:round; stroke-linejoin:round }
       .tail-ray { fill:none; stroke:#597973; stroke-width:1.7; stroke-linecap:round }
-      .label { font:600 22px "Noto Sans","DejaVu Sans",sans-serif; fill:#253e3b }
-      .leader { fill:none; stroke:#155952; stroke-width:2; stroke-linejoin:round; stroke-linecap:round; paint-order:stroke }
-      .point { fill:#155952; stroke:#fffdf5; stroke-width:1.7 }
+      .label { font:600 22px "Noto Sans","DejaVu Sans",sans-serif; fill:var(--fig-ink, #253e3b) }
+      .leader { fill:none; stroke:var(--fig-teal, #155952); stroke-width:2; stroke-linejoin:round; stroke-linecap:round; paint-order:stroke }
+      .point { fill:var(--fig-teal, #155952); stroke:var(--fig-ground, #fffdf5); stroke-width:1.7 }
     </style>
   </defs>
-  <rect width="1080" height="660" fill="#efe4cc"/>
+  <rect width="1080" height="660" style="fill:var(--fig-ground, #efe4cc)"/>
   <!-- The left edge crops the body; the dorsal surface is uppermost. -->
   <g clip-path="url(#field)">
     <!-- Spinous first dorsal, followed by a separate soft dorsal. -->
@@ -64,11 +64,11 @@
   </g>
   <!-- Callouts to actual strokes, with a shared line for the two free spines. -->
   <g class="label">
-    <text x="33" y="50">Χώρκα ραχιαίον<tspan x="33" dy="29">με αγκάθκια</tspan></text>
-    <text x="326" y="50">Μαλαχτές ακτίνες<tspan x="326" dy="29">του ραχιαίου</tspan></text>
-    <text x="865" y="223">Βαθκειά διχάλα<tspan x="865" dy="29">του νούρου</tspan></text>
-    <text x="33" y="515">Χώρκα αγκάθκια<tspan x="33" dy="29">ομπρός που το εδρικόν</tspan></text>
-    <text x="357" y="515">Μαλαχτές ακτίνες<tspan x="357" dy="29">του εδρικού</tspan></text>
+    <text x="33" y="50">Χωριστὸν νωτιαῖον<tspan x="33" dy="29">μετ᾽ ἀκανθῶν</tspan></text>
+    <text x="326" y="50">Μαλακαὶ ἀκτῖνες<tspan x="326" dy="29">τοῦ νωτιαίου</tspan></text>
+    <text x="865" y="223">Βαθεῖα σχίσις<tspan x="865" dy="29">τῆς οὐρᾶς</tspan></text>
+    <text x="33" y="515">Χωρισταὶ ἄκανθαι<tspan x="33" dy="29">πρὸ τοῦ ἑδρικοῦ</tspan></text>
+    <text x="357" y="515">Μαλακαὶ ἀκτῖνες<tspan x="357" dy="29">τοῦ ἑδρικοῦ</tspan></text>
   </g>
   <g class="leader">
     <path d="M93 94 V130 L55 178 M412 94 V148 L365 216"/>
@@ -83,8 +83,8 @@
   </g>
   <!-- Posterior detail of a scombrid. The larger fins continue off the left edge. -->
   <g transform="translate(615 458)">
-    <rect x="0" y="0" width="442" height="179" rx="15" fill="#eef0e4" stroke="#bccabe" stroke-width="1.5"/>
-    <text class="label" x="19" y="34">Πτερυγιούθκια</text>
+    <rect x="0" y="0" width="442" height="179" rx="15" style="fill:var(--fig-body, #eef0e4); stroke:var(--fig-vert, #bccabe)" stroke-width="1.5"/>
+    <text class="label" x="19" y="34">Πτερυγίδια</text>
     <svg x="20" y="64" width="404" height="103" viewBox="20 64 404 103" overflow="hidden">
       <g stroke="#435752" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
         <g fill="url(#fin)">
@@ -102,6 +102,6 @@
         <path fill="none" stroke="#79998c" stroke-width="1" d="M-20 107 Q85 100 184 112 Q279 123 356 120"/>
       </g>
     </svg>
-    <path fill="none" stroke="#155952" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M193 29 H225 L244 95 M240 91 L244 95 L245 89"/>
+    <path fill="none" style="stroke:var(--fig-teal, #155952)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M193 29 H225 L244 95 M240 91 L244 95 L245 89"/>
   </g>
 </svg>

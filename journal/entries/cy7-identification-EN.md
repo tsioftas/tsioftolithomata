@@ -22,7 +22,7 @@ slug: cy7-identification-en
 
 ## Description
 
-CY_7 is a fish from [Alassa](../localities/alassa), from the Middle Miocene layers. The fossil is very well preserved, with details such as all the bones, the fins, the body, the fine structure of the fins, possibly scales and more. The rock is broken into two pieces: one with the tail, which is complete, and one with the body of the fish. Small pieces of its counterpart also survive. The head is missing, along with part of the body (either part of the back or of the belly).
+CY_7 is a fish from [Alassa](../localities/alassa), where the sediments are dated to the Middle Miocene. The fossil is very well preserved, with details such as all the bones, the fins, the body, the fine structure of the fins, possibly scales and more. The rock is broken into two pieces: one with the tail, which is complete, and one with the body of the fish. Small pieces of its counterpart also survive. The head is missing, along with part of the body.
 
 <figure>
   <img src="/images/cy_collection/sample7/U7_2.jpg" alt="CY_7: a fossil fish without a head on white rock, with a 2-euro coin next to it.">
@@ -86,12 +86,12 @@ If the back is on top, the separate spines belong to the dorsal fin. If it is at
 
 # Method
 
-## Sorting out the families
+## Settling family matters
 
 After examining the fossil, I started my research by first looking for which fish had already been found at the same place:
 
 
-**1. What the photos show.** A tail with a deep fork. One fin on each side that reaches the tail. One is not preserved whole, but as far as can be seen it looks symmetrical with the other. The fin that is preserved whole has about 22 rays, which are branched and possibly segmented. In front of the whole fin, separately, 3-4 spines/rays can be seen.
+**1. What the photos show.** A tail with a deep fork. One fin on each side that reaches the tail. One is not preserved whole, but as far as can be seen it looks symmetrical with the other. A quick count gives about 22 rays on the fin that is preserved whole, which are branched and possibly segmented. In front of the whole fin, separately, 3-4 spines/rays can be seen.
 
 **2. Which fish are found at Alassa.** From what I found at first, the most common fish at Alassa are pipefish (Syngnathidae), and less often sardines (Clupeidae) and cutlassfish (Trichiuridae) ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf), p. 1036).
 
@@ -131,7 +131,7 @@ Since I am not an expert, I turned to Claude to do research and find the familie
 
 <table class="cy7-screen" id="cy7-family-table">
   <caption>
-    <img class="cy7-screen-key" src="media/cy7-identification/cy7-table-key.svg" alt="Drawing showing the separate dorsal fin, the separate spines in front of the anal fin, the soft rays of each fin, the fork of the tail and finlets.">
+    <img class="cy7-screen-key" src="media/cy7-identification/cy7-table-key-en.svg" alt="Drawing showing the separate dorsal fin, the separate spines in front of the anal fin, the soft rays of each fin, the fork of the tail and finlets.">
     <strong>Which family has these traits together?</strong>
     CY_7 shows separate spines or rays in front of the anal or dorsal fin, a deep fork in the tail, and continuous rays all the way back in both the dorsal and the anal fin, without finlets.
   </caption>
@@ -476,7 +476,7 @@ To compare fish of different sizes, I need a common unit. CY_7 has no head, so I
 <div class="cy7-formula"><math display="block"><mrow><mfrac><msub><mi>ℓ</mi><mi>d</mi></msub><mi>h</mi></mfrac><mo separator="true">,</mo><mspace width="1.5em"/><mfrac><msub><mi>ℓ</mi><mi>a</mi></msub><mi>h</mi></mfrac></mrow></math></div>
 
 </div>
-<figure><img src="media/cy7-identification/cy7-metric-stalk-length.svg" width="480" height="340" alt="Two measures of the stalk with arrows: from the end of the dorsal and from the end of the anal fin to B, along the axis."></figure>
+<figure><img src="media/cy7-identification/cy7-metric-stalk-length-en.svg" width="480" height="408" alt="Two measures of the stalk with arrows: from the end of the dorsal and from the end of the anal fin to B, along the axis."></figure>
 </div>
 
 <div class="cy7-metric" id="cy7-m-fin-angle">
@@ -487,7 +487,7 @@ To compare fish of different sizes, I need a common unit. CY_7 has no head, so I
 <div class="cy7-formula"><math display="block"><mrow><msub><mi>θ</mi><mi>d</mi></msub><mo separator="true">,</mo><mspace width="1.5em"/><msub><mi>θ</mi><mi>a</mi></msub></mrow></math></div>
 
 </div>
-<figure><img src="media/cy7-identification/cy7-metric-fin-angle.svg" width="280" height="260" alt="Two lines from T to the end of the dorsal and of the anal fin, with their angle to the axis marked."></figure>
+<figure><img src="media/cy7-identification/cy7-metric-fin-angle-en.svg" width="280" height="260" alt="Two lines from T to the end of the dorsal and of the anal fin, with their angle to the axis marked."></figure>
 </div>
 
 <div class="cy7-metric" id="cy7-m-fin-base">
@@ -498,7 +498,7 @@ To compare fish of different sizes, I need a common unit. CY_7 has no head, so I
 <div class="cy7-formula"><math display="block"><mrow><mfrac><mi>b</mi><mi>h</mi></mfrac></mrow></math></div>
 
 </div>
-<figure><img src="media/cy7-identification/cy7-metric-fin-base.svg" width="480" height="260" alt="The bases of the dorsal and anal fin marked."></figure>
+<figure><img src="media/cy7-identification/cy7-metric-fin-base-en.svg" width="480" height="278" alt="The bases of the dorsal and anal fin marked."></figure>
 </div>
 
 <div class="cy7-metric" id="cy7-m-soft-rays">
@@ -518,7 +518,7 @@ To compare fish of different sizes, I need a common unit. CY_7 has no head, so I
 <div class="cy7-formula"><math display="block"><mrow><mfrac><mi>H</mi><mi>h</mi></mfrac></mrow></math></div>
 
 </div>
-<figure><img src="media/cy7-identification/cy7-metric-tail-height.svg" width="400" height="215" alt="The height of the tail fin, at right angles to the axis."></figure>
+<figure><img src="media/cy7-identification/cy7-metric-tail-height-en.svg" width="400" height="245" alt="The height of the tail fin, at right angles to the axis."></figure>
 </div>
 
 <div class="cy7-metric" id="cy7-m-longest-ray">
@@ -529,7 +529,7 @@ To compare fish of different sizes, I need a common unit. CY_7 has no head, so I
 <div class="cy7-formula"><math display="block"><mrow><mfrac><mi>r</mi><mi>h</mi></mfrac></mrow></math></div>
 
 </div>
-<figure><img src="media/cy7-identification/cy7-metric-longest-ray.svg" width="400" height="215" alt="The longest ray of the tail fin marked from its root to its tip."></figure>
+<figure><img src="media/cy7-identification/cy7-metric-longest-ray-en.svg" width="400" height="245" alt="The longest ray of the tail fin marked from its root to its tip."></figure>
 </div>
 
 <div class="cy7-metric" id="cy7-m-tail-aspect">
@@ -540,7 +540,7 @@ To compare fish of different sizes, I need a common unit. CY_7 has no head, so I
 <div class="cy7-formula"><math display="block"><mrow><mfrac><msup><mi>H</mi><mn>2</mn></msup><mi>A</mi></mfrac></mrow></math></div>
 
 </div>
-<figure><img src="media/cy7-identification/cy7-metric-tail-aspect.svg" width="400" height="215" alt="The area of the tail fin shaded and its height, with the ratio height² over area."></figure>
+<figure><img src="media/cy7-identification/cy7-metric-tail-aspect-en.svg" width="400" height="245" alt="The area of the tail fin shaded and its height, with the ratio height² over area."></figure>
 </div>
 
 <div class="cy7-metric" id="cy7-m-depth-vertebra">
@@ -551,7 +551,7 @@ To compare fish of different sizes, I need a common unit. CY_7 has no head, so I
 <div class="cy7-formula"><math display="block"><mrow><mfrac><mi>h</mi><mi>v</mi></mfrac><mo separator="true">,</mo><mspace width="1.5em"/><mi>v</mi><mo>=</mo><mi mathvariant="normal">median</mi><mo>(</mo><msub><mi>λ</mi><mn>2</mn></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>λ</mi><mn>6</mn></msub><mo>)</mo></mrow></math></div>
 
 </div>
-<figure><img src="media/cy7-identification/cy7-metric-depth-vertebra.svg" width="330" height="225" alt="The stalk with its narrowest height and vertebrae 2–6."></figure>
+<figure><img src="media/cy7-identification/cy7-metric-depth-vertebra-en.svg" width="330" height="232" alt="The stalk with its narrowest height and vertebrae 2–6."></figure>
 </div>
 
 <div class="cy7-metric" id="cy7-m-taper">
@@ -562,7 +562,7 @@ To compare fish of different sizes, I need a common unit. CY_7 has no head, so I
 <div class="cy7-formula"><math display="block"><mrow><mfrac><mrow><mi mathvariant="normal">median</mi><mo>(</mo><msub><mi>λ</mi><mn>8</mn></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>λ</mi><mn>15</mn></msub><mo>)</mo></mrow><mrow><mi mathvariant="normal">median</mi><mo>(</mo><msub><mi>λ</mi><mn>2</mn></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>λ</mi><mn>6</mn></msub><mo>)</mo></mrow></mfrac></mrow></math></div>
 
 </div>
-<figure><img src="media/cy7-identification/cy7-metric-taper.svg" width="480" height="270" alt="Vertebrae 1–15 from the tail towards the head; 2–6 and 8–15 in different colours, 1 and 7 left out."></figure>
+<figure><img src="media/cy7-identification/cy7-metric-taper-en.svg" width="480" height="296" alt="Vertebrae 1–15 from the tail towards the head; 2–6 and 8–15 in different colours, 1 and 7 left out."></figure>
 </div>
 
 
@@ -648,7 +648,7 @@ First I tested the model on fish from the X-rays whose family I already knew, fo
 I did this for 73 of the 74 species. The Pomatomidae have only one species in all. Had I removed it, I would have had no other Pomatomidae to compare with.
 
 <figure id="cy7-known-fish-test">
-  <img src="media/cy7-identification/cy7-known-fish-test.svg" width="520" height="266" alt="How often the model found the right family for a &quot;hidden&quot; species, with the rays of only one fin as on CY_7. 60-61 times out of 73 it put the right family first, and 70-71 times the right family was in the top three.">
+  <img src="media/cy7-identification/cy7-known-fish-test-en.svg" width="520" height="266" alt="How often the model found the right family for a &quot;hidden&quot; species, with the rays of only one fin as on CY_7. 60-61 times out of 73 it put the right family first, and 70-71 times the right family was in the top three.">
   <figcaption>How often the model found the right family for a "hidden" species, with the rays of only one fin as on CY_7. 60-61 times out of 73 it put the right family first, and 70-71 times the right family was in the top three.</figcaption>
 </figure>
 
@@ -663,7 +663,7 @@ I also tried hiding whole families of fish. Most of the time, the fish did not c
 ## What does CY_7 look like?
 
 <figure id="cy7-ranking">
-  <img src="media/cy7-identification/cy7-ranking.svg" width="640" height="434" alt="Dot plot of the distance score from CY_7 to ten families. Carangidae 0.19 back up and 0.12 back down; Pomatomidae 0.76 and 0.65; Gempylidae 0.90 and 0.90; Centrolophidae 0.90 and 0.81; the other six 0.97 to 1.00.">
+  <img src="media/cy7-identification/cy7-ranking-en.svg" width="640" height="434" alt="Dot plot of the distance score from CY_7 to ten families. Carangidae 0.19 back up and 0.12 back down; Pomatomidae 0.76 and 0.65; Gempylidae 0.90 and 0.90; Centrolophidae 0.90 and 0.81; the other six 0.97 to 1.00.">
   <figcaption>How far CY_7 sits from each family, using all metrics and their errors. 0: CY_7 looks like a typical member of the family. 1: CY_7 looks nothing like the family.</figcaption>
 </figure>
 
@@ -676,7 +676,7 @@ Carangidae come first in both orientations: 0.19 with the back up, 0.12 with the
 The figure below shows a projection of the 11-D space, where the fish were compared, onto a 2-D plane. It puts the 74 reference species and CY_7 into one picture, using principal component analysis ([PCA](https://en.wikipedia.org/wiki/Principal_component_analysis)). Each dot is the average of one species. The metrics are scaled as in the ranking ([the Mahalanobis distance above](#cy7-mahalanobis)), so an equal distance on the map means an equally large difference. To produce the map, missing values were filled with their family's average.
 
 <figure id="cy7-pca">
-  <img src="media/cy7-identification/cy7-pca.svg" width="760" height="470" alt="Two scatter plots, back up and back down, of 74 fish species coloured by family. Most Carangidae sit together at the bottom, the other families overlap above them. CY_7 lies among Carangidae, near their average, in both plots, and the three days' readings fall close together.">
+  <img src="media/cy7-identification/cy7-pca-en.svg" width="760" height="470" alt="Two scatter plots, back up and back down, of 74 fish species coloured by family. Most Carangidae sit together at the bottom, the other families overlap above them. CY_7 lies among Carangidae, near their average, in both plots, and the three days' readings fall close together.">
   <figcaption>CY_7 among the 74 reference species, with the fish back up and back down. Rings are family averages. The hollow diamonds show where the three individual measurements of CY_7 fall, the solid diamond shows their average.</figcaption>
 </figure>
 

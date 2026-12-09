@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 660" width="1080" height="660" role="img" aria-labelledby="title desc">
+  <title id="title">The fins and the tail</title>
+  <desc id="desc">Drawing of the rear part of a carangid, back up. It shows the fins with their soft rays, the separate spines in front of the anal fin and the fork of the tail. The small drawing shows where finlets are.</desc>
+  <metadata>Original schematic. Anatomical references: W. F. Smith-Vaniz, Carangidae, https://www.fao.org/4/x2400e/x2400e51.pdf (pp. 2659–2660); B. B. Collette, Scombridae, https://www.fao.org/4/y4162e/y4162e52.pdf (family, p. 1836; Scomber colias, p. 1848). Rays are schematic.</metadata>
+  <defs>
+    <linearGradient id="flank" x1="0" y1="0" x2=".12" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#618e8c"/>
+      <stop offset=".34" stop-color="#a7c8bc"/>
+      <stop offset=".68" stop-color="#dfdfbe"/>
+      <stop offset="1" stop-color="#f6ebd0"/>
+    </linearGradient>
+    <linearGradient id="fin" x2=".78" y2=".85">
+      <stop stop-color="#79a29a"/>
+      <stop offset="1" stop-color="#dddcad"/>
+    </linearGradient>
+    <linearGradient id="tail" x2=".82" y2=".75">
+      <stop stop-color="#6b9990"/>
+      <stop offset="1" stop-color="#dfd7ab"/>
+    </linearGradient>
+    <clipPath id="field"><rect x="20" y="112" width="863" height="334" rx="8"/></clipPath>
+    <style>
+      .outline { stroke:#304542; stroke-width:3.1; stroke-linecap:round; stroke-linejoin:round }
+      .ray { fill:none; stroke:#496662; stroke-width:2.1; stroke-linecap:round; stroke-linejoin:round }
+      .tail-ray { fill:none; stroke:#597973; stroke-width:1.7; stroke-linecap:round }
+      .label { font:600 22px "Noto Sans","DejaVu Sans",sans-serif; fill:var(--fig-ink, #253e3b) }
+      .leader { fill:none; stroke:var(--fig-teal, #155952); stroke-width:2; stroke-linejoin:round; stroke-linecap:round; paint-order:stroke }
+      .point { fill:var(--fig-teal, #155952); stroke:var(--fig-ground, #fffdf5); stroke-width:1.7 }
+    </style>
+  </defs>
+  <rect width="1080" height="660" style="fill:var(--fig-ground, #efe4cc)"/>
+  <!-- The left edge crops the body; the dorsal surface is uppermost. -->
+  <g clip-path="url(#field)">
+    <!-- Spinous first dorsal, followed by a separate soft dorsal. -->
+    <path class="outline" fill="url(#fin)" d="M-8 228 Q19 200 31 149 Q41 164 59 161 Q69 175 88 173 Q98 184 114 182 Q126 194 142 191 Q153 201 175 203 L187 217Z"/>
+    <path class="ray" d="M14 220 31 149 M47 215 59 161 M78 211 88 173 M106 208 114 182 M137 208 142 191"/>
+    <path class="outline" fill="url(#fin)" d="M212 213 Q245 174 288 133 Q293 131 291 137 Q280 167 276 177 Q324 185 375 202 Q449 224 509 242 Q561 257 615 263 Q625 265 633 273 L644 282 Q490 279 372 251Z"/>
+    <g class="ray">
+      <path d="M223 216 Q251 171 287 137 M236 218 Q258 184 280 161 M255 220 Q276 191 286 179 M275 222 Q291 199 306 184 M298 226 Q312 205 327 188 M323 232 Q338 212 349 195 M351 238 Q364 218 374 203 M380 245 Q391 229 400 210 M409 252 Q420 236 428 218 M439 260 Q449 242 455 225 M469 265 Q479 250 486 235 M500 269 Q508 256 516 245 M531 274 Q539 263 546 252 M562 277 576 259 M590 279 600 263 M616 279 622 268"/>
+      <path d="m317 200 3-14 m42 29 4-14 m54 35 2-17 m56 33 5-16 m52 31 3-14" opacity=".65" stroke-width="1.3"/>
+    </g>
+    <!-- The spines sit ahead of the anal fin with a visible gap. -->
+    <g class="outline" fill="#ddad76">
+      <path d="M107 376 Q115 396 122 419 Q122 423 125 418 Q132 396 124 376Z"/>
+      <path d="M149 375 Q158 393 165 407 Q167 411 168 406 Q172 388 166 373Z"/>
+    </g>
+    <path class="outline" fill="url(#fin)" d="M237 367 Q260 393 284 431 Q287 436 287 431 Q284 408 282 397 Q351 378 413 363 Q491 344 556 331 Q603 321 635 316 L648 307 Q488 308 366 332Z"/>
+    <g class="ray">
+      <path d="M247 364 Q263 391 284 429 M264 361 Q275 385 284 407 M283 358 Q292 377 301 391 M306 356 Q316 371 325 384 M332 351 Q341 367 352 377 M360 347 Q370 359 380 371 M389 341 Q398 355 407 364 M419 336 Q429 348 439 357 M449 329 Q460 342 470 349 M480 323 Q490 336 501 343 M511 319 Q523 332 533 336 M543 316 Q553 325 563 329 M576 312 591 323 M602 308 617 319"/>
+      <path d="m294 377 3 15 m47-25 5 12 m48-26 5 12 m55-23 6 9 m54-23 5 9" opacity=".65" stroke-width="1.3"/>
+    </g>
+    <!-- Forked caudal fin. The inner trailing edges meet at the notch. -->
+    <path class="outline" fill="url(#tail)" d="M653 283 Q686 280 720 253 Q768 212 844 141 Q849 136 848 141 Q833 187 804 237 Q783 272 755 292 Q779 309 802 342 Q833 387 852 436 Q854 442 849 438 Q779 379 732 341 Q694 311 652 307Z"/>
+    <g class="tail-ray">
+      <path d="M677 287 Q755 248 841 148 M683 288 Q767 245 833 177 M689 289 Q766 254 822 201 M694 291 Q764 263 807 229 M697 292 Q752 279 789 253 M692 294 Q733 287 755 292 M695 296 Q759 314 792 330 M690 298 Q757 324 808 357 M684 299 Q761 336 823 385 M680 302 Q758 343 840 418 M676 303 Q753 348 849 436"/>
+    </g>
+    <!-- Flank and lateral line. -->
+    <path class="outline" fill="url(#flank)" d="M-18 227 Q107 192 225 208 Q314 216 407 243 Q515 274 608 280 Q654 283 681 277 Q691 286 702 291 Q689 300 683 309 Q657 303 612 311 Q496 325 405 346 Q290 374 178 379 Q73 385 -18 368Z"/>
+    <path d="M-15 258 Q109 222 213 237 Q321 254 413 275 Q527 300 665 291" fill="none" stroke="#547b75" stroke-width="2.1" stroke-linecap="round"/>
+    <path d="M-12 263 Q106 227 212 242 Q322 260 412 279" fill="none" stroke="#d8e4ce" stroke-width="2.4" opacity=".75"/>
+    <g fill="none" stroke="#739487" stroke-linecap="round" opacity=".47" stroke-width="2">
+      <path d="M56 280 q6 6 12-1 m17-6 q5 6 11-1 m35 11 q6 6 12-1 m38-17 q5 6 11-1 m32 21 q6 6 11 0 m49-3 q6 6 11-1 m66 11 q6 5 12 0 m43-3 q6 6 11 0 m43 8 q6 5 11 0"/>
+      <path d="M69 310 q6 6 11-1 m34-8 q6 6 11-1 m53 20 q6 6 11 0 m69-5 q5 6 11 0 m45-8 q6 6 12 0"/>
+    </g>
+  </g>
+  <!-- Callouts to actual strokes, with a shared line for the two free spines. -->
+  <g class="label">
+    <text x="33" y="50">Separate dorsal<tspan x="33" dy="29">with spines</tspan></text>
+    <text x="326" y="50">Soft rays<tspan x="326" dy="29">of the dorsal</tspan></text>
+    <text x="865" y="223">Deep fork<tspan x="865" dy="29">of the tail</tspan></text>
+    <text x="33" y="515">Separate spines<tspan x="33" dy="29">in front of the anal</tspan></text>
+    <text x="357" y="515">Soft rays<tspan x="357" dy="29">of the anal</tspan></text>
+  </g>
+  <g class="leader">
+    <path d="M93 94 V130 L55 178 M412 94 V148 L365 216"/>
+    <path d="M917 270 V292 H763"/>
+    <path d="M92 486 V458 L123 414 M92 458 H139 L165 403"/>
+    <path d="M432 486 V405 L400 357"/>
+  </g>
+  <g class="point">
+    <circle cx="55" cy="178" r="4"/><circle cx="365" cy="216" r="4"/>
+    <circle cx="755" cy="292" r="4"/><circle cx="123" cy="414" r="3.8"/>
+    <circle cx="165" cy="403" r="3.8"/><circle cx="400" cy="357" r="4"/>
+  </g>
+  <!-- Posterior detail of a scombrid. The larger fins continue off the left edge. -->
+  <g transform="translate(615 458)">
+    <rect x="0" y="0" width="442" height="179" rx="15" style="fill:var(--fig-body, #eef0e4); stroke:var(--fig-vert, #bccabe)" stroke-width="1.5"/>
+    <text class="label" x="19" y="34">Finlets</text>
+    <svg x="20" y="64" width="404" height="103" viewBox="20 64 404 103" overflow="hidden">
+      <g stroke="#435752" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <g fill="url(#fin)">
+          <path d="M-36 87 L-21 47 Q17 66 73 76 Q127 87 184 95 L190 100 L-36 101Z"/>
+          <path d="M-36 140 L-19 183 Q30 165 80 157 Q143 149 191 145 L197 142 L-36 135Z"/>
+        </g>
+        <path fill="none" stroke="#67817a" stroke-width="1.15" d="M24 86 41 70 M45 85 58 74 M66 85 77 77 M87 87 95 80 M109 88 115 84 M22 150 41 164 M47 149 64 160 M73 148 86 156 M99 147 109 153"/>
+        <g fill="#9aa88e" stroke="#566a60" stroke-width=".95">
+          <path d="M207 101 Q212 98 215 94 Q215 98 218 101 L219 104Z M237 106 Q242 103 245 99 Q245 103 248 106 L249 109Z M264 111 Q269 108 272 105 Q272 108 275 111 L276 114Z M291 115 Q296 112 299 109 Q298 112 301 115 L302 117Z M318 118 Q322 115 325 112 Q325 115 327 117 L328 119Z"/>
+          <path d="M209 137 Q215 142 218 147 Q218 144 221 141 L221 137Z M237 134 Q243 138 246 142 Q246 139 249 135 L249 132Z M264 130 Q270 134 273 137 Q273 134 276 131 L276 128Z M291 126 Q297 130 300 132 Q300 129 303 126 L303 124Z M318 123 Q324 127 327 128 Q327 126 330 123 L330 121Z"/>
+        </g>
+        <path fill="url(#tail)" d="M354 117 Q372 113 389 99 Q402 89 414 85 Q408 96 396 107 Q386 116 383 120 Q390 131 410 150 Q398 147 385 137 Q369 125 354 123Z"/>
+        <path fill="none" stroke="#778c7f" stroke-width="1" d="M365 119 Q389 106 408 90 M368 120 Q387 112 399 102 M369 121 Q390 132 403 145"/>
+        <path fill="url(#flank)" d="M-36 87 Q61 77 149 90 C210 97 250 109 299 113 Q338 119 353 117 Q365 116 372 114 L379 120 L372 125 Q363 123 353 123 C318 124 283 130 249 135 Q155 152 80 151 Q15 152 -36 148Z"/>
+        <path fill="none" stroke="#79998c" stroke-width="1" d="M-20 107 Q85 100 184 112 Q279 123 356 120"/>
+      </g>
+    </svg>
+    <path fill="none" style="stroke:var(--fig-teal, #155952)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M193 29 H225 L244 95 M240 91 L244 95 L245 89"/>
+  </g>
+</svg>
