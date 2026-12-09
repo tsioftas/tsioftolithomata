@@ -2794,6 +2794,96 @@ html[data-theme="dark"] .cy7-screen th[scope="row"] img {
   white-space: nowrap;
 }
 
+/* CY_7 conclusion: verdict card */
+.cy7-verdict {
+  margin-block: 1.5rem 2rem;
+  padding: 1.4rem 1.5rem 1.2rem;
+  border: 1px solid var(--rule-2);
+  border-top: 4px solid var(--accent);
+  border-radius: 8px;
+  background: var(--ground-3);
+  box-shadow: var(--lift);
+}
+
+.cy7-verdict-head {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.cy7-verdict-head img {
+  flex: none;
+  width: 7.5rem;
+  height: auto;
+  margin: 0;
+  border-radius: 0;
+}
+
+html[data-theme="dark"] .cy7-verdict-head img {
+  filter: invert(1);
+}
+
+.cy7-verdict-head div {
+  display: flex;
+  flex-direction: column;
+}
+
+.cy7-verdict-kicker,
+.cy7-verdict-sub {
+  color: var(--ink-2);
+  font-size: .9rem;
+}
+
+.cy7-verdict-kicker {
+  text-transform: var(--caps);
+  letter-spacing: var(--caps-tracking);
+}
+
+.cy7-verdict-name {
+  font-family: var(--display);
+  font-size: clamp(1.9rem, 5vw, 2.6rem);
+  line-height: 1.1;
+  color: var(--accent);
+}
+
+.cy7-verdict-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  gap: 1rem;
+  margin: 1.25rem 0 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule);
+}
+
+.cy7-verdict-facts dt {
+  font-family: var(--display);
+  font-size: 1.6rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+
+.cy7-verdict-facts dd {
+  margin: .2rem 0 0;
+  color: var(--ink-2);
+  font-size: .9rem;
+  line-height: 1.4;
+}
+
+.cy7-verdict-link {
+  display: inline-block;
+  padding: .45rem 1rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.cy7-verdict-link:hover,
+.cy7-verdict-link:focus-visible {
+  filter: brightness(1.1);
+}
+
 @media (max-width: 600px) {
   .cy7-screen,
   .cy7-screen caption,

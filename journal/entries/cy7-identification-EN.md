@@ -55,7 +55,7 @@ CY_7 is a fish from [Alassa](../localities/alassa), where the sediments are date
 
 The body stays deep until well back, then narrows suddenly into the tail stalk. The dorsal and the anal fin are long and reach the tail stalk. The tail fin has a large fork. In front of one of the fins at least 3 smooth spines can be seen (there may be more on the missing piece), separate from the fin.
 
-On the tail there are also some things that look like plates or shields, but I am not sure. If they are scales, they would point to Carangidae, which often have spiny plates along the lateral line of the tail ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Carangidae)).
+On the tail there are also some things that look like plates or shields, but I am not sure. If they are scales, they would point to [Carangidae](../tree/animalia/chordata/osteichthyes/actinopterygii/carangidae/carangidae), which often have spiny plates along the lateral line of the tail ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?Family=Carangidae)).
 
 ## The first identification
 
@@ -745,7 +745,7 @@ Young fish die far more often than adults: in the early stages of life, the deat
 
 CY_7 comes from the Pakhna Formation at [Alassa](../localities/alassa), laid down in the Middle Miocene in "open-marine to hemi-pelagic" conditions ([Wallaard et al. 2023](https://www.palaeo-electronica.org/content/2023/3953-miocene-decapods-cyprus-anomura#:~:text=indicative%20of%20deposition%20in%20an%20open%2Dmarine%20to%20hemi%2Dpelagic%20environment)). The rock holds animals of the open water: drifting sea snails ([Janssen & Little 2010](https://doi.org/10.1111/j.1475-4983.2010.00993.x)), a paper nautilus ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf)) and small deep-water fish, mostly lanternfish and codlets, known from their otoliths ([Agathaggelou et al. 2018](https://ipc5.sciencesconf.org/data/IPC5_Abstract_Book.pdf#page=1028)). Fish from shallow water ended up there too. Skeletons of pipefish and sardines have been found at Alassa, along with cutlassfish ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf)). Pipefish are "usually limited to shallow water" ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=258)) and European sardines form schools in coastal waters ([FAO](https://www.fao.org/4/ac482e/AC482E11.pdf#page=6)). So the mud collected fish from many depths, not only those living near the seabed.
 
-I could not find any mention of a carangid found at Alassa so far, but that does not rule them out. Carangidae are "fast swimming predators of the waters above the reef and in the open sea" ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=314)), and one that died above the slope would sink into the same mud. They have also been reported from the Miocene of the Mediterranean.[^pbdb]
+I could not find any mention of a carangid found at Alassa so far, but that does not rule them out. [Carangidae](../tree/animalia/chordata/osteichthyes/actinopterygii/carangidae/carangidae) are "fast swimming predators of the waters above the reef and in the open sea" ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=314)), and one that died above the slope would sink into the same mud. They have also been reported from the Miocene of the Mediterranean.[^pbdb]
 
 <figure>
   <picture>
@@ -760,5 +760,22 @@ Of the families that follow in the ranking, Gempylidae and Centrolophidae live i
 [^pbdb]: Miocene records in the Paleobiology Database for [Carangidae](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Carangidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29), [Gempylidae](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Gempylidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29), [Centrolophidae](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Centrolophidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29) and [Pomatomidae](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Pomatomidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29), within a rough outline of the Mediterranean. Pomatomidae have none, but the database holds only [eight records](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Pomatomidae) of the family worldwide, so the gap says little.
 
 # Conclusion
+
+<aside class="cy7-verdict" aria-labelledby="cy7-verdict-name">
+  <div class="cy7-verdict-head">
+    <img src="media/cy7-identification/silhouettes/Carangidae.svg" alt="" width="120">
+    <div>
+      <span class="cy7-verdict-kicker">Most likely family</span>
+      <strong id="cy7-verdict-name" class="cy7-verdict-name">Carangidae</strong>
+      <span class="cy7-verdict-sub">a jack, lying back up</span>
+    </div>
+  </div>
+  <dl class="cy7-verdict-facts">
+    <div><dt>0.19</dt><dd>distance from Carangidae; the next family is at 0.76</dd></div>
+    <div><dt>~12.5 cm</dt><dd>with the tail fin; a small fish, maybe a young one</dd></div>
+    <div><dt>1st?</dt><dd>no carangid reported from Alassa before</dd></div>
+  </dl>
+  <a class="cy7-verdict-link" href="../tree/animalia/chordata/osteichthyes/actinopterygii/carangidae/carangidae" aria-describedby="cy7-verdict-name">Read more →</a>
+</aside>
 
 The fins, the measurements and the setting all allow Carangidae, and the measurements clearly favour them. The lead is large: as a carangid CY_7 would be an ordinary fish, while for six of the ten families it would be very unusual. CY_7 is most likely a carangid lying with its back up. It may be the first carangid reported from Alassa.
