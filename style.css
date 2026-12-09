@@ -2622,8 +2622,7 @@ a.crumb:hover {
   padding-inline-start: 1.25rem;
 }
 
-.cy7-screen,
-.cy7-traits {
+.cy7-screen {
   width: 100%;
   border-collapse: collapse;
   font-size: .9rem;
@@ -2634,8 +2633,7 @@ a.crumb:hover {
   table-layout: fixed;
 }
 
-.cy7-screen caption,
-.cy7-traits caption {
+.cy7-screen caption {
   padding: .75rem 0 1rem;
   color: var(--ink-2);
   text-align: start;
@@ -2659,9 +2657,7 @@ a.crumb:hover {
 }
 
 .cy7-screen th,
-.cy7-screen td,
-.cy7-traits th,
-.cy7-traits td {
+.cy7-screen td {
   padding: .65rem .5rem;
   border-bottom: 1px solid var(--rule);
   text-align: start;
@@ -2738,27 +2734,6 @@ html[data-theme="dark"] .cy7-screen th[scope="row"] img {
 
 .cy7-case {
   display: none;
-}
-
-.cy7-traits-scroll {
-  container-type: inline-size;
-  overflow-x: auto;
-}
-
-.cy7-traits {
-  min-width: 47rem;
-}
-
-.cy7-traits caption {
-  position: sticky;
-  left: 0;
-  width: 100cqi;
-}
-
-.cy7-traits th:first-child {
-  position: sticky;
-  left: 0;
-  background: var(--ground);
 }
 
 .cy7-notes {

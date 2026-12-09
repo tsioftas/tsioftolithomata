@@ -156,17 +156,17 @@ Since I am not an expert, I turned to Claude to do research and find the familie
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Carangidae.svg" alt="" width="72"><span title="Carangidae">Carangidae</span><sup><a href="#cy7-src-carangidae" aria-label="Sources for Carangidae">1</a></sup><span class="cy7-xray" title="Compared using measurements"><span aria-hidden="true">●</span><span class="cy7-sr">Compared using measurements</span></span></th>
       <td><span class="cy7-case">Back up · dorsal</span><b aria-label="Fits">✓</b> They have a front dorsal fin with spines, a rear one with one spine and 18-37 soft rays, and a deep fork in the tail.</td>
-      <td><span class="cy7-case">Back down · anal</span><b aria-label="Probably not">;✗</b> At most two separate spines in front of the anal fin; fewer than those seen on the fossil.</td>
+      <td><span class="cy7-case">Back down · anal</span><b aria-label="Probably not">?✗</b> At most two separate spines in front of the anal fin; fewer than those seen on the fossil.</td>
     </tr>
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Ruvettus.svg" alt="" width="72"><span title="Gempylidae">Gempylidae</span><sup><a href="#cy7-src-gempylidae" aria-label="Sources for Gempylidae">2</a></sup><span class="cy7-xray" title="Compared using measurements"><span aria-hidden="true">●</span><span class="cy7-sr">Compared using measurements</span></span></th>
       <td><span class="cy7-case">Back up · dorsal</span><b aria-label="Fits">✓</b> They have a front dorsal fin with spines, and a rear one with 0-1 spine and 17-44 soft rays. The tail is forked.</td>
-      <td><span class="cy7-case">Back down · anal</span><b aria-label="Probably not">;✗</b> At most two separate spines in front of the anal fin; fewer than those seen on the fossil.</td>
+      <td><span class="cy7-case">Back down · anal</span><b aria-label="Probably not">?✗</b> At most two separate spines in front of the anal fin; fewer than those seen on the fossil.</td>
     </tr>
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Nomeus.svg" alt="" width="72"><span title="Nomeidae">Nomeidae</span><sup><a href="#cy7-src-nomeidae" aria-label="Sources for Nomeidae">3</a></sup><span class="cy7-xray" title="Compared using measurements"><span aria-hidden="true">●</span><span class="cy7-sr">Compared using measurements</span></span></th>
       <td><span class="cy7-case">Back up · dorsal</span><b aria-label="Fits">✓</b> They have two separate dorsal fins, the front one with spines and the rear one with 0-3 spines and 15-32 soft rays. The tail is forked.</td>
-      <td><span class="cy7-case">Back down · anal</span><b aria-label="Maybe">;✓</b> The pelvic fins are long. If one is folded back on the fossil, its rays could be the ones seen separately in front of the anal fin.</td>
+      <td><span class="cy7-case">Back down · anal</span><b aria-label="Maybe">?✓</b> The pelvic fins are long. If one is folded back on the fossil, its rays could be the ones seen separately in front of the anal fin.</td>
     </tr>
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Pomatomus.svg" alt="" width="72"><span title="Pomatomidae">Pomatomidae</span><sup><a href="#cy7-src-pomatomidae" aria-label="Sources for Pomatomidae">4</a></sup><span class="cy7-xray" title="Compared using measurements"><span aria-hidden="true">●</span><span class="cy7-sr">Compared using measurements</span></span></th>
@@ -176,25 +176,25 @@ Since I am not an expert, I turned to Claude to do research and find the familie
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Sparidae.svg" alt="" width="72"><span title="Sparidae">Sparidae</span><sup><a href="#cy7-src-sparidae" aria-label="Sources for Sparidae">5</a></sup><span class="cy7-xray" title="Compared using measurements"><span aria-hidden="true">●</span><span class="cy7-sr">Compared using measurements</span></span></th>
       <td><span class="cy7-case">Back up · dorsal</span><b aria-label="Ruled out">✗</b> A single continuous dorsal fin.</td>
-      <td><span class="cy7-case">Back down · anal</span><b aria-label="Maybe">;✓</b> The pelvic fins are long. If one is folded back on the fossil, its rays could be the ones seen separately in front of the anal fin.</td>
+      <td><span class="cy7-case">Back down · anal</span><b aria-label="Maybe">?✓</b> The pelvic fins are long. If one is folded back on the fossil, its rays could be the ones seen separately in front of the anal fin.</td>
     </tr>
   </tbody>
   <tbody>
     <tr class="cy7-group"><th scope="rowgroup" colspan="3">Families that do not fit</th></tr>
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Tetragonurus.svg" alt="" width="72"><span title="Tetragonuridae">Tetragonuridae</span><sup><a href="#cy7-src-tetragonuridae" aria-label="Sources for Tetragonuridae">6</a></sup></th>
-      <td><span class="cy7-case">Back up · dorsal</span><b aria-label="Probably not">;✗</b> The rear dorsal and the anal fin end well before the tail. They do have two dorsal fins, though.</td>
+      <td><span class="cy7-case">Back up · dorsal</span><b aria-label="Probably not">?✗</b> The rear dorsal and the anal fin end well before the tail. They do have two dorsal fins, though.</td>
       <td><span class="cy7-case">Back down · anal</span><b aria-label="Ruled out">✗</b> A single anal fin.</td>
     </tr>
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Lampris.svg" alt="" width="72"><span title="Lampridae">Lampridae</span><sup><a href="#cy7-src-lampridae" aria-label="Sources for Lampridae">14</a></sup></th>
       <td><span class="cy7-case">Back up · dorsal</span><b aria-label="Ruled out">✗</b> A single continuous dorsal fin.</td>
-      <td><span class="cy7-case">Back down · anal</span><b aria-label="Probably not">;✗</b> A single anal fin; though it reaches the pelvic fins, so those could be what is seen separately on the fossil. But at that point the body shape is very distinctive, and that is not seen on the fossil.</td>
+      <td><span class="cy7-case">Back down · anal</span><b aria-label="Probably not">?✗</b> A single anal fin; though it reaches the pelvic fins, so those could be what is seen separately on the fossil. But at that point the body shape is very distinctive, and that is not seen on the fossil.</td>
     </tr>
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Mene.svg" alt="" width="72"><span title="Menidae">Menidae</span><sup><a href="#cy7-src-menidae" aria-label="Sources for Menidae">15</a></sup></th>
       <td><span class="cy7-case">Back up · dorsal</span><b aria-label="Ruled out">✗</b> A single continuous dorsal fin.</td>
-      <td><span class="cy7-case">Back down · anal</span><b aria-label="Probably not">;✗</b> A single anal fin; though it reaches the pelvic fins, so those could be what is seen separately on the fossil. But at that point the body shape is very distinctive, and that is not seen on the fossil.</td>
+      <td><span class="cy7-case">Back down · anal</span><b aria-label="Probably not">?✗</b> A single anal fin; though it reaches the pelvic fins, so those could be what is seen separately on the fossil. But at that point the body shape is very distinctive, and that is not seen on the fossil.</td>
     </tr>
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Trichiurus.svg" alt="" width="72"><span title="Trichiuridae">Trichiuridae</span><sup><a href="#cy7-src-trichiuridae" aria-label="Sources for Trichiuridae">16</a></sup></th>
@@ -228,7 +228,7 @@ Since I am not an expert, I turned to Claude to do research and find the familie
     </tr>
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Alosidae.svg" alt="" width="72"><span title="Alosidae">Alosidae</span><sup><a href="#cy7-src-alosidae" aria-label="Sources for Alosidae family traits">12</a></sup></th>
-      <td colspan="2"><span class="cy7-case">Both orientations</span><b aria-label="Probably not">;✗</b> In Alosidae the anal fin base is further behind the dorsal fin base. As far as can be seen from the fossil, they look like they overlap quite a lot. Also, Alosidae have no spines on their fins.</td>
+      <td colspan="2"><span class="cy7-case">Both orientations</span><b aria-label="Probably not">?✗</b> In Alosidae the anal fin base is further behind the dorsal fin base. As far as can be seen from the fossil, they look like they overlap quite a lot. Also, Alosidae have no spines on their fins.</td>
     </tr>
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Syngnathus.svg" alt="" width="72"><span title="Syngnathidae">Syngnathidae</span><sup><a href="#cy7-src-syngnathidae" aria-label="Sources for Syngnathidae">13</a></sup></th>
@@ -421,7 +421,7 @@ Where the tail fin was not spread open enough for its height and area to show pr
 
 <figure id="photo-xray-marks">
   <img src="media/cy7-identification/cy7-xray-landmarks.svg" width="585" height="354" alt="X-ray of a Florida pompano. The diamonds show where the base of the anal (bottom) and dorsal (top) fin starts and ends. The white dots show the joints of the backbone and T its end. The outline of the stalk is in purple and that of the tail fin in light blue. The light-blue dots show the roots of the middle rays of the tail fin and the yellow line the longest ray.">
-  <figcaption>X-ray of a <i>Florida pompano (Trachinotus carolinus)</i> from the <a href="https://www.gbif.org/occurrence/473199001">California Academy of Sciences</a>, with my own marks. In orange, where the base of the anal (bottom) and dorsal (top) fin starts and ends. The white dots show the joints of the backbone and T its end. The outline of the stalk is in purple and that of the tail fin in light blue. The light-blue dots show the roots of the middle rays of the tail fin and the yellow line the longest ray.</figcaption>
+  <figcaption>X-ray of a Florida pompano (<i>Trachinotus carolinus</i>) from the <a href="https://www.gbif.org/occurrence/473199001">California Academy of Sciences</a>, with my own marks. In orange, where the base of the anal (bottom) and dorsal (top) fin starts and ends. The white dots show the joints of the backbone and T its end. The outline of the stalk is in purple and that of the tail fin in light blue. The light-blue dots show the roots of the middle rays of the tail fin and the yellow line the longest ray.</figcaption>
 </figure>
 
 ## Analysis
@@ -715,7 +715,7 @@ $$
 
 <span id="cy7-size"></span>What is left of CY_7 measures about 7.6 cm, from the first vertebra I marked to the tip of the tail. The head and the front of the body are missing, so I estimated them from the known fish. On each X-ray I marked the tip of the snout (the computer made a first guess, which I checked) and measured the standard length, from the snout to T. Then every length I measured on both CY_7 and that fish (the last 15 vertebrae, the height and length of the stalk, the base of the fin, the longest ray and the height of the tail fin) gives the standard length CY_7 would have with that fish's proportions. I took the average of these for each fish.
 
-With the proportions of a carangid, CY_7 comes out at about 10 cm without the tail fin, or about 12.5 cm with it. Most other families give about the same, 8 to 10.5 cm. Only Gempylidae give a bigger fish, about 14 cm. So whatever its family, CY_7 was a fish of about 10 cm.
+With the proportions of a carangid, CY_7 comes out at about 10 cm without the tail fin, or about 12.5 cm with it. Most other families give about the same, 8 to 10.6 cm. Only Gempylidae give a bigger fish, about 14 cm. So whatever its family, CY_7 was a fish of about 10 cm.
 
 <figure id="cy7-recon" class="cy7-pair">
   <div style="position:relative;max-width:1600px;aspect-ratio:1600/499;overflow:hidden;border-radius:8px;background:#272218">
