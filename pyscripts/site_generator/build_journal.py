@@ -3,8 +3,10 @@ import re
 import sys
 from dataclasses import dataclass
 from datetime import datetime
+from html import unescape
 from pathlib import Path
 from typing import Any
+from xml.etree import ElementTree as ET
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
@@ -23,6 +25,8 @@ from .journal_views import load_views
 
 import frontmatter
 from markdown_it import MarkdownIt
+from mdit_py_plugins.dollarmath import dollarmath_plugin
+from mdit_py_plugins.footnote import footnote_plugin
 from mdit_py_plugins.front_matter import front_matter_plugin
 from mdit_py_plugins.tasklists import tasklists_plugin
 
@@ -30,6 +34,8 @@ _md = (
     MarkdownIt("commonmark", {"html": True, "linkify": True})
     .use(front_matter_plugin)
     .use(tasklists_plugin)
+    .use(footnote_plugin)
+    .use(dollarmath_plugin)  # $..$ / $$..$$ -> .math spans, typeset client-side by KaTeX
 )
 
 # Enable strikethrough
@@ -73,14 +79,20 @@ def add_toc(html: str, lang: str) -> tuple[str, str]:
         return html, ""
 
     label = TOC_LABEL.get(lang, TOC_LABEL["en"])
-    items = "".join(
-        f'<li class="toc-h{level}"><a href="#{slug}">{text}</a></li>'
-        for level, slug, text in headings
-    )
+    outline = ET.Element("ul")
+    ancestors: list[tuple[int, ET.Element]] = []
+    for index, (level, slug, text) in enumerate(headings):
+        while ancestors and ancestors[-1][0] >= level:
+            ancestors.pop()
+        siblings = ancestors[-1][1] if ancestors else outline
+        item = ET.SubElement(siblings, "li")
+        ET.SubElement(item, "a", href=f"#{slug}").text = unescape(text)
+        if index + 1 < len(headings) and headings[index + 1][0] > level:
+            ancestors.append((level, ET.SubElement(item, "ul")))
     toc = (
         f'<nav class="journal-toc" aria-label="{label}">'
-        f"<details open><summary>{label}</summary>"
-        f"<ul>{items}</ul></details></nav>"
+        f'<div class="toc-title">{label}</div>'
+        f"{ET.tostring(outline, encoding='unicode', method='html')}</nav>"
     )
     return html_with_ids, toc
 
@@ -136,6 +148,38 @@ def anchor_figures(html: str) -> str:
     """Give each figure an id from its photo's filename, e.g. #photo-lesnes-abbey,
     so the feed's thumbnails can open the entry at that photo."""
     return _FIGURE_RE.sub(r'<figure id="photo-\2">\1', html)
+
+
+_SVG_IMG_RE = re.compile(r'<img\s([^>]*?)\bsrc="(media/[^"]+\.svg)"([^>]*?)/?>')
+_ATTR_RE = re.compile(r'\b(width|height|alt|class)="([^"]*)"')
+
+
+def _scope_css(css: str, scope: str) -> str:
+    """Prefix every selector with #scope, so an inlined SVG's <style> stays inside it."""
+    return re.sub(r'([^{}]+)\{',
+                  lambda m: ",".join(f"#{scope} {s.strip()}" for s in m.group(1).split(",")) + "{", css)
+
+
+def inline_themed_svgs(html: str, root: Path) -> str:
+    """Inline <img> SVGs that draw in var(--fig-*) colours, so the dark theme reaches them."""
+    def sub(m: re.Match) -> str:
+        path = root / m.group(2)
+        svg = path.read_text(encoding="utf-8")
+        if "var(--fig-" not in svg:
+            return m.group(0)
+        attrs = dict(_ATTR_RE.findall(m.group(1) + m.group(3)))
+        scope = f"fig-{path.stem}"
+        svg = re.sub(r"<title[^>]*>.*?</title>|<desc[^>]*>.*?</desc>|\s*aria-labelledby=\"[^\"]*\"", "", svg, flags=re.S)
+        svg = re.sub(r'\bid="([^"]+)"', rf'id="{scope}-\1"', svg)
+        svg = re.sub(r"url\(#([^)]+)\)", rf"url(#{scope}-\1)", svg)
+        svg = re.sub(r"<style>(.*?)</style>", lambda s: f"<style>{_scope_css(s.group(1), scope)}</style>", svg, flags=re.S)
+        cls = " ".join(filter(None, ["fig-svg", attrs.get("class")]))
+        size = "".join(f' {k}="{attrs[k]}"' for k in ("width", "height") if k in attrs)
+        root_tag = re.sub(r'\s(width|height)="[^"]*"', "", svg[:svg.index(">")])  # size comes from the <img>
+        root_tag = root_tag.replace(
+            "<svg ", f'<svg id="{scope}" class="{cls}"{size} aria-label="{attrs.get("alt", "")}" ', 1)
+        return root_tag + svg[svg.index(">"):].rstrip()
+    return _SVG_IMG_RE.sub(sub, html)
 
 
 @dataclass
@@ -261,6 +305,7 @@ def main() -> int:
 
         html, narration = render_with_para_ids(post.content, slug)
         html = anchor_figures(html)
+        html = inline_themed_svgs(html, out_dir)
         html, toc = add_toc(html, lang)
         if lang == "cyp":
             cyp_narration.update(dict(narration))
@@ -329,6 +374,7 @@ def main() -> int:
             page_url=f"{BASE_URL}/{lang_variants(rel_path)[e.lang]}",
             og_image=f"{BASE_URL}/journal/{e.cover}" if e.cover else "",
             slug=e.slug,
+            has_math='class="math ' in e.html,
             # The nav dict prefixes the label with an emoji (📝); drop it so the
             # back link reads cleanly next to its "←" arrow.
             journal_label=re.sub(

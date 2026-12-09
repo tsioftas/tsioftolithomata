@@ -2449,8 +2449,7 @@ a.crumb:hover {
   line-height: 1.5;
 }
 
-.journal-toc summary {
-  cursor: pointer;
+.journal-toc .toc-title {
   font-weight: bold;
   color: var(--ink);
   text-transform: var(--caps);
@@ -2464,6 +2463,11 @@ a.crumb:hover {
   padding: 0;
 }
 
+.journal-toc ul ul {
+  margin: 0;
+  margin-inline-start: 14px;
+}
+
 .journal-toc li {
   display: block;
   margin: 0;
@@ -2474,14 +2478,8 @@ a.crumb:hover {
   border-top: 1px solid var(--rule);
 }
 
-.journal-toc li.toc-h2 {
-  padding-left: 22px;
+.journal-toc ul ul a {
   font-size: 0.92em;
-}
-
-.journal-toc li.toc-h3 {
-  padding-left: 44px;
-  font-size: 0.88em;
 }
 
 .journal-toc a {
@@ -2534,6 +2532,379 @@ a.crumb:hover {
   margin-top: 8px;
   color: var(--ink-3);
   font-size: 0.9rem;
+}
+
+/* Chart SVGs inlined by the build. They draw in var(--fig-*, light hex): light
+   mode uses the hex fallbacks, dark mode the values below. */
+.journal-entry-content svg.fig-svg {
+  display: block;
+  margin-inline: auto;
+  max-width: 100%;
+  height: auto;
+}
+
+:root {
+  --fig-ground: var(--ground);
+}
+
+:root[data-theme="dark"] {
+  --fig-ink:     var(--ink);
+  --fig-muted:   var(--ink-3);
+  --fig-outline: var(--ink-2);
+  --fig-track:   #3a3023;
+  --fig-body:    #2e261b;
+  --fig-vert:    #4a3e2e;
+  --fig-vert-a:  #7a6544;
+  --fig-mint:    #2c5a55;
+  --fig-peach:   #8a4f2c;
+  --fig-grey:    #6b604f;
+  /* Families: validated for CVD and contrast on --ground. */
+  --fig-teal:    #18a7a1;
+  --fig-rust:    #c04732;
+  --fig-gold:    #aca220;
+  --fig-plum:    #9675cc;
+}
+
+/* Headings: h1 underlined, h2 accent bar above, h3 larger display, h4 italic accent. */
+.journal-entry-content h1 {
+  font-size: 2rem;
+  margin: 3.5rem 0 1.25rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--rule-2);
+}
+
+.journal-entry-content h2 {
+  font-size: 1.65rem;
+  margin: 2.75rem 0 1rem;
+}
+
+.journal-entry-content h2::before {
+  content: "";
+  display: block;
+  width: 2.5rem;
+  height: 2px;
+  margin-bottom: 0.6rem;
+  background: var(--accent);
+}
+
+/* An h2 right under its h1 needs no extra gap. */
+.journal-entry-content h1 + h2 {
+  margin-top: 1.5rem;
+}
+
+.journal-entry-content h3 {
+  font-size: 1.4rem;
+  margin: 2.25rem 0 0.75rem;
+}
+
+.journal-entry-content h4 {
+  font-size: 1.15rem;
+  font-style: italic;
+  color: var(--accent);
+  margin: 1.75rem 0 0.5rem;
+}
+
+/* Footnotes: set apart from the closing section. */
+.journal-entry-content .footnotes-sep {
+  width: 8rem;
+  margin: 3.5rem 0 1.25rem;
+  border: 0;
+  border-top: 1px solid var(--rule-2);
+}
+
+.journal-entry-content .footnotes {
+  color: var(--ink-2);
+  font-size: 0.875rem;
+  line-height: 1.55;
+}
+
+.journal-entry-content .footnotes-list {
+  padding-inline-start: 1.25rem;
+}
+
+.cy7-screen {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .9rem;
+  line-height: 1.45;
+}
+
+.cy7-screen {
+  table-layout: fixed;
+}
+
+.cy7-screen caption {
+  padding: .75rem 0 1rem;
+  color: var(--ink-2);
+  text-align: start;
+}
+
+.cy7-screen caption {
+  border-bottom: 2px solid var(--rule-2);
+}
+
+.cy7-screen caption strong {
+  display: block;
+  margin: .85rem 0 .25rem;
+  color: var(--ink);
+  font-size: 1.1rem;
+}
+
+.cy7-screen-key {
+  width: 100%;
+  max-width: 40rem;
+  margin-inline: auto;
+}
+
+.cy7-screen th,
+.cy7-screen td {
+  padding: .65rem .5rem;
+  border-bottom: 1px solid var(--rule);
+  text-align: start;
+  vertical-align: top;
+}
+
+.cy7-screen thead th {
+  position: sticky;
+  top: var(--page-header-height, 60px);
+  z-index: 1;
+  background: var(--ground);
+}
+
+.cy7-screen,
+.cy7-notes li[id] {
+  scroll-margin-top: calc(var(--page-header-height, 60px) + 1rem);
+}
+
+.cy7-screen thead th:first-child {
+  width: 22%;
+}
+
+.cy7-screen small {
+  display: block;
+  margin-top: .25rem;
+  font-size: .85em;
+  font-weight: normal;
+}
+
+.cy7-screen .cy7-group th {
+  padding-block: .55rem;
+  border-block: 1px solid var(--rule-2);
+  background: var(--ground-2);
+  font-size: 1rem;
+}
+
+.cy7-screen th[scope="row"] img {
+  width: 4.5rem;
+  height: 1.8rem;
+  margin-bottom: .25rem;
+  border-radius: 0;
+  object-fit: contain;
+  object-position: left;
+}
+
+html[data-theme="dark"] .cy7-screen th[scope="row"] img {
+  filter: invert(1);
+}
+
+.cy7-screen sup {
+  margin-inline-start: .15em;
+  font-size: .72em;
+}
+
+.cy7-screen sup a {
+  color: var(--ink-3);
+}
+
+/* families with X-ray comparison data */
+.cy7-xray {
+  margin-inline-start: .35em;
+  color: var(--accent);
+  font-size: .8em;
+}
+
+.cy7-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.cy7-case {
+  display: none;
+}
+
+.cy7-notes {
+  margin-block: .65rem;
+}
+
+.cy7-notes summary {
+  color: var(--ink-2);
+  cursor: pointer;
+}
+
+.cy7-measurements {
+  width: 100%;
+  max-width: 40rem;
+  margin-block: .75rem;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.cy7-measurements th,
+.cy7-measurements td {
+  padding: .35rem .5rem;
+  border-bottom: 1px solid var(--rule);
+  text-align: end;
+  vertical-align: baseline;
+}
+
+.cy7-measurements th:first-child {
+  text-align: start;
+}
+
+.cy7-measurements td {
+  white-space: nowrap;
+}
+
+/* CY_7 conclusion: verdict card */
+.cy7-verdict {
+  margin-block: 1.5rem 2rem;
+  padding: 1.4rem 1.5rem 1.2rem;
+  border: 1px solid var(--rule-2);
+  border-top: 4px solid var(--accent);
+  border-radius: 8px;
+  background: var(--ground-3);
+  box-shadow: var(--lift);
+}
+
+.cy7-verdict-head {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.cy7-verdict-head img {
+  flex: none;
+  width: 7.5rem;
+  height: auto;
+  margin: 0;
+  border-radius: 0;
+}
+
+html[data-theme="dark"] .cy7-verdict-head img {
+  filter: invert(1);
+}
+
+.cy7-verdict-head div {
+  display: flex;
+  flex-direction: column;
+}
+
+.cy7-verdict-kicker,
+.cy7-verdict-sub {
+  color: var(--ink-2);
+  font-size: .9rem;
+}
+
+.cy7-verdict-kicker {
+  text-transform: var(--caps);
+  letter-spacing: var(--caps-tracking);
+}
+
+.cy7-verdict-name {
+  font-family: var(--display);
+  font-size: clamp(1.9rem, 5vw, 2.6rem);
+  line-height: 1.1;
+  color: var(--accent);
+}
+
+.cy7-verdict-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  gap: 1rem;
+  margin: 1.25rem 0 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule);
+}
+
+.cy7-verdict-facts dt {
+  font-family: var(--display);
+  font-size: 1.6rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+
+.cy7-verdict-facts dd {
+  margin: .2rem 0 0;
+  color: var(--ink-2);
+  font-size: .9rem;
+  line-height: 1.4;
+}
+
+.cy7-verdict-link {
+  display: inline-block;
+  padding: .45rem 1rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.cy7-verdict-link:hover,
+.cy7-verdict-link:focus-visible {
+  filter: brightness(1.1);
+}
+
+@media (max-width: 600px) {
+  .cy7-screen,
+  .cy7-screen caption,
+  .cy7-screen tbody,
+  .cy7-screen tbody tr,
+  .cy7-screen tbody th,
+  .cy7-screen td {
+    display: block;
+    width: auto;
+  }
+
+  .cy7-screen thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .cy7-screen tr:not(.cy7-group) th[scope="row"] {
+    display: flex;
+    align-items: center;
+    padding-bottom: .15rem;
+    border-bottom: 0;
+  }
+
+  .cy7-screen th[scope="row"] img {
+    width: 3.5rem;
+    margin: 0 .65rem 0 0;
+  }
+
+  .cy7-screen td {
+    padding-block: .25rem .5rem;
+    border: 0;
+  }
+
+  .cy7-screen td:last-child {
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .cy7-case {
+    display: block;
+    color: var(--ink-2);
+    font-weight: bold;
+    font-size: .85em;
+  }
 }
 
 /* Index list */
@@ -4339,4 +4710,81 @@ a.crumb:hover {
   width: 0 !important;
   border-left-width: 3px;
   border-right-width: 0;
+}
+
+.cy7-metric {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 15rem);
+  gap: 1rem;
+  align-items: center;
+  margin-block: 1rem;
+}
+
+.cy7-formula {
+  margin-block: .5rem;
+  font-size: 1.15em;
+}
+
+.cy7-metric.cy7-marks {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 24rem);
+}
+
+.cy7-metric figure {
+  margin: 0;
+}
+
+.cy7-metric figure > svg {
+  display: block;
+  margin-inline: auto;
+}
+
+/* Row of photos, same height: each figure grows by its aspect ratio (--ar). */
+.cy7-family-photos {
+  display: flex;
+  gap: .75rem;
+  margin: -.5rem 0 1.5rem;
+}
+
+.journal-entry-content .cy7-family-photos figure {
+  flex: var(--ar) 1 0;
+  min-width: 0;
+  margin: 0;
+}
+
+.cy7-family-photos img {
+  width: 100%;
+  aspect-ratio: var(--ar);
+  object-fit: cover;
+}
+
+.journal-entry-content .cy7-family-photos figcaption {
+  margin-top: 4px;
+  font-size: .75rem;
+  line-height: 1.35;
+}
+
+@media (max-width: 600px) {
+  .cy7-family-photos {
+    flex-wrap: wrap;
+  }
+
+  .journal-entry-content .cy7-family-photos figure {
+    flex-basis: 40%;
+  }
+}
+
+.cy7-metric figcaption {
+  font-size: 0.85em;
+}
+
+.cy7-metric img {
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 600px) {
+  .cy7-metric,
+  .cy7-metric.cy7-marks {
+    grid-template-columns: 1fr;
+  }
 }

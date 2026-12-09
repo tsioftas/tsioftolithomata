@@ -402,7 +402,7 @@ def prefill_translations(page_html: str, translations: Dict, lang: str) -> str:
             value = marker  # empty string for a language with no gaps to mark
         if not value:
             continue
-        escaped = linkify_citations(html_lib.escape(value, quote=False))
+        escaped = linkify_citations(html_lib.escape(value, quote=False), lang)
         page_html, filled = _empty_element_pattern(key).subn(
             lambda m: f'{m.group(1)}{escaped}</{m.group("tag")}>', page_html, count=1
         )
@@ -412,15 +412,24 @@ def prefill_translations(page_html: str, translations: Dict, lang: str) -> str:
 
 
 _MD_LINK = re.compile(r'\[([^\]]+)\]\((https?://[^)\s"]+)\)')
-# Site-internal target: a sibling page key, or a relative path like ../cavoliniidae/cavoliniidae.html.
-_INTERNAL_TARGET = r'(?:\.\./)*[a-z0-9_]+(?:/[a-z0-9_]+)*(?:\.html)?'
+# Site-internal target: a sibling page key, a relative path like ../cavoliniidae/cavoliniidae.html,
+# or a root path like /journal/cy7-identification.
+_INTERNAL_TARGET = r'(?:/|(?:\.\./)*)[a-z0-9_-]+(?:/[a-z0-9_-]+)*(?:\.html)?'
 _MD_SIBLING_LINK = re.compile(r'\[([^\]]+)\]\((' + _INTERNAL_TARGET + r')\)')
 
 
-def linkify_citations(escaped: str) -> str:
-    """Turn [label](https://…) and [label](internal page) into links; mirrors language.js."""
+def linkify_citations(escaped: str, lang: str, root: str = "/") -> str:
+    """Turn [label](https://…) and [label](internal page) into links; mirrors language.js.
+    Root paths (/journal/…) go to `lang`'s mirror under `root`."""
     linked = _MD_LINK.sub(r'<a href="\2" target="_blank" rel="noopener">\1</a>', escaped)
-    return _MD_SIBLING_LINK.sub(r'<a href="\2">\1</a>', linked)
+
+    def internal(m: re.Match) -> str:
+        href = m.group(2)
+        if href.startswith("/"):
+            href = root + lang_dir(lang) + href.lstrip("/")
+        return f'<a href="{href}">{m.group(1)}</a>'
+
+    return _MD_SIBLING_LINK.sub(internal, linked)
 
 
 def _assert_not_frozen(page_html: str, key: str, expected: str, lang: str) -> None:
@@ -2244,7 +2253,7 @@ def identification_row(sample: 'Sample', lang: str) -> str:
                 if ident.get("dateIdentified") else "")
         remark = (ident.get("identificationRemarks") or {}).get(lang)
         if remark:
-            remark = linkify_citations(html_lib.escape(remark, quote=False))
+            remark = linkify_citations(html_lib.escape(remark, quote=False), lang)
         entries.append(
             f"<li class='{state}'>{year}<span class='ident-taxon'>{taxon_name}</span>"
             f"<span class='ident-by'>{ident['identifiedBy'].get(lang) or marker}</span>"
@@ -2953,11 +2962,11 @@ def generate_feeds():
         geodata = json.load(f)
     samples_by_locality = group_by_locality(SAMPLES)
 
-    def text(s: str) -> str:
-        return linkify_citations(html_lib.escape(s))
+    def text(s: str, lang: str) -> str:
+        return linkify_citations(html_lib.escape(s), lang, BASE_URL + "/")
 
-    def paragraphs(texts: List[str]) -> str:
-        return "".join(f"<p>{text(t)}</p>" for t in texts if t)
+    def paragraphs(texts: List[str], lang: str) -> str:
+        return "".join(f"<p>{text(t, lang)}</p>" for t in texts if t)
 
     def image(path: str, href: Optional[str] = None) -> str:
         """A full-width picture in its own paragraph; `href` should be a page."""
@@ -3047,7 +3056,7 @@ def generate_feeds():
             html = row
             if taxon.get("age"):
                 html += f"<p>{html_lib.escape(known_range(taxon['age'], lang))}</p>"
-            content[lang] = html + paragraphs(taxon.get("description", {}).get(lang) or [])
+            content[lang] = html + paragraphs(taxon.get("description", {}).get(lang) or [], lang)
         items.append(FeedItem(
             page=page,
             date=taxon_dates[key],
@@ -3077,9 +3086,9 @@ def generate_feeds():
             content[lang] = (
                 image(f"images/localities/thumbnails/{loc_id}.jpg")
                 + f"<p>{html_lib.escape(locality_line(loc, lang))}</p>"
-                + (f"<p><em>{text(highlights)}</em></p>" if highlights else "")
+                + (f"<p><em>{text(highlights, lang)}</em></p>" if highlights else "")
                 + (f"<p><strong>{html_lib.escape(GLOBAL_DICT[lang]['fossil_types-label'])}:</strong> "
-                   f"{text(fossil_types)}</p>" if fossil_types else "")
+                   f"{text(fossil_types, lang)}</p>" if fossil_types else "")
                 + (teaser(description[0], page, lang) if description else "")
                 + specimens
                 + f"<p><strong>{link(page, lang, count)}</strong></p>"
@@ -3123,7 +3132,7 @@ def generate_feeds():
                 html += image(webp if (SITE_ROOT / webp).exists() else f"{stem}.jpg",
                               href=page_url(sample_page_file, lang, f"sample-{sample.sample_id}"))
                 if captions[i] and captions[i] != (captions[i + 1] if i + 1 < len(captions) else None):
-                    html += f"<p><em>{text(captions[i])}</em></p>"
+                    html += f"<p><em>{text(captions[i], lang)}</em></p>"
             content[lang] = html
         items.append(FeedItem(
             page=sample_page_file,
@@ -3155,7 +3164,7 @@ def generate_feeds():
             first = next((b for b in blocks if b and b[0] not in "<!|>-*0123456789"), "")
             content[lang] = (image(f"{media}/cover.jpg", href=page_url(page, lang))
                              + strip
-                             + paragraphs([post.metadata.get("summary", "")])
+                             + paragraphs([post.metadata.get("summary", "")], lang)
                              + (teaser(first, page, lang) if first else ""))
         items.append(FeedItem(
             page=page,
