@@ -718,6 +718,14 @@ CY_7 comes from the Pakhna Formation at Alassa, laid down in the Middle Miocene 
 
 I could not find any mention of a carangid found at Alassa so far, but that does not rule them out. Carangidae are "fast swimming predators of the waters above the reef and in the open sea" ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=314)), and one that died above the slope would sink into the same mud. They have also been reported from the Miocene of the Mediterranean.[^pbdb]
 
+<figure>
+  <picture>
+    <source srcset="media/cy7-identification/webp_dir/cy7-setting-jack.webp 1x" type="image/webp">
+    <img src="media/cy7-identification/cy7-setting-jack.jpg" alt="Painting of a grey-green jack with a deeply forked tail, swimming in hazy blue-green water towards a few small silver fish.">
+  </picture>
+  <figcaption>A jack hunting in a Miocene sea - how CY_7 may have looked in life. <small>AI-generated image.</small></figcaption>
+</figure>
+
 Of the families that follow in the ranking, Gempylidae and Centrolophidae live in deep water ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=414), [FAO](https://www.fao.org/4/y4162e/y4162e55.pdf)) and suit the setting a little better, while Pomatomidae are coastal ([FAO](https://www.fao.org/4/y4162e/y4162e05.pdf#page=2)). The setting does not decide between any of them.
 
 [^pbdb]: Miocene records in the Paleobiology Database for [Carangidae](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Carangidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29), [Gempylidae](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Gempylidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29), [Centrolophidae](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Centrolophidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29) and [Pomatomidae](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Pomatomidae&interval=Miocene&loc=POLYGON%28%28-6%2030%2C-6%2037.5%2C-1%2038.5%2C1.5%2042%2C3%2043.2%2C6%2044.6%2C7.5%2045.3%2C9%2045.5%2C13%2045.8%2C14%2045%2C19%2042%2C20%2040%2C26.5%2041%2C36.5%2037.5%2C36.5%2030%2C-6%2030%29%29), within a rough outline of the Mediterranean. Pomatomidae have none, but the database holds only [eight records](https://paleobiodb.org/data1.2/occs/list.txt?base_name=Pomatomidae) of the family worldwide, so the gap says little.
