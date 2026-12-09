@@ -2538,6 +2538,7 @@ a.crumb:hover {
    mode uses the hex fallbacks, dark mode the values below. */
 .journal-entry-content svg.fig-svg {
   display: block;
+  margin-inline: auto;
   max-width: 100%;
   height: auto;
 }
@@ -4665,6 +4666,11 @@ html[data-theme="dark"] .cy7-screen th[scope="row"] img {
 
 .cy7-metric figure {
   margin: 0;
+}
+
+.cy7-metric figure > svg {
+  display: block;
+  margin-inline: auto;
 }
 
 /* Row of photos, same height: each figure grows by its aspect ratio (--ar). */

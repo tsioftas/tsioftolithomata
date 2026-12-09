@@ -102,11 +102,11 @@ slug: cy7-identification-el
 
 **1. Τι φαίνεται στις φωτογραφίες.** Η ουρά είναι βαθιά διχαλωτή. Πάνω και κάτω από τη σπονδυλική στήλη διακρίνεται από ένα πτερύγιο που φτάνει ως την ουρά. Από το ένα λείπει ένα τμήμα, αλλά όσο σώζεται δείχνει συμμετρικό με το απέναντι πτερύγιο. Στο ακέραιο πτερύγιο μετρώ πρόχειρα γύρω στις 22 ακτίνες. Διακλαδίζονται και πιθανώς αποτελούνται από επιμέρους τμήματα. Λίγο πιο μπροστά διακρίνονται χωριστά τρία ή τέσσερα αγκάθια ή ακτίνες.
 
-**2. Ποια ψάρια έχουν βρεθεί στην Αλάσσα.** Στις πρώτες δημοσιεύσεις που βρήκα αναφέρονται κυρίως σακοράφες (Συγγναθίδες) και σπανιότερα σαρδέλες (Κλουπεΐδες) και σπαθόψαρα (Τριχιουρίδες) ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf), σ. 1036).
+**2. Ποια ψάρια έχουν βρεθεί στην Αλάσσα.** Στις πρώτες δημοσιεύσεις που βρήκα αναφέρονται κυρίως σακοράφες (Συγγναθίδες) και σπανιότερα σαρδέλες (Αλοσίδες) και σπαθόψαρα (Τριχιουρίδες) ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf), σ. 1036).
 
-Καμία από τις τρεις οικογένειες δεν ταιριάζει καλά με το CY_7.
+Οι οικογένειες αυτές δεν ταιριάζουν όλες εξίσου με το CY_7:
 - Οι Συγγναθίδες έχουν σκληρά λέπια και επίμηκες σχήμα<sup><a href="#cy7-src-syngnathidae" aria-label="Πηγές για Συγγναθίδες">13</a></sup>.
-- Οι Κλουπεΐδες έχουν ένα μόνο ραχιαίο και ένα μόνο εδρικό πτερύγιο, χωρίς δεύτερο χωριστό πτερύγιο μπροστά τους<sup><a href="#cy7-src-clupeidae" aria-label="Πηγές για Κλουπεΐδες">12</a></sup>.
+- Οι Αλοσίδες συνήθως έχουν ένα ραχιαίο πτερύγιο στη μέση του σώματος, κοντή βάση εδρικού πτερυγίου που αρχίζει αρκετά πίσω από το ραχιαίο, διχαλωτή ουρά και κανένα αληθινό αγκάθι πτερυγίου<sup><a href="#cy7-src-alosidae" aria-label="Πηγές για Αλοσίδες">12</a></sup>.
 - Οι Τριχιουρίδες έχουν πολύ μικρή έως ανύπαρκτη ουρά<sup><a href="#cy7-src-trichiuridae" aria-label="Πηγές για Τριχιουρίδες">16</a></sup>.
 
 <div class="cy7-family-photos">
@@ -118,9 +118,9 @@ slug: cy7-identification-el
   <img src="media/cy7-identification/cy7-live-syngnathidae.jpg" alt="Ζωντανός Συγγναθίδης στον βυθό, μακρύς και λεπτός σαν κλαδί, πάνω σε βότσαλα.">
   <figcaption>Ζωντανός Συγγναθίδης - επίμηκες σώμα. <small>Φωτογραφία: <a href="https://commons.wikimedia.org/wiki/File:Aguja_mula_(Syngnathus_typhle),_Xwejni_Bay,_Gozo,_Malta,_2021-08-23,_DD_42.jpg">Diego Delso</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></small></figcaption>
 </figure>
-<figure style="--ar: 1.333">
-  <img src="media/cy7-identification/cy7-live-clupeidae.jpg" alt="Κοπάδι ζωντανών Κλουπεϊδών μέσα στη θάλασσα, πάνω από αμμουδιά. Οι περισσότεροι φαίνονται από το πλάι με ένα μόνο ραχιαίο πτερύγιο.">
-  <figcaption>Ζωντανοί Κλουπεΐδες - ένα μόνο ραχιαίο πτερύγιο, χωρίς χωριστά αγκάθια. <small>Φωτογραφία: <a href="https://commons.wikimedia.org/wiki/File:Harengula_humeralis_Martinique.jpg">Donald Davesne</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></small></figcaption>
+<figure style="--ar: 1.938">
+  <img src="media/cy7-identification/cy7-live-sardina-pilchardus.jpg" width="1682" height="868" alt="Ευρωπαϊκές σαρδέλες κολυμπούν σε κοπάδι στη Θάλασσα της Λιγουρίας. Σε αρκετές διακρίνεται από το πλάι το κοντό ραχιαίο πτερύγιο στη μέση της ράχης.">
+  <figcaption title="Alosidae">Κοπάδι Αλοσίδων στη Θάλασσα της Λιγουρίας. <small>Φωτογραφία του <a href="https://commons.wikimedia.org/wiki/File:Sardina_pilchardus.jpg">Alessandro Duci</a> (κοινό κτήμα).</small></figcaption>
 </figure>
 <figure style="--ar: 0.75">
   <img src="media/cy7-identification/cy7-live-trichiuridae.jpg" alt="Ζωντανός Τριχιουρίδης όρθιος μέσα στο νερό, με μακρύ ραχιαίο πτερύγιο και σώμα που στενεύει ως την άκρη χωρίς ουρά.">
@@ -227,9 +227,8 @@ slug: cy7-identification-el
       <td><span class="cy7-case">Ράχη κάτω · εδρικό</span><b aria-label="Αποκλείεται">✗</b> Ένα μόνο συνεχόμενο εδρικό πτερύγιο.</td>
     </tr>
     <tr>
-      <th scope="row"><img src="media/cy7-identification/silhouettes/Clupea.svg" alt="" width="72"><span title="Κλουπεΐδες">Κλουπεΐδες</span><sup><a href="#cy7-src-clupeidae" aria-label="Πηγές για Κλουπεΐδες">12</a></sup></th>
-      <td><span class="cy7-case">Ράχη πάνω · ραχιαίο</span><b aria-label="Αποκλείεται">✗</b> Ένα μόνο συνεχόμενο ραχιαίο πτερύγιο.</td>
-      <td><span class="cy7-case">Ράχη κάτω · εδρικό</span><b aria-label="Αποκλείεται">✗</b> Ένα μόνο συνεχόμενο εδρικό πτερύγιο.</td>
+      <th scope="row"><img src="media/cy7-identification/silhouettes/Alosidae.svg" alt="" width="72"><span title="Αλοσίδες">Αλοσίδες</span><sup><a href="#cy7-src-alosidae" aria-label="Πηγές για Αλοσίδες">12</a></sup></th>
+      <td colspan="2"><span class="cy7-case">Και στους δύο προσανατολισμούς</span><b aria-label="Μάλλον όχι">;✗</b> Στους Αλοσίδες η βάση του εδρικού πτερυγίου βρίσκεται αρκετά πιο πίσω από τη βάση του ραχιαίου. Στο απολίθωμα (όσο φαίνεται) έχουν μεγάλη αλληλοκάλυψη. Επίσης οι ΑΛοσίδες δεν έχουν καθόλου αγκάθια στα πτερύγια</td>
     </tr>
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Syngnathus.svg" alt="" width="72"><span title="Συγγναθίδες">Συγγναθίδες</span><sup><a href="#cy7-src-syngnathidae" aria-label="Πηγές για Συγγναθίδες">13</a></sup></th>
@@ -266,7 +265,7 @@ slug: cy7-identification-el
     <li id="cy7-src-bramidae"><b>Βραμίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=319">FishBase</a> · <a href="https://www.fao.org/4/y0770e/y0770e05.pdf">FAO</a>.</li>
     <li id="cy7-src-polymixiidae"><b>Πολυμιξίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=238">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e24.pdf#page=9">FAO</a>.</li>
     <li id="cy7-src-coryphaenidae"><b>Κορυφαινίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=315">FishBase</a> · <a href="https://www.fao.org/4/x2400e/x2400e50.pdf#page=8">FAO</a>.</li>
-    <li id="cy7-src-clupeidae"><b>Κλουπεΐδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=43">FishBase</a> · <a href="https://www.fao.org/4/x2401e/x2401e29.pdf">FAO</a>.</li>
+    <li id="cy7-src-alosidae"><b>Αλοσίδες</b> · <a href="https://biogeodb.stri.si.edu/sftep/en/thefishes/taxon/5973/on">Shorefishes of the Eastern Pacific, family diagnosis</a>.</li>
     <li id="cy7-src-syngnathidae"><b>Συγγναθίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=258">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e42.pdf">FAO</a>.</li>
     <li id="cy7-src-lampridae"><b>Λαμπρίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=222">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e24.pdf">FAO</a>.</li>
     <li id="cy7-src-menidae"><b>Μηνίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=317">FishBase</a> · <a href="https://www.fao.org/4/y0770e/y0770e02.pdf">FAO</a>.</li>
@@ -280,29 +279,6 @@ slug: cy7-identification-el
 ## Μετρήσεις
 
 ### Το απολίθωμα
-
-#### Κέρμα 2€ για κλίμακα
-
-Ως κλίμακα χρησιμοποίησα το δίευρο της φωτογραφίας 2. Η διάμετρός του είναι 25.75 mm ([ΕΚΤ](https://www.ecb.europa.eu/euro/coins/common/html/index.en.html)). Στη φωτογραφία μετρώ περίπου 500 εικονοστοιχεία οριζόντια και 487 κατακόρυφα. Άρα οι διαστάσεις που δίνω σε χιλιοστά έχουν αβεβαιότητα περίπου 2–3%. Με βάση την οριζόντια διάμετρο, σε κάθε χιλιοστό αντιστοιχούν 19.4 εικονοστοιχεία. Για να μετατρέψω ένα μήκος σε χιλιοστά, το διαιρώ με αυτή την τιμή.
-
-$$
-\ell_{\text{mm}} = \frac{\ell_{\text{px}}}{19.4}
-$$
-
-Οι διαστάσεις σε χιλιοστά δίνουν μια ιδέα για το μέγεθος του ψαριού. Για να το συγκρίνω με τα άλλα ψάρια χρησιμοποιώ αναλογίες, οπότε δεν χρειάζομαι κλίμακα.
-
-<figure id="cy7-coin">
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="2570 1080 890 650" width="445" style="max-width: 100%; height: auto; display: block; margin-inline: auto" role="img" aria-labelledby="cy7-coin-title">
-    <title id="cy7-coin-title">Το δίευρο πάνω στο πέτρωμα, με μια γραμμή από τη μία άκρη του κέρματος ως την άλλη.</title>
-    <image href="/images/cy_collection/sample7/U7_2.jpg" width="4032" height="2268"/>
-    <defs><path id="cy7-coin-diameter" d="M2779 1410 H3276 M2779 1398 V1422 M3276 1398 V1422"/></defs>
-    <g fill="none">
-      <use href="#cy7-coin-diameter" stroke="#251e16" stroke-width="9"/>
-      <use href="#cy7-coin-diameter" stroke="white" stroke-width="4"/>
-    </g>
-  </svg>
-  <figcaption>Το δίευρο στη φωτογραφία 2. Η γραμμή δείχνει την οριζόντια διάμετρο που χρησιμοποιώ για την κλίμακα.</figcaption>
-</figure>
 
 #### Ποια σημεία σημείωσα στο απολίθωμα
 
@@ -712,9 +688,62 @@ $$
 - Οι **Σπαρίδες** ίσως ταιριάζουν με τη ράχη κάτω, αλλά ο δείκτης φτάνει το 1.00 και στις δύο θέσεις. Και εδώ οι αναλογίες διαφέρουν πολύ από εκείνες του CY_7.
 - Οι **Κεντρολοφίδες**, παρότι αποκλείστηκαν με βάση τα ορατά γνωρίσματα, μοιράζονται την τρίτη θέση με τη ράχη πάνω και είναι τρίτοι με τη ράχη κάτω.
 
+## Μέγεθος
+
+### Κέρμα 2€ για κλίμακα
+
+Για τη σύγκριση με τα άλλα ψάρια χρησιμοποιώ μόνο αναλογίες, οπότε δεν χρειάζομαι κλίμακα. Για να εκτιμήσω όμως πόσο μεγάλο ήταν το CY_7 χρειάζομαι χιλιοστά, και γι’ αυτό υπάρχει το κέρμα της φωτογραφίας 2. Η διάμετρός του είναι 25.75 mm ([ΕΚΤ](https://www.ecb.europa.eu/euro/coins/common/html/index.en.html)). Στη φωτογραφία μετρώ περίπου 500 εικονοστοιχεία οριζόντια και 487 κατακόρυφα, άρα οι διαστάσεις σε χιλιοστά έχουν αβεβαιότητα περίπου 2–3%. Χρησιμοποιώ την οριζόντια διάμετρο: σε κάθε χιλιοστό αντιστοιχούν 19.4 εικονοστοιχεία.
+
+$$
+\ell_{\text{mm}} = \frac{\ell_{\text{px}}}{19.4}
+$$
+
+<figure id="cy7-coin">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="2570 1080 890 650" width="445" style="max-width: 100%; height: auto; display: block; margin-inline: auto" role="img" aria-labelledby="cy7-coin-title">
+    <title id="cy7-coin-title">Το δίευρο πάνω στο πέτρωμα, με μια γραμμή από τη μία άκρη του κέρματος ως την άλλη.</title>
+    <image href="/images/cy_collection/sample7/U7_2.jpg" width="4032" height="2268"/>
+    <defs><path id="cy7-coin-diameter" d="M2779 1410 H3276 M2779 1398 V1422 M3276 1398 V1422"/></defs>
+    <g fill="none">
+      <use href="#cy7-coin-diameter" stroke="#251e16" stroke-width="9"/>
+      <use href="#cy7-coin-diameter" stroke="white" stroke-width="4"/>
+    </g>
+  </svg>
+  <figcaption>Το δίευρο στη φωτογραφία 2. Η γραμμή δείχνει τη διάμετρο που χρησιμοποιώ για την κλίμακα.</figcaption>
+</figure>
+
+### Ολόκληρο το ψάρι
+
+<span id="cy7-size"></span>Ό,τι σώζεται από το CY_7 έχει μήκος περίπου 7.6 cm, από τον πρώτο σπόνδυλο που σημείωσα ως την άκρη της ουράς. Το κεφάλι και το μπροστινό μέρος του σώματος λείπουν, γι’ αυτό τα εκτίμησα από τα γνωστά ψάρια. Σε κάθε ακτινογραφία σημείωσα την άκρη του ρύγχους (ο υπολογιστής έκανε μια πρώτη εκτίμηση και εγώ την έλεγξα) και μέτρησα το μήκος του σώματος από το ρύγχος ως το Τ. Κάθε μήκος που μέτρησα και στο CY_7 και σε εκείνο το ψάρι (οι τελευταίοι 15 σπόνδυλοι, το ύψος και το μήκος του μίσχου, η βάση του πτερυγίου, η μακρύτερη ακτίνα και το ύψος του ουραίου πτερυγίου) δίνει το μήκος που θα είχε το CY_7 με τις αναλογίες εκείνου του ψαριού. Για κάθε ψάρι πήρα τον μέσο όρο αυτών των τιμών.
+
+Με τις αναλογίες ενός Καραγγίδη, το CY_7 βγαίνει περίπου 10 cm χωρίς το ουραίο πτερύγιο ή περίπου 12.5 cm μαζί του. Οι περισσότερες άλλες οικογένειες δίνουν περίπου το ίδιο, 8 έως 10.5 cm. Μόνο οι Γεμπυλίδες δίνουν μεγαλύτερο ψάρι, περίπου 14 cm. Όποια κι αν είναι λοιπόν η οικογένειά του, το CY_7 ήταν ψάρι περίπου 10 cm.
+
+<details class="cy7-notes">
+  <summary>Μήκος του CY_7 ανά οικογένεια</summary>
+  <table class="cy7-measurements">
+    <thead><tr><th scope="col">Οικογένεια</th><th scope="col">Ψάρια</th><th scope="col">Χωρίς ουραίο πτερύγιο (cm)</th><th scope="col">Με ουραίο πτερύγιο (cm)</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Ζεΐδες</th><td>7</td><td>8.3 (6.9–12.4)</td><td>10.8 (9.4–14.9)</td></tr>
+      <tr><th scope="row">Σπαρίδες</th><td>26</td><td>8.7 (7.7–11.7)</td><td>11.2 (10.2–14.2)</td></tr>
+      <tr><th scope="row">Κεντρολοφίδες</th><td>16</td><td>9.0 (8.0–11.1)</td><td>11.5 (10.5–13.6)</td></tr>
+      <tr><th scope="row">Νομεΐδες</th><td>11</td><td>9.6 (8.6–11.8)</td><td>12.1 (11.1–14.3)</td></tr>
+      <tr><th scope="row">Πωματομίδες</th><td>5</td><td>9.8 (9.3–11.1)</td><td>12.3 (11.8–13.6)</td></tr>
+      <tr><th scope="row">Καραγγίδες</th><td>18</td><td>9.9 (7.3–16.3)</td><td>12.4 (9.8–18.8)</td></tr>
+      <tr><th scope="row">Πολυμιξίδες</th><td>5</td><td>9.9 (9.4–10.7)</td><td>12.4 (11.9–13.2)</td></tr>
+      <tr><th scope="row">Βραμίδες</th><td>4</td><td>10.0 (9.1–11.9)</td><td>12.5 (11.6–14.4)</td></tr>
+      <tr><th scope="row">Στρωματεΐδες</th><td>11</td><td>10.6 (7.2–14.2)</td><td>13.1 (9.7–16.7)</td></tr>
+      <tr><th scope="row">Γεμπυλίδες</th><td>10</td><td>14.4 (12.3–29.1)</td><td>16.9 (14.8–31.6)</td></tr>
+    </tbody>
+  </table>
+  <p>Η διάμεσος όλων των γνωστών ψαριών κάθε οικογένειας, με τη μικρότερη και τη μεγαλύτερη τιμή σε παρένθεση, με τη ράχη πάνω. Με τη ράχη κάτω καμία οικογένεια δεν αλλάζει περισσότερο από 1.5 cm. Άφησα έξω έναν <i>Καραγγοειδή τον οπλισμένο</i>, γιατί το κεφάλι και η ουρά του βρίσκονται σε δύο χωριστά φιλμ ακτινογραφίας.</p>
+</details>
+
+Είναι μικρό ψάρι. Πολλές από τις οικογένειες της κατάταξης φτάνουν σε πολύ μεγαλύτερα μεγέθη ([FAO](https://www.fao.org/4/y4162e/y4162e05.pdf), [FAO](https://www.fao.org/4/y4162e/y4162e55.pdf), [FAO](https://www.fao.org/4/t0539e/t0539e05.pdf)), μερικές όμως έχουν και είδη γύρω στα 15 cm, όπως ο Καραγγίδης *Δεκάπτερος ο στικτός* ([FAO](https://www.fao.org/4/y4162e/y4162e07.pdf), σ. 1446) και ο Γεμπυλίδης *Νεάλωτος ο τρίπους* ([FAO](https://www.fao.org/4/t0539e/t0539e06.pdf), σ. 32).
+
+Τα νεαρά ψάρια πεθαίνουν πολύ συχνότερα από τα ενήλικα: στα πρώτα στάδια της ζωής τους, ο ρυθμός θνησιμότητας των θαλάσσιων ψαριών πέφτει απότομα όσο μεγαλώνουν ([Houde 2008](https://doi.org/10.2960/J.v41.m634), εικ. 5). Ένα μικρό απολίθωμα μπορεί απλώς να είναι νεαρό ψάρι.
+
 ## Το περιβάλλον
 
-Το CY_7 προέρχεται από τον Σχηματισμό Πάχνας στην Αλάσσα. Τα στρώματά του αποτέθηκαν κατά το Μέσο Μειόκαινο σε θαλάσσιο περιβάλλον που οι ερευνητές περιγράφουν ως «πελαγικό έως ημιπελαγικό» ([Wallaard κ.ά. 2023](https://www.palaeo-electronica.org/content/2023/3953-miocene-decapods-cyprus-anomura#:~:text=indicative%20of%20deposition%20in%20an%20open%2Dmarine%20to%20hemi%2Dpelagic%20environment)). Στα πετρώματα αυτά έχουν βρεθεί απολιθώματα ζώων της ανοιχτής θάλασσας, ανάμεσά τους πλαγκτονικά θαλάσσια σαλιγκάρια ([Janssen & Little 2010](https://doi.org/10.1111/j.1475-4983.2010.00993.x)) και ένας αργοναύτης ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf)). Από τους ωτολίθους τους γνωρίζουμε ότι υπήρχαν και μικρά ψάρια που ζούσαν σε μεγάλο βάθος, κυρίως Μυκτοφίδες και Βρεγμακεροτίδες ([Agathaggelou κ.ά. 2018](https://ipc5.sciencesconf.org/data/IPC5_Abstract_Book.pdf#page=1028)). Στην ίδια θέση κατέληξαν και ψάρια από τα ρηχά. Στην Αλάσσα έχουν βρεθεί σκελετοί από σακοράφες και σαρδέλες, καθώς και από σπαθόψαρα ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf)). Οι σακοράφες «ζουν συνήθως μόνο σε ρηχά νερά» ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=258)), ενώ οι σαρδέλες ανήκουν σε μια οικογένεια με «κυρίως θαλάσσια ψάρια που ζουν κοντά στις ακτές και σχηματίζουν κοπάδια» ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=43)). Στην ίδια λάσπη, λοιπόν, θάφτηκαν τόσο ψάρια που ζούσαν κοντά στον πυθμένα όσο και ψάρια που κολυμπούσαν σε άλλα βάθη.
+Το CY_7 προέρχεται από τον Σχηματισμό Πάχνας στην [Αλάσσα](../localities/alassa). Τα στρώματά του αποτέθηκαν κατά το Μέσο Μειόκαινο σε θαλάσσιο περιβάλλον που οι ερευνητές περιγράφουν ως «πελαγικό έως ημιπελαγικό» ([Wallaard κ.ά. 2023](https://www.palaeo-electronica.org/content/2023/3953-miocene-decapods-cyprus-anomura#:~:text=indicative%20of%20deposition%20in%20an%20open%2Dmarine%20to%20hemi%2Dpelagic%20environment)). Στα πετρώματα αυτά έχουν βρεθεί απολιθώματα ζώων της ανοιχτής θάλασσας, ανάμεσά τους πλαγκτονικά θαλάσσια σαλιγκάρια ([Janssen & Little 2010](https://doi.org/10.1111/j.1475-4983.2010.00993.x)) και ένας αργοναύτης ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf)). Από τους ωτολίθους τους γνωρίζουμε ότι υπήρχαν και μικρά ψάρια που ζούσαν σε μεγάλο βάθος, κυρίως Μυκτοφίδες και Βρεγμακεροτίδες ([Agathaggelou κ.ά. 2018](https://ipc5.sciencesconf.org/data/IPC5_Abstract_Book.pdf#page=1028)). Στην ίδια θέση κατέληξαν και ψάρια από τα ρηχά. Στην Αλάσσα έχουν βρεθεί σκελετοί από σακοράφες και σαρδέλες, καθώς και από σπαθόψαρα ([Martill & Barker 2006](https://clubgeologiqueidf.fr/wp-content/uploads/2021/02/Fossile-dargonaute-sud-de-Chypre.pdf)). Οι σακοράφες «ζουν συνήθως μόνο σε ρηχά νερά» ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=258)), ενώ οι ευρωπαϊκές σαρδέλες σχηματίζουν κοπάδια σε παράκτια νερά ([FAO](https://www.fao.org/4/ac482e/AC482E11.pdf#page=6)). Στην ίδια λάσπη, λοιπόν, θάφτηκαν τόσο ψάρια που ζούσαν κοντά στον πυθμένα όσο και ψάρια που κολυμπούσαν σε άλλα βάθη.
 
 Ως τώρα δεν βρήκα δημοσιευμένη αναφορά σε Καραγγίδη από την Αλάσσα. Η παρουσία τους όμως θα ήταν εύλογη. Οι Καραγγίδες είναι «θηρευτές που κολυμπούν γρήγορα στα νερά πάνω από τους υφάλους και στην ανοιχτή θάλασσα» ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=314)). Αν ένα τέτοιο ψάρι πέθαινε πάνω από την υποθαλάσσια πλαγιά, θα μπορούσε να βυθιστεί και να θαφτεί στην ίδια λάσπη. Απολιθώματα Καραγγιδών έχουν βρεθεί σε μειοκαινικά στρώματα της υπόλοιπης Μεσογείου.[^pbdb]
 
