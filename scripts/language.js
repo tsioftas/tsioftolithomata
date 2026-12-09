@@ -210,8 +210,8 @@ function mergePageStrings(translations) {
 
 // Sets plain text, turning [label](https://…) citations and [label](sibling_page or ../relative/page.html)
 // links into links. Built from DOM nodes, never innerHTML, so data text cannot inject markup.
-const MD_LINK = /\[([^\]]+)\]\((https?:\/\/[^)\s]+|(?:\.\.\/)*[a-z0-9_]+(?:\/[a-z0-9_]+)*(?:\.html)?)\)/g;
-function setTextWithLinks(elem, text) {
+const MD_LINK = /\[([^\]]+)\]\((https?:\/\/[^)\s]+|(?:\/|(?:\.\.\/)*)[a-z0-9_-]+(?:\/[a-z0-9_-]+)*(?:\.html)?)\)/g;
+function setTextWithLinks(elem, text, lang) {
   if (!text.includes('](')) {
     elem.textContent = text;
     return;
@@ -221,7 +221,8 @@ function setTextWithLinks(elem, text) {
   for (const m of text.matchAll(MD_LINK)) {
     elem.append(text.slice(last, m.index));
     const a = doc.createElement('a');
-    a.href = m[2];
+    // Root paths (/journal/…) open in the reader's language mirror.
+    a.href = m[2].startsWith('/') ? documentHref(m[2], lang) : m[2];
     a.textContent = m[1];
     if (m[2].startsWith('http')) {
       a.target = '_blank';
@@ -242,7 +243,7 @@ function updatePageKeys(lang, translations, keys) {
       return;
     }
     if (key in translations[lang]) {
-      setTextWithLinks(elem, translations[lang][key]);
+      setTextWithLinks(elem, translations[lang][key], lang);
     } else {
       elem.textContent = resolveTranslation(lang, globalDict[lang], key);
     }
