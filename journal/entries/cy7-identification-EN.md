@@ -1,19 +1,28 @@
 ---
 title: What fish is CY_7?
-date: 2026-11-29
+date: 2026-12-09
 category: Identification
-summary: How I tried to identify a fossil fish without a head.
+summary: How I measured a fossil fish without a head and compared it with X-rays of 74 living species to find its family.
 keywords:
   - Alassa
-  - fish
   - Cyprus
-  - analysis
+  - Miocene
   - fossil
+  - fish
+  - fossil fish
   - identification
   - X-ray
+  - measurements
+  - morphometrics
+  - Mahalanobis distance
+  - PCA
+  - ichthyology
+  - palaeontology
   - Carangidae
+  - jacks
   - Gempylidae
-  - Nomeidae
+  - Pomatomidae
+  - Centrolophidae
 lang: en
 slug: cy7-identification-en
 ---
@@ -88,7 +97,7 @@ If the back is on top, the separate spines belong to the dorsal fin. If it is at
 
 ## Settling family matters
 
-After examining the fossil, I started my research by first looking for which fish had already been found at the same place:
+I started by setting what the fossil shows next to the fish already found at the same place:
 
 
 **1. What the photos show.** A tail with a deep fork. One fin on each side that reaches the tail. One is not preserved whole, but as far as can be seen it looks symmetrical with the other. A quick count gives about 22 rays on the fin that is preserved whole, which are branched and possibly segmented. In front of the whole fin, separately, 3-4 spines/rays can be seen.
@@ -715,4 +724,4 @@ Of the families that follow in the ranking, Gempylidae and Centrolophidae live i
 
 # Conclusion
 
-The fins, the measurements and the setting all allow Carangidae, and the measurements clearly favour them. CY_7 is most likely a carangid lying with its back up. It would be the first carangid reported from Alassa.
+The fins, the measurements and the setting all allow Carangidae, and the measurements clearly favour them. The lead is large: as a carangid CY_7 would be an ordinary fish, while for six of the ten families it would be very unusual. CY_7 is most likely a carangid lying with its back up. It may be the first carangid reported from Alassa.
