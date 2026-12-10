@@ -17156,7 +17156,20 @@
             }
         ],
         "locality": "abbey-wood",
-        "lowest_taxa": "bivalvia"
+        "lowest_taxa": "bivalvia",
+        "identifications": [
+            {
+                "taxon": "bivalvia",
+                "identifiedBy": {
+                    "en": "Evripidis Papaevripidis",
+                    "el": "Ευριπίδης Παπαευριπίδης",
+                    "grc": "Εὐριπίδης Παπαευριπίδης",
+                    "cyp": "Ευριπίδης Παπαευριπίδης"
+                },
+                "identificationVerificationStatus": 1,
+                "dateIdentified": "2026-12-10"
+            }
+        ]
     },
     "UK_173": {
         "images_dir": "images/uk_collection/sample173",
@@ -17271,7 +17284,20 @@
             }
         ],
         "locality": "abbey-wood",
-        "lowest_taxa": "elasmobranchii"
+        "lowest_taxa": "elasmobranchii",
+        "identifications": [
+            {
+                "taxon": "elasmobranchii",
+                "identifiedBy": {
+                    "en": "Evripidis Papaevripidis",
+                    "el": "Ευριπίδης Παπαευριπίδης",
+                    "grc": "Εὐριπίδης Παπαευριπίδης",
+                    "cyp": "Ευριπίδης Παπαευριπίδης"
+                },
+                "identificationVerificationStatus": 1,
+                "dateIdentified": "2026-12-10"
+            }
+        ]
     },
     "UK_174": {
         "images_dir": "images/uk_collection/sample174",
@@ -17359,7 +17385,20 @@
             }
         ],
         "locality": "abbey-wood",
-        "lowest_taxa": "elasmobranchii"
+        "lowest_taxa": "elasmobranchii",
+        "identifications": [
+            {
+                "taxon": "elasmobranchii",
+                "identifiedBy": {
+                    "en": "Evripidis Papaevripidis",
+                    "el": "Ευριπίδης Παπαευριπίδης",
+                    "grc": "Εὐριπίδης Παπαευριπίδης",
+                    "cyp": "Ευριπίδης Παπαευριπίδης"
+                },
+                "identificationVerificationStatus": 1,
+                "dateIdentified": "2026-12-10"
+            }
+        ]
     },
     "UK_175": {
         "images_dir": "images/uk_collection/sample175",
@@ -17465,7 +17504,20 @@
             }
         ],
         "locality": "abbey-wood",
-        "lowest_taxa": "chordata"
+        "lowest_taxa": "chordata",
+        "identifications": [
+            {
+                "taxon": "chordata",
+                "identifiedBy": {
+                    "en": "Evripidis Papaevripidis",
+                    "el": "Ευριπίδης Παπαευριπίδης",
+                    "grc": "Εὐριπίδης Παπαευριπίδης",
+                    "cyp": "Ευριπίδης Παπαευριπίδης"
+                },
+                "identificationVerificationStatus": 1,
+                "dateIdentified": "2026-12-10"
+            }
+        ]
     },
     "MA_1": {
         "images_dir": "images/ma_collection/sample1",
