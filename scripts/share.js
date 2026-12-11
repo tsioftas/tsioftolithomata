@@ -83,35 +83,9 @@ function canonicalSampleUrl(sampleId, imgIndex) {
   return url + '#sample-' + sampleId;
 }
 
-// Inject a share button into the lightGallery toolbar that shares a deep link
-// to the open specimen. `elem` is the hidden-gallery container passed to lightGallery.
-function attachLightboxShare(elem, sampleId) {
-  if (!elem || !sampleId || elem._shareBound) return;
-  elem._shareBound = true;
-  elem.addEventListener('lgAfterOpen', () => {
-    // openGallery creates a fresh lightGallery instance each time and closed
-    // lightboxes stay in the DOM (display:none). Target the currently-visible
-    // one (fall back to the most recently created) rather than the first.
-    const toolbars = Array.from(document.querySelectorAll('.lg-toolbar'));
-    const toolbar = toolbars.find((t) => t.offsetParent !== null) || toolbars[toolbars.length - 1];
-    if (!toolbar || toolbar.querySelector('.lg-share-btn')) return;
-    const btn = document.createElement('button');
-    btn.type = 'button';
-    btn.className = 'lg-icon lg-share-btn';
-    btn.title = shareLabel('share-sample');
-    btn.setAttribute('aria-label', shareLabel('share-sample'));
-    btn.innerHTML = SHARE_ICON_SVG;
-    btn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      // lightGallery tracks the open slide on the instance as `.index`.
-      const inst = elem._lgInstance;
-      const imgIndex = (inst && typeof inst.index === 'number') ? inst.index : 0;
-      shareLink(canonicalSampleUrl(sampleId, imgIndex), document.title);
-    });
-    // Append (rather than prepend) so the native, right-floated close (X) button
-    // stays at the far top-right; the share button sits just to its left.
-    toolbar.appendChild(btn);
-  });
+// The theatron's share button: a deep link to the specimen, open on this photo.
+function shareSample(sampleId, imgIndex) {
+  shareLink(canonicalSampleUrl(sampleId, imgIndex), document.title);
 }
 
 // On arrival with a #sample-<id> hash, reveal, scroll to and highlight the specimen.
