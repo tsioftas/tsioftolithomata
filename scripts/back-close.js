@@ -21,12 +21,4 @@
         closeOpen = null;
         close();
     });
-
-    // lightGallery fires its events on the element it was built on.
-    window.closeLightGalleryOnBack = function (elem, instance) {
-        elem.addEventListener('lgBeforeOpen', function () {
-            overlayOpened(function () { instance.closeGallery(); });
-        });
-        elem.addEventListener('lgBeforeClose', overlayClosed);
-    };
 })();

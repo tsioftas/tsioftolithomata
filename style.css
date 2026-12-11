@@ -823,41 +823,6 @@ a.m-cell:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
     flex-shrink: 0;
 }
 
-/* Lightbox caption kept short: lightGallery shrinks the photo by its height.
-   Heading and caption share one line, then one line per kind of metadata.
-   .lg-outer outranks lightGallery's own 40px side padding. */
-.lg-outer .lg-sub-html {
-    padding: 8px 16px 10px;
-    --ident-ink: #fff;
-    --ident-muted: #b9b9b9;
-    --ident-accent: #e8d4a9;
-    --ident-ground: #000;
-}
-
-.lg-sub-html h2 {
-    display: inline;
-    margin: 0;
-    font-family: inherit;
-    font-size: 1rem;
-    font-weight: 700;
-    color: #fff;
-}
-
-.lg-sub-html h2:has(+ p)::after {
-    content: " · ";
-    font-weight: 400;
-    opacity: 0.6;
-}
-
-.lg-sub-html h2 + p {
-    display: inline;
-}
-
-.lg-sub-html > p {
-    margin: 0;
-    font-size: 0.95rem;
-}
-
 .lightbox-meta {
     display: flex;
     flex-direction: column;
@@ -916,11 +881,6 @@ a.m-cell:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
 
 .ident-history[hidden] {
     display: none;
-}
-
-/* Open in the lightbox, the history sits over the photo, so it needs a ground. */
-.lg-components:has(.ident-row.is-open) {
-    background: rgba(0, 0, 0, 0.94);
 }
 
 /* A timeline, oldest at the top: year, then a dot on a line, then the entry.
@@ -4252,23 +4212,6 @@ html[data-theme="dark"] .cy7-verdict-head img {
 .header-share-btn:hover {
   background: rgba(255, 255, 255, 0.15);
   transform: translateY(-1px);
-}
-
-/* Share button injected into the lightGallery toolbar */
-.lg-share-btn {
-  display: inline-flex !important;
-  align-items: center;
-  justify-content: center;
-  vertical-align: top;
-  width: 50px;
-  height: 47px;
-  padding: 0;
-  color: #fff;
-}
-
-.lg-share-btn svg {
-  width: 22px;
-  height: 22px;
 }
 
 /* TTS player — reads the description (and etymology) aloud. Sits just above the

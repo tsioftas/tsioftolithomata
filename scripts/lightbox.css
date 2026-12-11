@@ -1,0 +1,199 @@
+/* The lightbox: the picture on a dark stage, its label on a panel beside it
+   (landscape) or below it (portrait). Dark whatever the site's theme. */
+.lightbox {
+    --lb-ink: #f4ede1; --lb-ink-2: rgba(244, 237, 225, 0.66); --lb-amber: #e8b46a;
+    --lb-glass: rgba(20, 15, 11, 0.55); --lb-edge: rgba(255, 255, 255, 0.1);
+    --lb-panel-bg: #15110d;
+    position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none;
+    margin: 0; padding: 0; border: 0; overflow: hidden;
+    background: rgba(10, 8, 6, var(--lb-fade, 1)); color: var(--lb-ink);
+    grid-template: "stage" minmax(0, 1fr) "panel" auto / minmax(0, 1fr);
+}
+.lightbox[open] { display: grid; animation: lb-fade-in 0.25s ease-out; }
+.lightbox::backdrop { background: transparent; }
+html.lb-open { overflow: hidden; }
+.lightbox:focus { outline: none; }
+
+.lightbox button {
+    display: inline-flex; align-items: center; justify-content: center;
+    padding: 0; border: 0; color: inherit; background: none; font: inherit; cursor: pointer;
+}
+.lightbox :is(button, a):focus-visible { outline: 2px solid var(--lb-amber); outline-offset: 2px; }
+.lb-icon { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ── The stage ── */
+.lb-stage {
+    grid-area: stage; position: relative; overflow: hidden; touch-action: none; user-select: none;
+    --pad-x: 16px; --pad-top: 64px; --pad-bottom: 16px;
+    background: radial-gradient(ellipse at 50% 45%, rgba(232, 180, 106, 0.06), transparent 65%);
+}
+.lb-frame { position: absolute; transform-origin: 50% 50%; cursor: zoom-in; }
+.is-zoomed .lb-frame { cursor: grab; }
+.is-zoomed .lb-frame:active { cursor: grabbing; }
+.lb-img {
+    display: block; width: 100%; height: 100%; margin: 0; object-fit: contain;
+    border-radius: 3px; box-shadow: 0 24px 70px -20px rgba(0, 0, 0, 0.9);
+    transition: filter 0.3s;
+}
+.lb-img.is-preview { filter: blur(8px) saturate(0.9); }
+/* A chart keeps the page's own ground and colours, so it follows the theme. */
+.lb-plate {
+    width: 100%; height: 100%; padding: 0; border-radius: 6px;
+    background: var(--ground); box-shadow: 0 24px 70px -20px rgba(0, 0, 0, 0.9);
+}
+.lb-plate svg { display: block; width: 100%; height: 100%; }
+
+.lb-enter { animation: lb-pop 0.3s var(--ease, ease-out); }
+.lb-enter-r { animation: lb-from-r 0.3s var(--ease, ease-out); }
+.lb-enter-l { animation: lb-from-l 0.3s var(--ease, ease-out); }
+@keyframes lb-fade-in { from { opacity: 0; } }
+@keyframes lb-pop { from { opacity: 0; scale: 0.96; } }
+@keyframes lb-from-r { from { opacity: 0; translate: 48px 0; } }
+@keyframes lb-from-l { from { opacity: 0; translate: -48px 0; } }
+
+/* Top bar: position on the left, actions on the right. */
+.lb-top {
+    position: absolute; top: 0; left: 0; right: 0; z-index: 2;
+    display: flex; align-items: center; gap: 6px;
+    padding: max(10px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) 24px max(18px, env(safe-area-inset-left));
+    background: linear-gradient(rgba(0, 0, 0, 0.45), transparent); pointer-events: none;
+}
+.lb-top > * { pointer-events: auto; }
+.lb-counter {
+    margin-right: auto; font: 0.75rem var(--data); letter-spacing: 0.08em; color: var(--lb-ink-2);
+}
+.lightbox .lb-btn {
+    width: 44px; height: 44px; border-radius: 50%; color: var(--lb-ink);
+    background: var(--lb-glass); border: 1px solid var(--lb-edge);
+    -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+    transition: background 0.15s, transform 0.15s, color 0.15s;
+}
+.lightbox .lb-btn:hover { background: rgba(255, 255, 255, 0.14); }
+.lightbox .lb-btn:active { transform: scale(0.94); }
+.lightbox .lb-btn[hidden] { display: none; }
+.lightbox .lb-share svg { width: 19px; height: 19px; }
+.lightbox .lb-info[aria-pressed="true"] { color: var(--lb-amber); }
+
+.lightbox .lb-nav {
+    position: absolute; top: 50%; z-index: 1; width: 52px; height: 52px; margin-top: -26px;
+    border-radius: 50%; background: var(--lb-glass); border: 1px solid var(--lb-edge);
+    -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+    opacity: 0.75; transition: opacity 0.2s, background 0.15s, transform 0.15s;
+}
+.lightbox .lb-nav:hover { opacity: 1; background: rgba(255, 255, 255, 0.14); }
+.lb-prev { left: max(14px, env(safe-area-inset-left)); }
+.lb-next { right: max(14px, env(safe-area-inset-right)); }
+.lightbox .lb-prev:active { transform: translateX(-3px); }
+.lightbox .lb-next:active { transform: translateX(3px); }
+
+.lb-zoom {
+    position: absolute; left: 50%; bottom: 14px; z-index: 1; transform: translateX(-50%);
+    padding: 4px 10px; border-radius: 999px; background: var(--lb-glass); border: 1px solid var(--lb-edge);
+    font: 0.72rem var(--data); color: var(--lb-ink-2); pointer-events: none;
+    opacity: 0; transition: opacity 0.2s;
+}
+.is-zoomed .lb-zoom { opacity: 1; }
+
+/* ── The panel: the specimen's label ── */
+.lb-panel {
+    grid-area: panel; display: flex; flex-direction: column; gap: 14px; min-height: 0;
+    max-height: 42svh; overflow-y: auto; overscroll-behavior: contain;
+    padding: 18px max(20px, env(safe-area-inset-right)) max(18px, env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left));
+    background: var(--lb-panel-bg); border-top: 1px solid var(--lb-edge);
+    box-shadow: 0 -20px 40px -20px rgba(0, 0, 0, 0.8);
+    transition: opacity 0.25s;
+}
+.lb-panel[hidden] { display: none; }
+.lb-caption:empty { display: none; }
+
+.lb-caption {
+    --ident-ink: var(--lb-ink); --ident-muted: var(--lb-ink-2);
+    --ident-accent: var(--lb-amber); --ident-ground: var(--lb-panel-bg);
+    font-size: 0.9rem; line-height: 1.5; color: var(--lb-ink-2);
+}
+.lb-caption h2 {
+    margin: 0 0 6px; font: 0.72rem var(--data); letter-spacing: 0.1em; color: var(--lb-amber);
+}
+.lb-caption > p {
+    margin: 0; font-family: var(--display); font-size: 1.3rem; line-height: 1.3; color: var(--lb-ink);
+}
+.lb-figcaption { font-size: 0.95rem; line-height: 1.55; color: var(--lb-ink); }
+.lb-figcaption > :first-child { margin-top: 0; }
+.lb-figcaption > :last-child { margin-bottom: 0; }
+.lb-caption a { color: var(--lb-amber); text-decoration: none; }
+.lb-caption a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.lb-caption .lightbox-meta {
+    display: flex; flex-direction: column; align-items: stretch; gap: 8px;
+    margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--lb-edge);
+    font-size: 0.84rem; color: var(--lb-ink-2);
+}
+.lb-caption .meta-line { justify-content: flex-start; gap: 4px 16px; }
+.lb-caption .ident-row { text-align: left; }
+.lb-caption .ident-history { margin-left: 0; max-height: none; }
+
+/* Thumbnails: a strip in portrait, a grid on the side panel. */
+.lb-thumbs {
+    display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none;
+    margin: 0 -4px; padding: 4px; flex-shrink: 0;
+}
+.lb-thumbs:empty { display: none; }
+.lb-thumbs::-webkit-scrollbar { display: none; }
+.lightbox .lb-thumb {
+    flex: 0 0 auto; width: 56px; height: 56px; border-radius: 10px; overflow: hidden;
+    outline: 1px solid var(--lb-edge); opacity: 0.5; background: #000;
+    transition: opacity 0.2s, outline-color 0.2s, transform 0.2s;
+}
+.lightbox .lb-thumb:hover { opacity: 0.85; }
+.lightbox .lb-thumb[aria-current="true"] { opacity: 1; outline: 2px solid var(--lb-amber); outline-offset: 1px; }
+.lb-thumb img { width: 100%; height: 100%; object-fit: cover; margin: 0; }
+.lb-thumb svg { width: 100%; height: 100%; background: var(--ground); }
+
+/* Portrait: thumbnails first, under the thumb's reach; the caption below them. */
+.lb-panel .lb-thumbs { order: -1; }
+
+/* Landscape: the panel stands beside the picture. */
+@media (orientation: landscape) and (min-width: 600px) {
+    .lightbox { grid-template: "stage panel" minmax(0, 1fr) / minmax(0, 1fr) auto; }
+    .lb-stage { --pad-x: 84px; --pad-top: 72px; --pad-bottom: 40px; }
+    .lb-panel {
+        width: clamp(260px, 28vw, 380px); max-height: none; justify-content: flex-start;
+        padding: max(28px, env(safe-area-inset-top)) max(26px, env(safe-area-inset-right)) 28px 26px;
+        border-top: 0; border-left: 1px solid var(--lb-edge);
+        box-shadow: -20px 0 40px -20px rgba(0, 0, 0, 0.8);
+    }
+    .lb-panel .lb-thumbs { order: 0; flex-wrap: wrap; overflow: visible; margin-top: auto; }
+    .lightbox .lb-thumb { width: 52px; height: 52px; }
+}
+
+/* A phone on its side: little height, so a narrower panel and smaller type. */
+@media (orientation: landscape) and (max-height: 520px) {
+    .lb-stage { --pad-x: 12px; --pad-right: 64px; --pad-top: 12px; --pad-bottom: 12px; }
+    .lb-top { padding-top: max(6px, env(safe-area-inset-top)); background: none; }
+    .lb-counter { display: none; }
+    .lb-top { justify-content: flex-end; }
+    .lb-panel { width: clamp(220px, 34vw, 320px); padding: 16px max(16px, env(safe-area-inset-right)) 16px 18px; gap: 10px; }
+    .lb-caption > p { font-size: 1.05rem; }
+    .lightbox .lb-thumb { width: 44px; height: 44px; }
+    .lightbox .lb-btn { width: 40px; height: 40px; }
+    /* The top buttons sit at the panel's corner, out of the picture. */
+    .lb-top { flex-direction: column; align-items: flex-end; gap: 8px; right: 0; left: auto; padding-left: 0; }
+}
+
+/* Touch screens swipe; the arrows are for a mouse. */
+@media (hover: none) {
+    .lightbox .lb-nav { display: none; }
+    .lb-stage { --pad-x: 12px; }
+}
+.is-single .lb-nav { display: none; }
+
+/* Bare: the picture alone. The close button stays. */
+.is-bare .lb-panel { display: none; }
+.is-bare .lb-nav, .is-bare .lb-counter, .is-bare .lb-share { opacity: 0; pointer-events: none; }
+.is-bare .lb-top { background: none; }
+.is-bare .lb-stage { --pad-top: 12px; --pad-bottom: 12px; }
+.lb-nav, .lb-counter, .lb-share { transition: opacity 0.25s; }
+
+@media (prefers-reduced-motion: reduce) {
+    .lightbox[open], .lb-enter, .lb-enter-r, .lb-enter-l { animation: none; }
+    .lb-panel, .lb-img { transition: none; }
+}

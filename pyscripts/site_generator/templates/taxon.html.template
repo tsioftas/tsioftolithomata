@@ -18,8 +18,7 @@
     <title id="τίτλος"></title>
     <link rel="icon" href="{{root_relative_prefix}}favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="{{root_relative_prefix}}style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.2/css/lightgallery.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.2/css/lg-zoom.min.css">
+    <link rel="stylesheet" href="{{root_relative_prefix}}scripts/lightbox.css?v={{asset_version('scripts/lightbox.css')}}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <!-- GFS Didot is self-hosted (see the @font-face in style.css) because the Google-hosted
@@ -203,31 +202,17 @@
         keys="τίτλος,{{taxon_id}}{% for i in range(description_paragraphs) %},{{taxon_id}}-περιγραφή-{{i+1}}{% endfor %}{% if etymology_paragraphs > 0 %},ετυμολογία{% for i in range(etymology_paragraphs) %},{{taxon_id}}-ετυμολογία-{{i+1}}{% endfor %}{% endif %}{% if samples_by_locality %}{% for locality in samples_by_locality.keys() %},loc-{{locality}}-name{% if locality_meta.get(locality, {}).get('has_age') %},loc-{{locality}}-age-interval,loc-{{locality}}-age-figure,loc-{{locality}}-age-unit{% endif %}{% if locality_meta.get(locality, {}).get('has_formation') %},loc-{{locality}}-formation{% endif %}{% endfor %}{% endif %}{% if subtaxa %},υποομάδες{% for subtaxon_id in subtaxa.keys() %},{{taxon_id}}-{{subtaxon_id}}{% endfor %}{% endif %}"
     ></script>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.2/lightgallery.min.js" integrity="sha384-MjUNxSaHL/6eoaiJXs3NcsYt5PMcFos3RjoGKaBj8wqEu0lYAn0HISvhdiF8fjec" crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.2/plugins/zoom/lg-zoom.min.js" integrity="sha384-iqgECBkmcDeuB5f3eHKQ6uwRVFs6/4auvPpRhMS/KjpIuzgmo2W17KoMh8iGyAHy" crossorigin="anonymous"></script>
     <script src="{{root_relative_prefix}}scripts/back-close.js"></script>
+    <script src="{{root_relative_prefix}}scripts/lightbox.js?v={{asset_version('scripts/lightbox.js')}}"></script>
     <script>
         function openGallery(index, imgIndex) {
             const elem = document.getElementById("hidden-gallery-" + index);
-            // Build the lightGallery instance once per specimen and reuse it on
-            // subsequent opens, so closed lightboxes don't pile up in the DOM.
-            if (!elem._lgInstance) {
-                const items = Array.from(elem.querySelectorAll('a')).map(a => ({
-                    src: a.href,
-                    thumb: a.querySelector('img')?.src,
-                    subHtml: a.getAttribute('data-sub-html') || '@@@@'
-                }));
-                elem._lgInstance = lightGallery(elem, {
-                    dynamic: true,
-                    plugins: [lgZoom],
-                    thumbnail: true,
-                    loop: true,
-                    dynamicEl: items
-                });
-                closeLightGalleryOnBack(elem, elem._lgInstance);
-                attachLightboxShare(elem, elem.dataset.sampleId);
-            }
-            elem._lgInstance.openGallery(imgIndex || 0);
+            const items = Array.from(elem.querySelectorAll('a')).map(a => ({
+                src: a.href,
+                thumb: a.querySelector('img')?.src,
+                subHtml: a.getAttribute('data-sub-html') || ''
+            }));
+            openLightbox(items, imgIndex || 0, { share: i => shareSample(elem.dataset.sampleId, i) });
         }
     </script>
 
