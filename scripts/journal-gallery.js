@@ -1,4 +1,4 @@
-// Makes the figures of a journal entry open in the lightbox, as one gallery.
+// Makes the figures of a journal entry open in the theatron, as one gallery.
 // Chart SVGs go in as they are, so they stay sharp and follow the theme.
 //
 // Runs on the standalone pages (DOMContentLoaded) and on the language shell,
@@ -29,7 +29,7 @@
                 : { svg: img, subHtml: subHtml });
             img.style.cursor = 'zoom-in';
             img.addEventListener('click', function () {
-                openLightbox(items, index);
+                openTheatron(items, index);
             });
         });
     }

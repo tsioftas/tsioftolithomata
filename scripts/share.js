@@ -83,7 +83,7 @@ function canonicalSampleUrl(sampleId, imgIndex) {
   return url + '#sample-' + sampleId;
 }
 
-// The lightbox's share button: a deep link to the specimen, open on this photo.
+// The theatron's share button: a deep link to the specimen, open on this photo.
 function shareSample(sampleId, imgIndex) {
   shareLink(canonicalSampleUrl(sampleId, imgIndex), document.title);
 }

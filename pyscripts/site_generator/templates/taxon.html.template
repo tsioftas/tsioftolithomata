@@ -18,7 +18,7 @@
     <title id="τίτλος"></title>
     <link rel="icon" href="{{root_relative_prefix}}favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="{{root_relative_prefix}}style.css">
-    <link rel="stylesheet" href="{{root_relative_prefix}}scripts/lightbox.css?v={{asset_version('scripts/lightbox.css')}}">
+    <link rel="stylesheet" href="{{root_relative_prefix}}scripts/theatron.css?v={{asset_version('scripts/theatron.css')}}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <!-- GFS Didot is self-hosted (see the @font-face in style.css) because the Google-hosted
@@ -203,7 +203,7 @@
     ></script>
 
     <script src="{{root_relative_prefix}}scripts/back-close.js"></script>
-    <script src="{{root_relative_prefix}}scripts/lightbox.js?v={{asset_version('scripts/lightbox.js')}}"></script>
+    <script src="{{root_relative_prefix}}scripts/theatron.js?v={{asset_version('scripts/theatron.js')}}"></script>
     <script>
         function openGallery(index, imgIndex) {
             const elem = document.getElementById("hidden-gallery-" + index);
@@ -212,7 +212,7 @@
                 thumb: a.querySelector('img')?.src,
                 subHtml: a.getAttribute('data-sub-html') || ''
             }));
-            openLightbox(items, imgIndex || 0, { share: i => shareSample(elem.dataset.sampleId, i) });
+            openTheatron(items, imgIndex || 0, { share: i => shareSample(elem.dataset.sampleId, i) });
         }
     </script>
 

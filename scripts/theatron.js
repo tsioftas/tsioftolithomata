@@ -1,5 +1,6 @@
-// Our lightbox: photos and inline SVGs, zoom (wheel, double-tap, pinch), swipe, captions.
-// openLightbox(items, index, {share}): items are {src, thumb, subHtml} or {svg, subHtml}.
+// The theatron (θέατρον, "a place for seeing"): our picture viewer. Photos and inline
+// SVGs, zoom (wheel, double-tap, pinch), swipe, captions.
+// openTheatron(items, index, {share}): items are {src, thumb, subHtml} or {svg, subHtml}.
 'use strict';
 (function () {
   const MAX_ZOOM = 6;      // relative to the fitted size, never to the image's pixels
@@ -10,7 +11,7 @@
     next: '<path d="M9 5l7 7-7 7"/>',
     info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.6v.01"/>',
   };
-  const icon = name => `<svg class="lb-icon" viewBox="0 0 24 24" aria-hidden="true">${PATHS[name]}</svg>`;
+  const icon = name => `<svg class="th-icon" viewBox="0 0 24 24" aria-hidden="true">${PATHS[name]}</svg>`;
   function label(key, fallback) {
     const lang = typeof getLanguage === 'function' ? getLanguage() : 'en';
     return (typeof globalDict === 'object' && globalDict[lang] && globalDict[lang][key]) || fallback;
@@ -24,33 +25,33 @@
 
   function build() {
     dialog = document.createElement('dialog');
-    dialog.className = 'lightbox';
+    dialog.className = 'theatron';
     dialog.tabIndex = -1;  // takes the focus on opening, so no button wears a ring
     dialog.innerHTML = `
-      <div class="lb-stage">
-        <div class="lb-frame"></div>
-        <button type="button" class="lb-nav lb-prev">${icon('prev')}</button>
-        <button type="button" class="lb-nav lb-next">${icon('next')}</button>
-        <span class="lb-zoom" aria-hidden="true"></span>
-        <div class="lb-top">
-          <span class="lb-counter"></span>
-          <button type="button" class="lb-btn lb-share" hidden></button>
-          <button type="button" class="lb-btn lb-info" aria-pressed="true">${icon('info')}</button>
-          <button type="button" class="lb-btn lb-close">${icon('close')}</button>
+      <div class="th-stage">
+        <div class="th-frame"></div>
+        <button type="button" class="th-nav th-prev">${icon('prev')}</button>
+        <button type="button" class="th-nav th-next">${icon('next')}</button>
+        <span class="th-zoom" aria-hidden="true"></span>
+        <div class="th-top">
+          <span class="th-counter"></span>
+          <button type="button" class="th-btn th-share" hidden></button>
+          <button type="button" class="th-btn th-info" aria-pressed="true">${icon('info')}</button>
+          <button type="button" class="th-btn th-close">${icon('close')}</button>
         </div>
       </div>
-      <aside class="lb-panel">
-        <div class="lb-caption"></div>
-        <div class="lb-thumbs" role="group"></div>
+      <aside class="th-panel">
+        <div class="th-caption"></div>
+        <div class="th-thumbs" role="group"></div>
       </aside>`;
     document.body.appendChild(dialog);
     const $ = s => dialog.querySelector(s);
-    stage = $('.lb-stage'); frame = $('.lb-frame'); panel = $('.lb-panel');
-    caption = $('.lb-caption'); thumbs = $('.lb-thumbs'); counter = $('.lb-counter');
-    zoomPill = $('.lb-zoom'); shareBtn = $('.lb-share'); infoBtn = $('.lb-info');
-    prevBtn = $('.lb-prev'); nextBtn = $('.lb-next');
+    stage = $('.th-stage'); frame = $('.th-frame'); panel = $('.th-panel');
+    caption = $('.th-caption'); thumbs = $('.th-thumbs'); counter = $('.th-counter');
+    zoomPill = $('.th-zoom'); shareBtn = $('.th-share'); infoBtn = $('.th-info');
+    prevBtn = $('.th-prev'); nextBtn = $('.th-next');
 
-    $('.lb-close').addEventListener('click', () => dialog.close());
+    $('.th-close').addEventListener('click', () => dialog.close());
     prevBtn.addEventListener('click', () => go(-1));
     nextBtn.addEventListener('click', () => go(1));
     infoBtn.addEventListener('click', () => setBare(!dialog.classList.contains('is-bare')));
@@ -66,7 +67,7 @@
   }
 
   function labelControls() {
-    dialog.querySelector('.lb-close').setAttribute('aria-label', label('close', 'Close'));
+    dialog.querySelector('.th-close').setAttribute('aria-label', label('close', 'Close'));
     prevBtn.setAttribute('aria-label', label('tts-back', 'Previous'));
     nextBtn.setAttribute('aria-label', label('tts-forward', 'Next'));
     if (typeof shareLabel === 'function') shareBtn.setAttribute('aria-label', shareLabel('share-sample'));
@@ -81,7 +82,7 @@
     panel.inert = bare;
   }
 
-  window.openLightbox = function (list, index, options) {
+  window.openTheatron =function (list, index, options) {
     if (!dialog) build();
     items = list; opts = options || {}; at = Math.max(0, Math.min(index || 0, items.length - 1));
     returnFocus = document.activeElement;
@@ -90,7 +91,7 @@
     dialog.classList.toggle('is-single', items.length < 2);
     buildThumbs();
     labelControls();
-    document.documentElement.classList.add('lb-open');
+    document.documentElement.classList.add('th-open');
     dialog.showModal();
     dialog.focus();
     if (window.overlayOpened) window.overlayOpened(() => dialog.close());
@@ -100,7 +101,7 @@
   function onClose() {
     generation++;
     frame.replaceChildren();
-    document.documentElement.classList.remove('lb-open');
+    document.documentElement.classList.remove('th-open');
     if (window.overlayClosed) window.overlayClosed();
     if (returnFocus && returnFocus.focus) returnFocus.focus({ preventScroll: true });
   }
@@ -111,7 +112,7 @@
     items.forEach((item, i) => {
       const b = document.createElement('button');
       b.type = 'button';
-      b.className = 'lb-thumb';
+      b.className = 'th-thumb';
       b.setAttribute('aria-label', `${i + 1} / ${items.length}`);
       if (item.svg) {
         b.appendChild(item.svg.cloneNode(true));
@@ -141,14 +142,14 @@
     caption.innerHTML = item.subHtml || '';
     caption.scrollTop = 0;
     panel.hidden = !item.subHtml && items.length < 2;
-    thumbs.querySelectorAll('.lb-thumb').forEach((b, i) => b.setAttribute('aria-current', String(i === at)));
+    thumbs.querySelectorAll('.th-thumb').forEach((b, i) => b.setAttribute('aria-current', String(i === at)));
     const current = thumbs.children[at];
     if (current) thumbs.scrollTo({ left: current.offsetLeft - (thumbs.clientWidth - current.offsetWidth) / 2, top: current.offsetTop - (thumbs.clientHeight - current.offsetHeight) / 2, behavior: 'smooth' });
 
     let media;
     if (item.svg) {
       media = document.createElement('div');
-      media.className = 'lb-plate';
+      media.className = 'th-plate';
       // The clone keeps its id: the chart's own <style> is scoped by it.
       const svg = item.svg.cloneNode(true);
       svg.removeAttribute('width');
@@ -158,7 +159,7 @@
       natW = vb.width; natH = vb.height; raster = false;
     } else {
       media = document.createElement('img');
-      media.className = 'lb-img';
+      media.className = 'th-img';
       media.alt = '';
       media.draggable = false;
       raster = true;
@@ -187,13 +188,13 @@
     }
     frame.replaceChildren(media);
     frame.style.opacity = '';
-    dialog.style.removeProperty('--lb-fade');
+    dialog.style.removeProperty('--th-fade');
     scale = 1; tx = 0; ty = 0;
     if (raster && !media.src) { natW = 4; natH = 3; }
     refit();
-    frame.classList.remove('lb-enter-l', 'lb-enter-r', 'lb-enter');
+    frame.classList.remove('th-enter-l', 'th-enter-r', 'th-enter');
     void frame.offsetWidth;
-    frame.classList.add(dir > 0 ? 'lb-enter-r' : dir < 0 ? 'lb-enter-l' : 'lb-enter');
+    frame.classList.add(dir > 0 ? 'th-enter-r' : dir < 0 ? 'th-enter-l' : 'th-enter');
   }
 
   function preload(i) {
@@ -320,7 +321,7 @@
       const pull = Math.max(0, dy);
       frame.style.transition = 'none';
       frame.style.transform = `translateY(${pull}px) scale(${1 - Math.min(0.15, pull / 1500)})`;
-      dialog.style.setProperty('--lb-fade', String(Math.max(0.35, 1 - pull / 400)));
+      dialog.style.setProperty('--th-fade', String(Math.max(0.35, 1 - pull / 400)));
     }
   }
 
@@ -359,7 +360,7 @@
       if (dy > 110 || (dy > 40 && dy / dt > 0.5)) {
         dialog.close();
       } else {
-        dialog.style.removeProperty('--lb-fade');
+        dialog.style.removeProperty('--th-fade');
         apply(true);
       }
     } else if (g.mode === 'pan') {
