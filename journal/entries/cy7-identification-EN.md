@@ -605,7 +605,7 @@ For CY_7 the error comes from the three separate markings. For the X-rays, I pic
 
 [^tem]: This is called the technical error of measurement ([Perini et al. 2005](https://www.scielo.br/j/rbme/a/QvRGJGxRTYJKhSPNMxRk7KQ/?lang=en#:~:text=technical%20error%20of%20measurement%20%28TEM%29)). The "divide by two" is because each difference contains the error of both markings. What remains is the error of a single marking, in the same unit as the measure.
 
-[^log]: The difference of two logarithms is almost the difference in % ([Törnqvist et al. 1985](https://doi.org/10.1080/00031305.1985.10479385)): 0.050 is about 5%, and that is how I write it in the tables (this holds best for small errors. For the largest error in the table (18%), the real range is about +19% / -16%). The logarithm is also consistent if a ratio is written the other way round (a/b instead of b/a); the difference stays the same, only the sign changes.
+[^log]: The difference of two logarithms is almost the difference in % ([Törnqvist et al. 1985](https://doi.org/10.1080/00031305.1985.10479385)): 0.050 is about 5%, and that is how I write it in the tables (this holds best for small errors; for the largest error in the table (18%), the real range is about +19% / -16%). The logarithm is also consistent if a ratio is written the other way round (a/b instead of b/a); the difference stays the same, only the sign changes.
 
 ### How I compared them
 

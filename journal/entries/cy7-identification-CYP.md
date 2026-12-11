@@ -4,7 +4,7 @@ date: 2026-11-29
 category: Ταυτοποίηση
 summary: Πώς επροσπάθησα να ταυτοποιήσω έναν απολίθωμαν ψαρκού δίχα κκελλέν συγκρίνοντας το με ακτινογραφίες 74 ζωντανών ειδών για να εύρω την οικογένειάν του.
 keywords:
-  - Αλάσσα
+  - Άλασσα
   - Κύπρος
   - Μειότζ̌αινον
   - Απολίθωμαν
@@ -52,13 +52,13 @@ slug: cy7-identification-cyp
   <figcaption>(;)Καραντζ̌ίδης - λεπτομέρεια του νούρου</figcaption>
 </figure>
 
-Το σώμαν εν ψηλόν ως πολλά πίσω, τζ̌αι ύστερα στενεύκει άξιππα στον μίσχον του νούρου. Το ραχιαίον τζ̌αι το εδρικόν πτερύγιον εν μακρά τζ̌αι φτάννουν ως τον μίσχον του νούρου. Το πτερύγιον του νούρου έσ̌ει μ̌ιάλην διχάλαν. Ομπρός πό'ναν που τα πτερύγια φαίνουνται τουλάχιστον 3 λεία αγκάθκια (Μπορεί να 'σ̌εν τζ̌αι άλλα στο κομμάτιν που εχάθην), ξέχωρα που το πτερύγιον.
+Το σώμαν εν ψηλόν ως πολλά πίσω, τζ̌αι ύστερα στενεύκει άξιππα στον μίσχον του νούρου. Το ραχιαίον τζ̌αι το εδρικόν πτερύγιον εν μακρά τζ̌αι φτάννουν ως τον μίσχον του νούρου. Το πτερύγιον του νούρου έσ̌ει μ̌ιάλην διχάλαν. Ομπρός πό'ναν που τα πτερύγια φαίνουνται τουλάχιστον 3 λεία αγκάθκια (μπορεί να 'σ̌εν τζ̌αι άλλα στο κομμάτιν που εχάθην), ξέχωρα που το πτερύγιον.
 
 Στον νούρον φαίνουνται τζ̌αι κάτι πράματα σγιαν πλάκες ή ασπίδες, αλλά εν είμαι σίουρος. Αν εν λέπια, εννά'ν σημάδιν για [Καραντζ̌ίδες](../tree/animalia/chordata/osteichthyes/actinopterygii/carangidae/carangidae), που πολλές φορές έχουν αγκαθωτές πλάκες στην πλευρικήν γραμμήν του νούρου ([FishBase](https://www.fishbase.se/Summary/FamilySummary.php?ID=314#:~:text=Scales%20along%20lateral%20line%20often%20modified%20into%20spiny%20scutes)).
 
 ## Η πρώτη ταυτοποίηση
 
-Πρώτα είχα το δημοσιεύσει στο myFOSSIL[^myfossil]. Κάποιος που τζ̌αμαί εταυτοποίησεν το ως [Ακτινοπτερύγιον](../tree/animalia/chordata/osteichthyes/actinopterygii/actinopterygii), τζ̌αι για κάμποσον τζ̌αιρόν εν το 'χα ψάξει περίτου. 
+Πρώτα είχα το δημοσιεύσει στο myFOSSIL[^myfossil]. Κάποιος που τζ̌αμαί εταυτοποίησεν το ως [Ακτινοπτερύγιον](../tree/animalia/chordata/osteichthyes/actinopterygii/actinopterygii), τζ̌αι για κάμποσον τζ̌αιρόν εν το 'χα ψάξει περίτου.
 
 Τον Νιόβρην του 2026 άρκεψα να κάμνω έλεγχον στες ταυτοποιήσεις της συλλογής, με την βοήθειαν τεχνητής νοημοσύνης για συλλογήν δεδομένων τζ̌αι ψυχολογικήν υποστήριξην (λολ). Φτάννοντας στο CY_7, αποφάσισα να αξιοποιήσω στο έπακρον την ποιότητα που εδιατηρήθην το απολίθωμαν.
 
@@ -87,7 +87,7 @@ slug: cy7-identification-cyp
     <source srcset="media/cy7-identification/webp_dir/cy7-tail-tip.webp 1x" type="image/webp">
     <img src="media/cy7-identification/cy7-tail-tip.jpg" alt="Το αρνητικόν του νούρου του CY_7, με τζ̌ίτρινες τελειούες στο περίγραμμαν της άκρας της στήλης τζ̌αι ροζ τελειούες στον άξονα της.">
   </picture>
-  <figcaption>Το αρνητικόν του νούρου του CY_7 - τζ̌ίτρινον το περίγραμμαν της άκρας, ροζ ο άξονας στην μέσην. Η φωτογραφία εμεγενθύνθην τζ̌αι εκαθαρίστην στον υπολογιστήν.</figcaption>
+  <figcaption>Το αρνητικόν του νούρου του CY_7 - τζ̌ίτρινον το περίγραμμαν της άκρας, ροζ ο άξονας στην μέσην. Η φωτογραφία εμεγεθύνθην τζ̌αι εκαθαρίστην στον υπολογιστήν.</figcaption>
 </figure>
 
 Αν η ράσ̌η εν πάνω, τα χώρκα αγκάθκια εν του ραχιαίου πτερυγίου. Αν εν κάτω, εν του εδρικού. Γι’ αυτόν εννά συγκρίνω το CY_7 με τες οικογένειες θκυο φορές, μιαν με την ράσ̌ην πάνω τζ̌αι μιαν με την ράσ̌ην κάτω. Που τη μιαν στην άλλην αλλάσσει ποιον πτερύγιον του απολιθώματος συγκρίνω με το ραχιαίον τζ̌αι ποιον με το εδρικόν των γνωστών ψαρκών.
@@ -159,7 +159,7 @@ slug: cy7-identification-cyp
     </tr>
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Ruvettus.svg" alt="" width="72"><span title="Γεμπυλίδες">Γεμπυλίδες</span><sup><a href="#cy7-src-gempylidae" aria-label="Πηγές για Γεμπυλίδες">2</a></sup><span class="cy7-xray" title="Εσυγκρίθηκεν με μετρήσεις"><span aria-hidden="true">●</span><span class="cy7-sr">Εσυγκρίθηκεν με μετρήσεις</span></span></th>
-      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Τσ̌ιαττίζζει">✓</b> Έχουν έναν μπροστινόν ραχιαίον πτερύγιον με αγκάθκια, έναν πισινόν με 0-1 αγκάθθιν τζ̌αι 17-44 μαλαχτές ακτίνες. Ο νούρος του εν διχαλωτός.</td>
+      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Τσ̌ιαττίζζει">✓</b> Έχουν έναν μπροστινόν ραχιαίον πτερύγιον με αγκάθκια, έναν πισινόν με 0-1 αγκάθθιν τζ̌αι 17-44 μαλαχτές ακτίνες. Ο νούρος τους εν διχαλωτός.</td>
       <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Μάλλον όι">;✗</b> Το πολλύν δκυο χώρκα αγκάθκια ομπρός που το εδρικόν πτερύγιον· λλιόττερα απ' όσα φαίνουνται στο απολίθωμαν.</td>
     </tr>
     <tr>
@@ -182,7 +182,7 @@ slug: cy7-identification-cyp
     <tr class="cy7-group"><th scope="rowgroup" colspan="3">Οικογένειες πό'ν-ι-τσ̌ιαττίζζουν</th></tr>
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Tetragonurus.svg" alt="" width="72"><span title="Τετραγωνουρίδες">Τετραγωνουρίδες</span><sup><a href="#cy7-src-tetragonuridae" aria-label="Πηγές για Τετραγωνουρίδες">6</a></sup></th>
-      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Μάλλον όι">;✗</b> Το πισινόν ραχιαίον τζ̌αι το εδρικόν πτερύγιον τελ̌ειώννουν αρκετά ομπρός που τον νούρον. Όμως έσ̌ει θκυο ραχιαία πτερύγια. </td>
+      <td><span class="cy7-case">Ράσ̌η πάνω · ραχιαίον</span><b aria-label="Μάλλον όι">;✗</b> Το πισινόν ραχιαίον τζ̌αι το εδρικόν πτερύγιον τελ̌ειώννουν αρκετά ομπρός που τον νούρον. Όμως έσ̌ει θκυο ραχιαία πτερύγια.</td>
       <td><span class="cy7-case">Ράσ̌η κάτω · εδρικόν</span><b aria-label="Αποκλείεται">✗</b> Έναν μόνον εδρικόν πτερύγιον.</td>
     </tr>
     <tr>
@@ -227,7 +227,7 @@ slug: cy7-identification-cyp
     </tr>
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Alosidae.svg" alt="" width="72"><span title="Αλοσίδες">Αλοσίδες</span><sup><a href="#cy7-src-alosidae" aria-label="Πηγές για Αλοσίδες">12</a></sup></th>
-      <td colspan="2"><span class="cy7-case">Τζ̌αι στες θκυο στάσεις</span><b aria-label="Μάλλον όι">;✗</b> Στους Αλοσίδες η βάση του εδρικού πτερυγίου εν πιο πίσω που την βάσην του ραχιαίου. Στο απολίθωμαν (όσον φαίνεται) έχουσιν μ̌ιάλην αλληλοκάλυψην. Επίσης οι Αλοσίδες εν έχουν καθόλου αγκάθκια στα πτερύγια</td>
+      <td colspan="2"><span class="cy7-case">Τζ̌αι στες θκυο στάσεις</span><b aria-label="Μάλλον όι">;✗</b> Στους Αλοσίδες η βάση του εδρικού πτερυγίου εν πιο πίσω που την βάσην του ραχιαίου. Στο απολίθωμαν (όσον φαίνεται) έχουσιν μ̌ιάλην αλληλοκάλυψην. Επίσης οι Αλοσίδες εν έχουν καθόλου αγκάθκια στα πτερύγια.</td>
     </tr>
     <tr>
       <th scope="row"><img src="media/cy7-identification/silhouettes/Syngnathus.svg" alt="" width="72"><span title="Συγγναθίδες">Συγγναθίδες</span><sup><a href="#cy7-src-syngnathidae" aria-label="Πηγές για Συγγναθίδες">13</a></sup></th>
@@ -253,25 +253,25 @@ slug: cy7-identification-cyp
   <summary>Πηγές για τα γνωρίσματα</summary>
   <p>Για κάθε οικογένειαν, οι πηγές εν η περιγραφή της στο FishBase τζ̌αι ο αντίστοιχος οδηγός του FAO.</p>
   <ol>
-    <li id="cy7-src-carangidae"><b>Carangidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=314#:~:text=Large%20juveniles%20and%20adults%20with%202%20dorsal%20fins,Widely%20forked%20caudal%20fin">FishBase</a> · <a href="https://www.fao.org/4/x2400e/x2400e51.pdf">FAO</a>.</li>
-    <li id="cy7-src-gempylidae"><b>Gempylidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=414#:~:text=Body%20elongate%3B%20compressed,Caudal%20fin%20present">FishBase</a> · <a href="https://www.fao.org/4/t0539e/t0539e05.pdf">FAO</a>.</li>
-    <li id="cy7-src-nomeidae"><b>Nomeidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=422#:~:text=First%20dorsal%20fin%20with%209%2D12%20slender%20spines,soft%20rays%2014%2D30">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e55.pdf#page=3">FAO</a>.</li>
-    <li id="cy7-src-pomatomidae"><b>Pomatomidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=311#:~:text=Dorsal%20fins%202%3B%20D1%207%2D8%20spines,13%2D28%20soft%20rays">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e05.pdf">FAO</a>.</li>
-    <li id="cy7-src-sparidae"><b>Sparidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=330#:~:text=Dorsal%20fin%20usually%20having%2010%2D13%20spines,soft%20rays%208%2D14">FishBase</a> · <a href="https://www.fao.org/4/e9163e/e9163e4h.pdf">FAO</a>.</li>
-    <li id="cy7-src-tetragonuridae"><b>Tetragonuridae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=424#:~:text=Spinous%20dorsal%20fin%20with%2010%2D20%20short%20spines,soft%20rays%2010%2D16">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e56.pdf">FAO</a>.</li>
-    <li id="cy7-src-stromateidae"><b>Stromateidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=425#:~:text=Continuous%20dorsal%20fin,soft%20rays%2030%2D50">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e56.pdf#page=2">FAO</a>.</li>
-    <li id="cy7-src-centrolophidae"><b>Centrolophidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=421#:~:text=Continuous%20dorsal%20fin,usually%203%20of%20which%20are%20spines">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e55.pdf">FAO</a>.</li>
-    <li id="cy7-src-bramidae"><b>Bramidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=319#:~:text=Dorsal%20fin%20extending%20over%20length%20of%20body%20in%20some,anal%20spines%20lost">FishBase</a> · <a href="https://www.fao.org/4/y0770e/y0770e05.pdf">FAO</a>.</li>
-    <li id="cy7-src-polymixiidae"><b>Polymixiidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=238#:~:text=Continuous%20dorsal%20fin%3B%204%2D6%20spines,13%2D17%20soft%20rays">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e24.pdf#page=9">FAO</a>.</li>
-    <li id="cy7-src-coryphaenidae"><b>Coryphaenidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=315#:~:text=The%20single%20dorsal%20fin%20originates%20on%20the%20head,Deeply%20forked%20caudal%20fin">FishBase</a> · <a href="https://www.fao.org/4/x2400e/x2400e50.pdf#page=8">FAO</a>.</li>
+    <li id="cy7-src-carangidae"><b>Καραντζ̌ίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=314#:~:text=Large%20juveniles%20and%20adults%20with%202%20dorsal%20fins,Widely%20forked%20caudal%20fin">FishBase</a> · <a href="https://www.fao.org/4/x2400e/x2400e51.pdf">FAO</a>.</li>
+    <li id="cy7-src-gempylidae"><b>Γεμπυλίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=414#:~:text=Body%20elongate%3B%20compressed,Caudal%20fin%20present">FishBase</a> · <a href="https://www.fao.org/4/t0539e/t0539e05.pdf">FAO</a>.</li>
+    <li id="cy7-src-nomeidae"><b>Νομεΐδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=422#:~:text=First%20dorsal%20fin%20with%209%2D12%20slender%20spines,soft%20rays%2014%2D30">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e55.pdf#page=3">FAO</a>.</li>
+    <li id="cy7-src-pomatomidae"><b>Πωματομίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=311#:~:text=Dorsal%20fins%202%3B%20D1%207%2D8%20spines,13%2D28%20soft%20rays">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e05.pdf">FAO</a>.</li>
+    <li id="cy7-src-sparidae"><b>Σπαρίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=330#:~:text=Dorsal%20fin%20usually%20having%2010%2D13%20spines,soft%20rays%208%2D14">FishBase</a> · <a href="https://www.fao.org/4/e9163e/e9163e4h.pdf">FAO</a>.</li>
+    <li id="cy7-src-tetragonuridae"><b>Τετραγωνουρίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=424#:~:text=Spinous%20dorsal%20fin%20with%2010%2D20%20short%20spines,soft%20rays%2010%2D16">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e56.pdf">FAO</a>.</li>
+    <li id="cy7-src-stromateidae"><b>Στρωματεΐδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=425#:~:text=Continuous%20dorsal%20fin,soft%20rays%2030%2D50">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e56.pdf#page=2">FAO</a>.</li>
+    <li id="cy7-src-centrolophidae"><b>Τζ̌εντρολοφίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=421#:~:text=Continuous%20dorsal%20fin,usually%203%20of%20which%20are%20spines">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e55.pdf">FAO</a>.</li>
+    <li id="cy7-src-bramidae"><b>Βραμίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=319#:~:text=Dorsal%20fin%20extending%20over%20length%20of%20body%20in%20some,anal%20spines%20lost">FishBase</a> · <a href="https://www.fao.org/4/y0770e/y0770e05.pdf">FAO</a>.</li>
+    <li id="cy7-src-polymixiidae"><b>Πολυμιξίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=238#:~:text=Continuous%20dorsal%20fin%3B%204%2D6%20spines,13%2D17%20soft%20rays">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e24.pdf#page=9">FAO</a>.</li>
+    <li id="cy7-src-coryphaenidae"><b>Κορυφαινίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=315#:~:text=The%20single%20dorsal%20fin%20originates%20on%20the%20head,Deeply%20forked%20caudal%20fin">FishBase</a> · <a href="https://www.fao.org/4/x2400e/x2400e50.pdf#page=8">FAO</a>.</li>
     <li id="cy7-src-alosidae"><b>Αλοσίδες</b> · <a href="https://biogeodb.stri.si.edu/sftep/en/thefishes/taxon/5973/on#:~:text=dorsal%20fin%20single%2C%20over%20the%20middle%20of%20the%20body,its%20origin%20well%20behind%20dorsal%20fin%20base">Shorefishes of the Eastern Pacific, family diagnosis</a>.</li>
-    <li id="cy7-src-syngnathidae"><b>Syngnathidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=258#:~:text=A%20series%20of%20bony%20rings%20encloses%20elongate%20body,Some%20without%20caudal%20fin">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e42.pdf">FAO</a>.</li>
-    <li id="cy7-src-lampridae"><b>Lampridae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=222#:~:text=Dorsal%20fin%20long%2C%20usually%20with%2050%2D55%20rays,Pelvic%20fin%20with%2015%2D17%20rays">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e24.pdf">FAO</a>.</li>
-    <li id="cy7-src-menidae"><b>Menidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=317#:~:text=Disclike%20body,First%20pelvic%20fin%20ray%20in%20adult%20very%20elongated">FishBase</a> · <a href="https://www.fao.org/4/y0770e/y0770e02.pdf">FAO</a>.</li>
-    <li id="cy7-src-trichiuridae"><b>Trichiuridae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=415#:~:text=Dorsal%20fin%20very%20long,Caudal%20fin%20small%2C%20if%20present">FishBase</a> · <a href="https://www.fao.org/4/y0870e/y0870e35.pdf#page=1">FAO</a>.</li>
-    <li id="cy7-src-zeidae"><b>Zeidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=249#:~:text=Dorsal%20fins%202%3B%20D1%207%2D10%20spines,20%2D39%20soft%20rays">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e41.pdf#page=5">FAO</a>.</li>
-    <li id="cy7-src-caproidae"><b>Caproidae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=252#:~:text=Rounded%20caudal%20fin">FishBase</a> · <a href="https://www.fao.org/4/t0438f/T0438F04.pdf#page=6">FAO</a>.</li>
-    <li id="cy7-src-scombridae"><b>Scombridae</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=416#:~:text=The%202%20dorsal%20fins%20separate,finlets%20behind%20second%20dorsal%20and%20anal%20fins">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e52.pdf">FAO</a>.</li>
+    <li id="cy7-src-syngnathidae"><b>Συγγναθίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=258#:~:text=A%20series%20of%20bony%20rings%20encloses%20elongate%20body,Some%20without%20caudal%20fin">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e42.pdf">FAO</a>.</li>
+    <li id="cy7-src-lampridae"><b>Λαμπρίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=222#:~:text=Dorsal%20fin%20long%2C%20usually%20with%2050%2D55%20rays,Pelvic%20fin%20with%2015%2D17%20rays">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e24.pdf">FAO</a>.</li>
+    <li id="cy7-src-menidae"><b>Μηνίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=317#:~:text=Disclike%20body,First%20pelvic%20fin%20ray%20in%20adult%20very%20elongated">FishBase</a> · <a href="https://www.fao.org/4/y0770e/y0770e02.pdf">FAO</a>.</li>
+    <li id="cy7-src-trichiuridae"><b>Τριχιουρίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=415#:~:text=Dorsal%20fin%20very%20long,Caudal%20fin%20small%2C%20if%20present">FishBase</a> · <a href="https://www.fao.org/4/y0870e/y0870e35.pdf#page=1">FAO</a>.</li>
+    <li id="cy7-src-zeidae"><b>Ζεΐδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=249#:~:text=Dorsal%20fins%202%3B%20D1%207%2D10%20spines,20%2D39%20soft%20rays">FishBase</a> · <a href="https://www.fao.org/4/y4161e/y4161e41.pdf#page=5">FAO</a>.</li>
+    <li id="cy7-src-caproidae"><b>Καπροΐδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=252#:~:text=Rounded%20caudal%20fin">FishBase</a> · <a href="https://www.fao.org/4/t0438f/T0438F04.pdf#page=6">FAO</a>.</li>
+    <li id="cy7-src-scombridae"><b>Σκομβρίδες</b> · <a href="https://www.fishbase.se/Summary/FamilySummary.php?ID=416#:~:text=The%202%20dorsal%20fins%20separate,finlets%20behind%20second%20dorsal%20and%20anal%20fins">FishBase</a> · <a href="https://www.fao.org/4/y4162e/y4162e52.pdf">FAO</a>.</li>
   </ol>
 </details>
 
@@ -300,12 +300,12 @@ slug: cy7-identification-cyp
 <figure id="cy7-pair" class="cy7-pair">
   <div style="position:relative;max-width:1200px;aspect-ratio:3/2;overflow:hidden;border-radius:8px;background:#272218">
     <img src="media/cy7-identification/cy7-pair-main.jpg" width="1200" height="800" alt="Ο μίσχος του νούρου του CY_7 στο κυρίως κομμάτιν του ρότσου." style="position:absolute;inset:0;width:100%;height:100%;display:block">
-    <img id="cy7-pair-cp" src="media/cy7-identification/cy7-pair-counterpart.jpg" width="1200" height="800" alt="Ο μίσχος του νούρου του CY_7: Αριστερά της κάθετης γραμμής εν το κυρίως κομμάτιν του ρότσου, δεξιά εν το αρνητικόν, αντιστρεμμένον τζ̌αι μετατοπισμένον ώστε να τσ̌ιαττίζζει. Τα μ̌ιάλα κυκλούθκια δείχνουν την άκραν του τελευταίου σπονδύλου, Τ, τζ̌αι τα μιτσ̌ιά τες αρθρώσεις των σπονδύλων. Φαίνουνται τζ̌αι οι τρεις επαναλήψεις με διαφορετικόν χρώμαν." style="position:absolute;inset:0;width:100%;height:100%;display:block;clip-path:inset(0 0 0 50%)">
+    <img id="cy7-pair-cp" src="media/cy7-identification/cy7-pair-counterpart.jpg" width="1200" height="800" alt="Ο μίσχος του νούρου του CY_7: αριστερά της κάθετης γραμμής εν το κυρίως κομμάτιν του ρότσου, δεξιά εν το αρνητικόν, αντιστρεμμένον τζ̌αι μετατοπισμένον ώστε να τσ̌ιαττίζζει. Τα μ̌ιάλα κυκλούθκια δείχνουν την άκραν του τελευταίου σπονδύλου, Τ, τζ̌αι τα μιτσ̌ιά τες αρθρώσεις των σπονδύλων. Φαίνουνται τζ̌αι οι τρεις επαναλήψεις με διαφορετικόν χρώμαν." style="position:absolute;inset:0;width:100%;height:100%;display:block;clip-path:inset(0 0 0 50%)">
     <svg viewBox="0 0 1200 800" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none"><circle cx="911.6" cy="238.6" r="14" fill="none" stroke="#e9b44c" stroke-width="3"/><circle cx="850.8" cy="262.4" r="9" fill="none" stroke="#e9b44c" stroke-width="3"/><circle cx="667.6" cy="344.8" r="9" fill="none" stroke="#e9b44c" stroke-width="3"/><circle cx="565.0" cy="394.4" r="9" fill="none" stroke="#e9b44c" stroke-width="3"/><circle cx="451.4" cy="447.4" r="9" fill="none" stroke="#e9b44c" stroke-width="3"/><circle cx="341.2" cy="533.6" r="9" fill="none" stroke="#e9b44c" stroke-width="3"/><circle cx="220.2" cy="624.2" r="9" fill="none" stroke="#e9b44c" stroke-width="3"/><circle cx="910.4" cy="238.2" r="14" fill="none" stroke="#5fd3c6" stroke-width="3"/><circle cx="818.4" cy="267.8" r="9" fill="none" stroke="#5fd3c6" stroke-width="3"/><circle cx="685.6" cy="336.6" r="9" fill="none" stroke="#5fd3c6" stroke-width="3"/><circle cx="568.6" cy="393.6" r="9" fill="none" stroke="#5fd3c6" stroke-width="3"/><circle cx="433.4" cy="465.2" r="9" fill="none" stroke="#5fd3c6" stroke-width="3"/><circle cx="332" cy="535.4" r="9" fill="none" stroke="#5fd3c6" stroke-width="3"/><circle cx="218" cy="617.2" r="9" fill="none" stroke="#5fd3c6" stroke-width="3"/><circle cx="915.2" cy="244" r="14" fill="none" stroke="#f2f2f2" stroke-width="3"/><circle cx="830.6" cy="271.8" r="9" fill="none" stroke="#f2f2f2" stroke-width="3"/><circle cx="702.4" cy="338.2" r="9" fill="none" stroke="#f2f2f2" stroke-width="3"/><circle cx="565.8" cy="389.6" r="9" fill="none" stroke="#f2f2f2" stroke-width="3"/><circle cx="435.0" cy="454.2" r="9" fill="none" stroke="#f2f2f2" stroke-width="3"/><circle cx="331.4" cy="538.6" r="9" fill="none" stroke="#f2f2f2" stroke-width="3"/><circle cx="208.2" cy="626.2" r="9" fill="none" stroke="#f2f2f2" stroke-width="3"/></svg>
     <div id="cy7-pair-line" aria-hidden="true" style="position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;background:#faf4e5;box-shadow:0 0 4px rgba(0,0,0,.6)"></div>
   </div>
   <label style="display:flex;align-items:center;gap:8px;margin-top:8px">Αρνητικόν <input id="cy7-pair-slider" type="range" min="0" max="100" value="50" style="flex:1;min-width:0" aria-label="Τράβα τον σύρτην για να δεις το κυρίως απολίθωμαν τζ̌αι το αρνητικόν του."> Κυρίως κομμάτιν</label>
-  <figcaption>Ο μίσχος του νούρου του CY_7: Αριστερά της κάθετης γραμμής εν το κυρίως κομμάτιν του ρότσου, δεξιά εν το αρνητικόν, αντιστρεμμένον τζ̌αι μετατοπισμένον ώστε να τσ̌ιαττίζζει. Τα μ̌ιάλα κυκλούθκια δείχνουν την άκραν του τελευταίου σπονδύλου, Τ, τζ̌αι τα μιτσ̌ιά τες αρθρώσεις των σπονδύλων. Φαίνουνται τζ̌αι οι τρεις επαναλήψεις με διαφορετικόν χρώμαν.</figcaption>
+  <figcaption>Ο μίσχος του νούρου του CY_7: αριστερά της κάθετης γραμμής εν το κυρίως κομμάτιν του ρότσου, δεξιά εν το αρνητικόν, αντιστρεμμένον τζ̌αι μετατοπισμένον ώστε να τσ̌ιαττίζζει. Τα μ̌ιάλα κυκλούθκια δείχνουν την άκραν του τελευταίου σπονδύλου, Τ, τζ̌αι τα μιτσ̌ιά τες αρθρώσεις των σπονδύλων. Φαίνουνται τζ̌αι οι τρεις επαναλήψεις με διαφορετικόν χρώμαν.</figcaption>
 </figure>
 
 <script>
@@ -342,7 +342,7 @@ slug: cy7-identification-cyp
 **Αριθμός ακτίνων του πτερυγίου.** Στο πτερύγιον που σώζεται ολόκληρον εμέτρησα τες ακτίνες σε κάθε κομμάτιν του ρότσου χώρκα. Εμέτρησα τες που την ρίζαν, έτσι μια ακτίνα που διχαλώνει μετρά μιαν βολάν μόνον. Άηκα τζ̌αι περιθώριον για το πόσες εχαθήκαν στο σπάσιμον.
 
 </div>
-<figure><img src="media/cy7-identification/cy7-marks-rays.svg" width="640" height="265" alt="Το ολόκληρον πτερύγιον σε θκυο κομμάθκια, με τις μετρήσεις του κάθε κομμαθκιού, τρεις επαναλήψεις. Πάνω που το μπροστινόν κομμάτιν 15 · 15 · 16 ακτίνες, πάνω που το πισινόν 6 · 8 · 6."><figcaption>Οι ακτίνες που εμέτρησα σε κάθε κομμάτιν, την πρώτην, τη δεύτερην τζ̌αι την τρίτην βολάν.</figcaption></figure>
+<figure><img src="media/cy7-identification/cy7-marks-rays.svg" width="640" height="265" alt="Το ολόκληρον πτερύγιον σε θκυο κομμάθκια, με τες μετρήσεις του κάθε κομμαθκιού, τρεις επαναλήψεις. Πάνω που το μπροστινόν κομμάτιν 15 · 15 · 16 ακτίνες, πάνω που το πισινόν 6 · 8 · 6."><figcaption>Οι ακτίνες που εμέτρησα σε κάθε κομμάτιν, την πρώτην, τη δεύτερην τζ̌αι την τρίτην βολάν.</figcaption></figure>
 </div>
 
 <div class="cy7-metric cy7-marks">
@@ -414,12 +414,12 @@ slug: cy7-identification-cyp
 
 #### Είνταμπου εσημάθκιασα πας στες ακτινογραφίες
 
-Τα ίδδια σημάθκια τζ̌αι μετρήσεις που επήρα που το απολίθωμαν έπρεπεν να τα επαναλάβω τζ̌αι στες ακτινογραφίες. Έβαλα τον υπολογιστήν να μου αυτοματοποιήσει το σημάθκιασμαν για να ποσπάζζουμαι. Έκατσα μετά τζ̌ι ετσ̌ιάκκαρα τα ούλλα έναν-έναν τζ̌αι εδιόρθωσα ό,τι έπρεπεν. Πάντως τες αρθρώσεις των σπονδύλων έβρισκεν τες πολλά καλά. Άλλα πράματα όπως το περίγραμμαν του μίσχου ή του πτερυγίου του νούρου εν τα επολλοκουτσ̌ιούσεν τζ̌αι εθέλαν καμπόσον σάσμαν. 
+Τα ίδδια σημάθκια τζ̌αι μετρήσεις που επήρα που το απολίθωμαν έπρεπεν να τα επαναλάβω τζ̌αι στες ακτινογραφίες. Έβαλα τον υπολογιστήν να μου αυτοματοποιήσει το σημάθκιασμαν για να ποσπάζζουμαι. Έκατσα μετά τζ̌ι ετσ̌ιάκκαρα τα ούλλα έναν-έναν τζ̌αι εδιόρθωσα ό,τι έπρεπεν. Πάντως τες αρθρώσεις των σπονδύλων έβρισκεν τες πολλά καλά. Άλλα πράματα όπως το περίγραμμαν του μίσχου ή του πτερυγίου του νούρου εν τα επολλοκουτσ̌ιούσεν τζ̌αι εθέλαν καμπόσον σάσμαν.
 
 Όπου το πτερύγιον του νούρου εν ήταν αννοιχτόν να φαίνεται σωστά το ύψος του τζ̌αι η επιφάνεια του, άηκα τζ̌είν' την τη μέτρησην κενήν.
 
 <figure id="photo-xray-marks">
-  <img src="media/cy7-identification/cy7-xray-landmarks.svg" width="585" height="354" alt="Ακτινογραφία του Τρασ̌ύνωτου του καρολιναίου. Οι ρόμβοι δείχνουν πού αρκέφκει τζ̌αι πού τελ̌ειώννει η βάση του εδρικού (κάτω) τζ̌αι του ραχιαίου (πάνω) πτερυγίου. Οι άσπρες τελειούες δείχνουν τες αρθρώσεις της σπονδυλικής στήλης τζ̌αι το Τ το τέλος της. Φαίνεται με μοβ το περίγραμμαν του μίσχου τζ̌αι με γαλάζ̌ιον του πτερυγίου του νούρου. Οι γαλάζ̌ιες τελειούες δείχνουν τες ρίζες των μεσαίων ακτινών του νουριαίου πτερυγίου τζ̌αι η τζ̌ίτρινη γραμμή την μακρύττερην ακτίναν">
+  <img src="media/cy7-identification/cy7-xray-landmarks.svg" width="585" height="354" alt="Ακτινογραφία του Τρασ̌υνώτου του καρολιναίου. Οι ρόμβοι δείχνουν πού αρκέφκει τζ̌αι πού τελ̌ειώννει η βάση του εδρικού (κάτω) τζ̌αι του ραχιαίου (πάνω) πτερυγίου. Οι άσπρες τελειούες δείχνουν τες αρθρώσεις της σπονδυλικής στήλης τζ̌αι το Τ το τέλος της. Φαίνεται με μοβ το περίγραμμαν του μίσχου τζ̌αι με γαλάζ̌ιον του πτερυγίου του νούρου. Οι γαλάζ̌ιες τελειούες δείχνουν τες ρίζες των μεσαίων ακτινών του νουριαίου πτερυγίου τζ̌αι η τζ̌ίτρινη γραμμή την μακρύττερην ακτίναν.">
   <figcaption>Ακτινογραφία <i>Τρασ̌υνώτου του καρολιναίου (Trachinotus carolinus)</i> της <a href="https://www.gbif.org/occurrence/473199001">Ακαδημίας Επιστημών της Καλιφόρνιας</a>, με τα δικά μου σημάθκια. Με πορτοκκαλλίν εν σημαθκιασμένον πού αρκέφκει τζ̌αι πού τελ̌ειώννει η βάση του εδρικού (κάτω) τζ̌αι του ραχιαίου (πάνω) πτερυγίου. Οι άσπρες τελειούες δείχνουν τες αρθρώσεις της σπονδυλικής στήλης τζ̌αι το Τ το τέλος της. Φαίνεται με μοβ το περίγραμμαν του μίσχου τζ̌αι με γαλάζ̌ιον του πτερυγίου του νούρου. Οι γαλάζ̌ιες τελειούες δείχνουν τες ρίζες των μεσαίων ακτινών του νουριαίου πτερυγίου τζ̌αι η τζ̌ίτρινη γραμμή την μακρύττερην ακτίναν.</figcaption>
 </figure>
 
@@ -429,17 +429,17 @@ slug: cy7-identification-cyp
 
 Εμέτρησα τους σπόνδυλους που τον νούρον προς την κκελλέν, με πρώτον τον μισόν σπόνδυλον που τελ̌ειώννει στο Τ. Συνολικά εμέτρησα 16 σπόνδυλους. Το απολίθωμαν εν σπασμένον σε θκυο κομμάθκια. Η χαραμαθκιά κόφκει τον έβδομον σπόνδυλον στα θκυο τζ̌αι ο δέκατος έχτος εν τζ̌αι τζ̌είνος σπασμένος.
 
- Εσημάθκιασα τες αρθρώσεις των σπονδύλων για να υπολογίσω το μάκρος του κάθε σπονδύλου, που εν η απόσταση ανάμεσα σε θκυο διπλανά σημάθκια πάνω στο ίδιον κομμάτιν (τον 7ον τζ̌αι τον 16ον σπόνδυλον άηκα τους έξω).
+Εσημάθκιασα τες αρθρώσεις των σπονδύλων για να υπολογίσω το μάκρος του κάθε σπονδύλου, που εν η απόσταση ανάμεσα σε θκυο διπλανά σημάθκια πάνω στο ίδιον κομμάτιν (τον 7ον τζ̌αι τον 16ον σπόνδυλον άηκα τους έξω).
 
- <span id="cy7-vertebrae">Για να δω πόσον αλλάσσει το μάκρος τους κατά μήκος του σώματος, έπιαα τους σπονδύλους 2–6 τζ̌αι τους 8–15 χώρκα. Ο διαχωρισμός εγίνην έτσι διότι ο έβδομος σπόνδυλος εν σπασμένος στην μέσην. Τον πρώτον σπόνδυλον άηκα τον έξω, διότι συνήθως εν αρκετά πιο μιτσής. Σε κάθε ομάδαν έβαλα τα μήκη στη σειράν τζ̌αι επήρα το μεσαίον (το διάμεσον). Αν είσ̌ειν θκυο μεσαία, έφκαλλα τον μέσον όρον τους.
+<span id="cy7-vertebrae">Για να δω πόσον αλλάσσει το μάκρος τους κατά μήκος του σώματος, έπιαα τους σπονδύλους 2–6 τζ̌αι τους 8–15 χώρκα. Ο διαχωρισμός εγίνην έτσι διότι ο έβδομος σπόνδυλος εν σπασμένος στην μέσην. Τον πρώτον σπόνδυλον άηκα τον έξω, διότι συνήθως εν αρκετά πιο μιτσής. Σε κάθε ομάδαν έβαλα τα μήκη στη σειράν τζ̌αι επήρα το μεσαίον (το διάμεσον). Αν είσ̌ειν θκυο μεσαία, έφκαλλα τον μέσον όρον τους.
 
 ### Είνταλως εμέτρησα το ύψος του μίσχου του νούρου
 
 Οι ιχθυολόγοι συγκρίνουν τα ψάρκα, μεταξύ άλλων, με το ύψος του μίσχου του νούρου. Επειδή ο μίσχος εν έσ̌ει παντού το ίδιον ύψος, μετρούν τον στο πιο στενόν του σημείον, που την πάνω πάνταν ως την κάτω ([MorFishJ](https://mattiaghilardi.github.io/MorFishJ_manual/main_traits.html#:~:text=narrowest%20point%20of%20the%20caudal%20peduncle)).
 
- Το πιο στενόν σημείον του μίσχου δύσκολα βρίσκεις το με το μμάτιν. Έβαλα λοιπόν καμπόσα σημάθκια πας τες θκυο πάντες του μίσχου τζ̌αι ένωσα τα σημάθκια της κάθε μιας με ίσ̌ιες γραμμούες. Ο υπολογιστής εμέτρησεν την απόσταση που τη μιαν πάνταν ως την άλλην σε περίπου 400 θέσεις.
+Το πιο στενόν σημείον του μίσχου δύσκολα βρίσκεις το με το μμάτιν. Έβαλα λοιπόν καμπόσα σημάθκια πας τες θκυο πάντες του μίσχου τζ̌αι ένωσα τα σημάθκια της κάθε μιας με ίσ̌ιες γραμμούες. Ο υπολογιστής εμέτρησεν την απόσταση που τη μιαν πάνταν ως την άλλην σε περίπου 400 θέσεις.
 
-Τούτες οι αποστάσεις μετριούνται κάθετα στην σπονδυλικήν στήλην, οπότε έπρεπεν να θκιαλέξω τζ̌ι έναν άξοναν. Εθκιάλεξα την ευθείαν που ενώννει το Τ με την τέταρτην άρθρωσην. Για να έχω υπολογισμένην τζ̌αι την αβεβαιότηταν του μέτρου, υπολόγισα το ύψος του μίσχου αλλο-τέσσερεις βολές, πιάννοντας ως εναλλακτικόν άξοναν την ευθείαν που ενώννει το Τ με την δεύτερην, την τρίτην, την πέμπτην τζ̌αι την έκτην άρθρωσην. 
+Τούτες οι αποστάσεις μετριούνται κάθετα στην σπονδυλικήν στήλην, οπότε έπρεπεν να θκιαλέξω τζ̌ι έναν άξοναν. Εθκιάλεξα την ευθείαν που ενώννει το Τ με την τέταρτην άρθρωσην. Για να έχω υπολογισμένην τζ̌αι την αβεβαιότηταν του μέτρου, υπολόγισα το ύψος του μίσχου αλλο-τέσσερεις βολές, πιάννοντας ως εναλλακτικόν άξοναν την ευθείαν που ενώννει το Τ με την δεύτερην, την τρίτην, την πέμπτην τζ̌αι την έκτην άρθρωσην.
 
 Είσ̌εν τζ̌ι άλλα μέτρα που επηρεάζζουνταν που την επιλογήν του άξονα, οπότε έκαμα το ίδιον τζ̌αι τζ̌αμαί. Τούτα ήτουν το μάκρος του μίσχου, το ύψος του πτερυγίου του νούρου τζ̌αι οι γωνιές του άξονα με τα πτερύγια. Το πόσον αλλάσσουν ανάμεσα στους διαφορετικούς άξονες εμπήκεν τζ̌αι τούτον στο σφάλμαν του κάθε μέτρου, τζ̌αι για το CY_7 τζ̌αι για τα ψάρκα στες ακτινογραφίες.
 
@@ -491,7 +491,7 @@ slug: cy7-identification-cyp
 **Οι μαλαχτές ακτίνες.** Δαμαί εν επήρα μετρήσεις που τες ακτινογραφίες. Αντί τούτου εχρησιμοποίησα τα δημοσιευμένα μετρήματα του κάθε είδους, χώρκα για το ραχιαίον τζ̌αι το εδρικόν πτερύγιον. Αν οι πηγές εδιούσαν εύρος, επίαα τη μέσην του τζ̌αι ελοάρκασα το εύρος στην αβεβαιότητα. Για τρία είδη εν ηύρα αριθμόν τζ̌αι άηκα το μέτρον κενόν.
 
 </div>
-<figure><a href="https://www.researchgate.net/figure/Rays-of-the-anal-fin-Note-In-this-image-we-can-see-three-spines-and-five-soft-rays-on_fig10_319275806" target="_blank" rel="noopener"><img src="https://www.researchgate.net/profile/Rebeca-Rodriguez-Mendoza-2/publication/319275806/figure/fig10/AS:667626678259720@1536186012485/Rays-of-the-anal-fin-Note-In-this-image-we-can-see-three-spines-and-five-soft-rays-on.png" alt="Rays of the anal fin. Note: In this image, we can see three spines and five soft rays on the anal fin. The last ray (in the oval) is bifurcated only at its tip, and it is counted as a single ray"/></a><figcaption>Αντίθεση αγκαθκιών τζ̌αι μαλαχτών ακτινών - Rodríguez-Mendoza, 2013, <a href="https://www.researchgate.net/publication/319275806">Population structure of the bluemouth, <i>Helicolenus dactylopterus</i> (Teleostei: Sebastidae), in the Northeast Atlantic and Mediterranean using geometric morphometric techniques</a></figcaption></figure>
+<figure><a href="https://www.researchgate.net/figure/Rays-of-the-anal-fin-Note-In-this-image-we-can-see-three-spines-and-five-soft-rays-on_fig10_319275806" target="_blank" rel="noopener"><img src="https://www.researchgate.net/profile/Rebeca-Rodriguez-Mendoza-2/publication/319275806/figure/fig10/AS:667626678259720@1536186012485/Rays-of-the-anal-fin-Note-In-this-image-we-can-see-three-spines-and-five-soft-rays-on.png" alt="Ακτίνες του εδρικού πτερυγίου: τρία αγκάθκια τζ̌αι πέντε μαλαχτές ακτίνες. Η τελευταία ακτίνα (μες στο οβάλ) διχαλώνει μόνον στην άκραν της τζ̌αι μετρά μιαν βολάν μόνον."/></a><figcaption>Αντίθεση αγκαθκιών τζ̌αι μαλαχτών ακτινών - Rodríguez-Mendoza, 2013, <a href="https://www.researchgate.net/publication/319275806">Population structure of the bluemouth, <i>Helicolenus dactylopterus</i> (Teleostei: Sebastidae), in the Northeast Atlantic and Mediterranean using geometric morphometric techniques</a></figcaption></figure>
 </div>
 
 <div class="cy7-metric" id="cy7-m-tail-height">
@@ -604,7 +604,7 @@ slug: cy7-identification-cyp
 
 [^tem]: Τούτον λέεται τεχνικόν σφάλμαν μέτρησης ([Perini κ.ά. 2005](https://www.scielo.br/j/rbme/a/QvRGJGxRTYJKhSPNMxRk7KQ/?lang=en#:~:text=technical%20error%20of%20measurement%20%28TEM%29)). Το «διά θκυο» εν διότι η κάθε διαφορά έσ̌ει μέσα το σφάλμαν τζ̌αι των θκυο σημαθκιασμάτων. Έτσι μεινήσκει το σφάλμαν του ενός σημαθκιάσματος, στην ίδιαν μονάδαν με το μέτρον.
 
-[^log]: Η διαφορά θκυο λογαρίθμων εν σχεδόν η διαφορά σε % ([Törnqvist κ.ά. 1985](https://doi.org/10.1080/00031305.1985.10479385)): το 0.050 εν περίπου 5%, τζ̌αι έτσι το γράφω στους πίνακες (Τούτον ισχύει παραπάνω για μιτσ̌ιά σφάλματα. Για το μ̌ιαλλύττερον σφάλμαν του πίνακα (18%), το πραγματικόν εύρος εν περίπου +19% / -16%). Επίσης ο λογάριθμος εν συνεπής αν γραφτεί ένας λόγος ανάποδα (α/β αντί β/α)· η διαφορά μεινήσκει η ίδδια, μόνον αλλάσσει το πρόσημον.
+[^log]: Η διαφορά θκυο λογαρίθμων εν σχεδόν η διαφορά σε % ([Törnqvist κ.ά. 1985](https://doi.org/10.1080/00031305.1985.10479385)): το 0.050 εν περίπου 5%, τζ̌αι έτσι το γράφω στους πίνακες (τούτον ισχύει παραπάνω για μιτσ̌ιά σφάλματα. Για το μ̌ιαλλύττερον σφάλμαν του πίνακα (18%), το πραγματικόν εύρος εν περίπου +19% / -16%). Επίσης ο λογάριθμος εν συνεπής αν γραφτεί ένας λόγος ανάποδα (α/β αντί β/α)· η διαφορά μεινήσκει η ίδδια, μόνον αλλάσσει το πρόσημον.
 
 ### Είνταλως τα εσύγκρινα
 
@@ -613,9 +613,9 @@ slug: cy7-identification-cyp
 Οι διαφορές σε κάθε μέτρον σύγκρισης εν μετρούσιν το ίδιον. Μια διαφορά μετρά λλιόττερον άμμαν:
 - τα είδη της ίδδιας οικογένειας διαφέρουν πολλά σε τούντο μέτρον σύγκρισης,
 - τα ψάρκα του ίδδιου είδους διαφέρουν πολλά,
-- ή το ίδδιον το μέτρον έσ̌ει μιάλον σφάλμαν.
+- ή το ίδδιον το μέτρον έσ̌ει μ̌ιάλον σφάλμαν.
 
-Κάποιες μετρήσεις επηρεάζουν διάφορα μέτρα σύγκρισης. Για παράδειγμαν, ούλλα τα μήκη που εδιαίρεσα με το ύψος του μίσχου εξαρτούνται που το ίδδιον ύψος. Τούτον σημαίνει πως σ' έναν είδος με λεγνόν μίσχον, ούλλοι τούτοι οι λόγοι φκαίνουν μιάλοι μαζίν. Αν εμετρούσα το κάθε μέτρον χώρκα, την ίδιαν διαφοράν εννά την εμετρούσα πολλές φορές. Για τούτον ο υπολογισμός συμπεριλαμβάννει την συνδιακύμανσην (πόσον αλλάσσουν μαζίν τα μέτρα σύγκρισης) μέσα στες οικογένειες, ώστε οι κοινές διαφορές να μεν υπολογίζουνται παραπάνω που μιαν βολάν. Τούτη εν <span id="cy7-mahalanobis">η απόσταση Mahalanobis</span> ([Wikipedia](https://en.wikipedia.org/wiki/Mahalanobis_distance#:~:text=The%20Mahalanobis%20distance%20is%20a%20measure,probability%20distribution%20D), [Mahalanobis 1936](https://insa.nic.in/writereaddata/UpLoadedFiles/PINSA/Vol02_1936_1_Art05.pdf)).
+Κάποιες μετρήσεις επηρεάζουν διάφορα μέτρα σύγκρισης. Για παράδειγμαν, ούλλα τα μήκη που εδιαίρεσα με το ύψος του μίσχου εξαρτούνται που το ίδδιον ύψος. Τούτον σημαίνει πως σ' έναν είδος με λεγνόν μίσχον, ούλλοι τούτοι οι λόγοι φκαίνουν μ̌ιάλοι μαζίν. Αν εμετρούσα το κάθε μέτρον χώρκα, την ίδιαν διαφοράν εννά την εμετρούσα πολλές φορές. Για τούτον ο υπολογισμός συμπεριλαμβάννει την συνδιακύμανσην (πόσον αλλάσσουν μαζίν τα μέτρα σύγκρισης) μέσα στες οικογένειες, ώστε οι κοινές διαφορές να μεν υπολογίζουνται παραπάνω που μιαν βολάν. Τούτη εν <span id="cy7-mahalanobis">η απόσταση Mahalanobis</span> ([Wikipedia](https://en.wikipedia.org/wiki/Mahalanobis_distance#:~:text=The%20Mahalanobis%20distance%20is%20a%20measure,probability%20distribution%20D), [Mahalanobis 1936](https://insa.nic.in/writereaddata/UpLoadedFiles/PINSA/Vol02_1936_1_Art05.pdf)).
 
 Όπου έλειπεν έναν μέτρον στες ακτινογραφίες (ας πούμεν το νουριαίον πτερύγιον ήτουν διπλωμένον, ή εν ηύρα αριθμόν ακτινών), το συγκεκριμένον μέτρον εν ελοαρκάστηκεν στον υπολογισμόν του μέσου όρου για το είδος του. Αν έναν μέτρον έλειπεν που ολόκληρον το είδος, το είδος εν ελοαρκάστηκεν στον μέσον όρον της οικογένειας του. Κανέναν μέτρον εν έλειπεν που ολόκληρην οικογένειαν.
 
@@ -625,7 +625,7 @@ slug: cy7-identification-cyp
 
 Πρώτα εδοκίμασα το μοντέλλον σε ψάρκα που τες ακτινογραφίες, που ήξερα ήδη σε ποιαν οικογένειαν ανήκουν, ακολουθώντας την εξής διαδικασίαν:
 1. Για κάθε είδος ψαρκού, αφαιρούσα ούλλα τα ψάρκα του που τα δεδομένα.
-1. Εξανάφκαλλα τους μέσους όρους των οικογενειών με τα υπόλοιπα είδη. 
+1. Εξανάφκαλλα τους μέσους όρους των οικογενειών με τα υπόλοιπα είδη.
 1. Εδοκίμαζα μετά το μοντέλλον πας στο υπό δοκιμήν είδος τζ̌αι εθώρουν πόσον κοντά έππεφτεν στην δικήν του οικογένειαν σε σχέσην με τες άλλες.[^dist01]
 1. Στο CY_7 σώζεται ολόκληρον μόνον έναν πτερύγιον, τζ̌αι τες ακτίνες του εν τες μετρώ ακριβώς. Έτσι για το υπό δοκιμήν είδος εκράτησα τες ακτίνες μόνον του ραχιαίου ή μόνον του εδρικού, τζ̌αι άλλαξα τυχαία τον αριθμόν τους, συνήθως ως μιάμισην ακτίναν, πάνω ή κάτω. Τούτον έκαμα το 20 βολές τζ̌αι επήρα τον μέσον όρον.
 
@@ -712,14 +712,14 @@ $$
 
 ### Ολόκληρον το ψάριν
 
-<span id="cy7-size"></span>Ό,τι έμεινεν που το CY_7 έσ̌ει μάκρος περίπου 7.6 cm, που τον πρώτον σπόνδυλον που εσημάθκιασα ως την άκραν του νούρου. Η κκελλέ τζ̌αι το μπροστινόν κομμάτιν του σώματος λείπουν, οπότε εκτίμησα τα με βάσην τα γνωστά ψάρκα. Σε κάθε ακτινογραφίαν εσημάθκιασα την άκραν της μουτσούνας (ο υπολογιστής έκαμεν μιαν πρώτην εκτίμησην τζ̌αι εγιώ ετσ̌ιάκκαρα την) τζ̌αι εμέτρησα το μάκρος που την μουτσούναν ως το Τ. Χρησιμοποιοώντας ούλλα τα δεδομένα που εμέτρησα τζ̌αι στο CY_7 τζ̌αι σε τζ̌είνον το ψάριν (οι τελευταίοι 15 σπόνδυλοι, το ύψος τζ̌αι το μάκρος του μίσχου, η βάση του πτερυγίου, η μακρύττερη ακτίνα τζ̌αι το ύψος του πτερυγίου του νούρου) φκαίννει το μάκρος που ήταν να 'σ̌ει το CY_7 με τες αναλογίες κάθε οικογένειας.
+<span id="cy7-size"></span>Ό,τι έμεινεν που το CY_7 έσ̌ει μάκρος περίπου 7.6 cm, που τον πρώτον σπόνδυλον που εσημάθκιασα ως την άκραν του νούρου. Η κκελλέ τζ̌αι το μπροστινόν κομμάτιν του σώματος λείπουν, οπότε εκτίμησα τα με βάσην τα γνωστά ψάρκα. Σε κάθε ακτινογραφίαν εσημάθκιασα την άκραν της μουτσούνας (ο υπολογιστής έκαμεν μιαν πρώτην εκτίμησην τζ̌αι εγιώ ετσ̌ιάκκαρα την) τζ̌αι εμέτρησα το μάκρος που την μουτσούναν ως το Τ. Χρησιμοποιώντας ούλλα τα δεδομένα που εμέτρησα τζ̌αι στο CY_7 τζ̌αι σε τζ̌είνον το ψάριν (οι τελευταίοι 15 σπόνδυλοι, το ύψος τζ̌αι το μάκρος του μίσχου, η βάση του πτερυγίου, η μακρύττερη ακτίνα τζ̌αι το ύψος του πτερυγίου του νούρου) φκαίννει το μάκρος που ήταν να 'σ̌ει το CY_7 με τες αναλογίες κάθε οικογένειας.
 
 Με τες αναλογίες ενός Καραντζ̌ίδη, το CY_7 φκαίνει περίπου 10 cm χωρίς το πτερύγιον του νούρου, ή περίπου 12.5 cm μαζίν του. Οι πλείστες άλλες οικογένειες φκαίννουν περίπου το ίδδιον, 8 ως 10.6 cm. Μόνον οι Γεμπυλίδες διούν πιο μ̌ιάλον ψάριν, περίπου 14 cm. Άρα, όποιας οικογένειας τζ̌αι να 'ν το CY_7, αλόπως ήταν ψάριν περίπου 10 cm.
 
 <figure id="cy7-recon" class="cy7-pair">
   <div style="position:relative;max-width:1600px;aspect-ratio:1600/499;overflow:hidden;border-radius:8px;background:#272218">
     <img src="media/cy7-identification/cy7-recon-fossil.jpg" width="1600" height="499" alt="Το CY_7 πάνω στον βράχον." style="position:absolute;inset:0;width:100%;height:100%;display:block">
-    <img id="cy7-recon-drawing" src="media/cy7-identification/cy7-recon-outline.svg" width="1600" height="499" alt="Το CY_7 με άσπρον περίγραμμαν πάνω του: ούλον το ψάριν σαν Καραντζ̌ίδης." style="position:absolute;inset:0;width:100%;height:100%;display:block;clip-path:inset(0 0 0 50%)">
+    <img id="cy7-recon-drawing" src="media/cy7-identification/cy7-recon-outline.svg" width="1600" height="499" alt="Το CY_7 με άσπρον περίγραμμαν πάνω του: ολόκληρον το ψάριν σαν Καραντζ̌ίδης." style="position:absolute;inset:0;width:100%;height:100%;display:block;clip-path:inset(0 0 0 50%)">
     <div id="cy7-recon-line" aria-hidden="true" style="position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;background:#faf4e5;box-shadow:0 0 4px rgba(0,0,0,.6)"></div>
   </div>
   <label style="display:flex;align-items:center;gap:8px;margin-top:8px">Αναπαράσταση <input id="cy7-recon-slider" type="range" min="0" max="100" value="50" style="flex:1;min-width:0" aria-label="Τράβα τον σύρτην για να συγκρίνεις το απολίθωμαν με την αναπαράσταση."> Απολίθωμαν</label>
@@ -737,7 +737,7 @@ $$
 </script>
 
 <figure>
-  <img src="media/cy7-identification/cy7-live-trachurus-mediterraneus.jpg" width="1600" height="848" alt="Ζωντανός σούρος της Μεσογείου που το πλάι, με μακρύ ραχιαίο τζ̌αι μακρύ εδρικό πτερύγιον ως τον μίσχον του νούρου.">
+  <img src="media/cy7-identification/cy7-live-trachurus-mediterraneus.jpg" width="1600" height="848" alt="Ζωντανός σούρος της Μεσογείου που το πλάιν, με μακρύν ραχιαίον τζ̌αι μακρύν εδρικόν πτερύγιον ως τον μίσχον του νούρου.">
   <figcaption>Ζωντανός Καραντζ̌ίδης - σούρος της Μεσογείου, με πτερύγια σαν του CY_7. <small>Φωτογραφία: <a href="https://www.inaturalist.org/observations/135809444">Sylvain Le Bris</a>, <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small></figcaption>
 </figure>
 
